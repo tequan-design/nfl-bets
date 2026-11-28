@@ -49,6 +49,16 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Unders and line choice (user feedback, Sat 11/28)
+- User hit a Kalshi combo NO Allen 250+ / NO Mahomes 250+ (2.17x) and a Polymarket NO 225+ combo (3.38x) in the
+  KC @ BUF rain game (gusts 49): Allen 81, Mahomes 174. I had flagged the weather but only said "no picks there".
+  **Bad weather should produce UNDER picks, not just avoiding overs.** Backtest with `compare`: with the gusts,
+  both unders had a big edge; without them, both were bad bets.
+- The old "unders 1/7" note was about receiving unders on role players in normal games. Unders caused by weather,
+  QB downgrades or elite defenses are a different, valid pick type. Choose the side and rung by hit% x multiplier.
+- Model vs. market gaps of 10-15 pts are usually model noise (our 55-62% legs hit 44%). Trust big under edges only
+  when a concrete cause (wind, QB change) explains them.
+
 ## Thursday Night Football
 - Treat TNF results as noisy. Prior: halve stakes, favor floor props, at most one TNF leg per Power entry.
 

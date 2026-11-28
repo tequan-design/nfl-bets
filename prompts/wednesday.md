@@ -25,6 +25,9 @@ picks report (Google Drive + repo) and a short text.
    - `python3 -m nfl_agent props --top 60` (all games, Wednesday markets; respects the credit budget).
      If skipped for credits, rely on step 4b and Billy Bets props.
    - 4b. `python3 -m nfl_agent ladders --min 0.62 --max 0.92 --top 80` for Kalshi rungs.
+   - 4c. `python3 -m nfl_agent sides --week W --min-hit 0.6 --top 60` (add `--gust TEAM=mph` for windy games if the
+     forecast feed is rate-limited). It prices both sides of every rung; list the best UNDER candidates too, and for
+     each final leg use `compare` to choose the side and line level (lower over vs. higher under) by hit% x multiplier.
    - For each candidate leg run `form` with the DFS line. Drop legs whose recent floor is far below the
      line unless the market price is strong.
 5a. **Promos.** Read `memory/promos.md`; attach each active boost/protected play/discount to the entry it fits

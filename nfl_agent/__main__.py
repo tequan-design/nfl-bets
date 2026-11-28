@@ -119,6 +119,35 @@ def cmd_ladders(a):
     out({"count": len(rows), "rows": rows[: a.top]})
 
 
+def _ctx(a):
+    from . import sides
+    wx = {}
+    for kv in (a.gust or "").split(","):
+        if "=" in kv:
+            t, v = kv.split("=")
+            wx[t.strip().upper()] = float(v)
+    week = a.week or espn.current_week()[1]
+    return sides.Context(week, wx, use_weather=not a.no_weather)
+
+
+def cmd_sides(a):
+    from . import sides
+    rows = markets.kalshi_prop_ladders(a.series.split(",") if a.series else None)
+    if a.player:
+        rows = [r for r in rows if a.player.lower() in r["player"].lower()]
+    if a.game:
+        rows = [r for r in rows if any(g.lower() in r["game"].lower() for g in a.game.split(","))]
+    best = sides.best_sides(rows, _ctx(a), a.min_hit, a.min_ev)
+    if a.unders:
+        best = [b for b in best if b["side"].startswith("NO")]
+    out({"count": len(best), "rows": best[: a.top]})
+
+
+def cmd_compare(a):
+    from . import sides
+    out(sides.compare(a.player, a.stat, a.options, _ctx(a)))
+
+
 def cmd_form(a):
     out(ledger.form(a.player, a.stat, a.line, a.last))
 
@@ -167,6 +196,14 @@ def main(argv=None):
     s = sp.add_parser("slate"); s.add_argument("--week", type=int, required=True); s.add_argument("--no-lines", action="store_true"); s.add_argument("--weather", action="store_true"); s.set_defaults(f=cmd_slate)
     s = sp.add_parser("props"); s.add_argument("--markets"); s.add_argument("--only", help="comma list of team-name fragments"); s.add_argument("--days", type=float); s.add_argument("--top", type=int, default=40); s.add_argument("--force", action="store_true"); s.set_defaults(f=cmd_props)
     s = sp.add_parser("ladders"); s.add_argument("--series"); s.add_argument("--min", type=float, default=0.6); s.add_argument("--max", type=float, default=0.95); s.add_argument("--top", type=int, default=60); s.set_defaults(f=cmd_ladders)
+    for name, fn in (("sides", cmd_sides), ("compare", cmd_compare)):
+        s = sp.add_parser(name); s.add_argument("--week", type=int); s.add_argument("--no-weather", action="store_true")
+        s.add_argument("--gust", help="override forecast gusts, e.g. BUF=45,PIT=30"); s.set_defaults(f=fn)
+        if name == "sides":
+            s.add_argument("--series"); s.add_argument("--player"); s.add_argument("--game"); s.add_argument("--unders", action="store_true")
+            s.add_argument("--min-hit", type=float, default=0.55); s.add_argument("--min-ev", type=float, default=0.0); s.add_argument("--top", type=int, default=40)
+        else:
+            s.add_argument("player"); s.add_argument("stat"); s.add_argument("options", nargs="+", help="o224.5:3.0 u249.5:2.2 (side+line:multiplier)")
     s = sp.add_parser("form"); s.add_argument("player"); s.add_argument("stat"); s.add_argument("line", type=float, nargs="?"); s.add_argument("--last", type=int, default=6); s.set_defaults(f=cmd_form)
     s = sp.add_parser("defense"); s.set_defaults(f=cmd_defense)
     s = sp.add_parser("injuries"); s.add_argument("--team"); s.set_defaults(f=cmd_injuries)

@@ -78,7 +78,8 @@ def kalshi_prop_ladders(series_list: list[str] | None = None, min_prob: float = 
                     "game": e.get("title", "").split(":")[0], "event": e["event_ticker"], "stat": stat,
                     "player": mt.group("player").strip() if mt else sub,
                     "threshold": _f(mt.group("n")) if mt else None,
-                    "prob": p, "volume": _f(m.get("volume_fp")), "spread": (
+                    "prob": p, "yes_bid": _f(m.get("yes_bid_dollars")), "yes_ask": _f(m.get("yes_ask_dollars")),
+                    "volume": _f(m.get("volume_fp")), "spread": (
                         round(_f(m.get("yes_ask_dollars")) - _f(m.get("yes_bid_dollars")), 2)
                         if _f(m.get("yes_ask_dollars")) is not None and _f(m.get("yes_bid_dollars")) is not None else None),
                 })

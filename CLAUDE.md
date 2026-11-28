@@ -30,6 +30,8 @@ Run everything from the repo root with `python3 -m nfl_agent <command>` (stdlib 
 | `slate --week W --no-lines` | Same without sportsbook lines | 0 |
 | `props [--only giants,bills] [--days 3] [--markets ...]` | PrizePicks/Underdog/Betr lines vs. de-vigged sportsbook consensus, ranked by estimated hit rate | games x markets |
 | `ladders [--min 0.6 --max 0.9] [--series KXNFLRECYDS,...]` | Kalshi player-prop ladders (e.g. "25+ rec yds 78%") = market-implied hit rates | 0 |
+| `sides [--unders] [--game CLE] [--gust CLE=34] [--min-hit 0.6]` | Both sides (YES/over and NO/under) of every Kalshi ladder rung: cost, payout multiplier, market vs. our hit %, EV per $1. Guards skip role changes (backup now starting) | 0 |
+| `compare "<player>" <stat> o224.5:1.8 u249.5:1.5 [--gust BUF=45]` | In-app choice between line levels/sides: our hit % x the multiplier the app shows = EV; picks the better one | 0 |
 | `form "<player>" <stat> [line]` | Game log, average, hit rate over a line (stats: rec, rec_yds, rush_yds, rush_att, pass_yds, pass_td, pass_comp, pass_att, rush_rec_yds, anytime_td, targets) | 0 |
 | `defense` | Pass/rush/points allowed per game and rank (1 = stingiest) for every defense | 0 |
 | `injuries [--team BUF,NYJ]` | ESPN injury report (non-active players) | 0 |
@@ -69,7 +71,15 @@ line checks (3 each). If credits are under 60, skip props and lean on Kalshi lad
 5. **Follow the money, carefully.** Big Kalshi/Polymarket volume and 24h volume show where money is. When
    the line moves *against* the side with heavy public money, that is sharp/house action: side with the
    move. Lopsided public favorites at short prices are where Vegas tends to win; avoid them as "locks".
-6. **Correlation.** Never combine legs that need opposite game scripts. Positive correlation (QB yards +
+5b. **Over or under, and which rung.** Unders are fine; the side doesn't matter, the price does. On Kalshi/Polymarket
+   the multiplier is 1/price, so for every leg compare the options with `sides`/`compare` (a lower over, a higher
+   under, the next rung) and take the best hit% x multiplier that still fits the entry's risk. Unders earn their spot
+   when something the market may underweight caps the player: wind gusts 25+/heavy rain/snow (QB and WR yards),
+   a backup or rookie QB, a top-8 defense, a total under ~40, or a favorite likely to run out the clock. Avoid unders
+   in shootouts, for trailing-team passers, or after the line already dropped. PrizePicks: Less is allowed on
+   standard lines at the same payout (goblins/demons are More-only); Underdog prices Higher/Lower separately.
+6. **Correlation.** Never combine legs that need opposite game scripts. Two unders in the same bad-weather game (both QBs' passing yards) are positively correlated, so they hit
+   together more often than the product of their odds; that makes a same-game under combo good value. Positive correlation (QB yards +
    his WR1 yards, RB rush yards + team favored) is a feature on Flex entries.
 7. **Learn from memory.** Read `memory/lessons.md` and `python3 -m nfl_agent scorecard` before picking.
    If a pick type keeps missing (e.g. unders on receptions), downgrade it. Calibrate: if 62-70% picks
