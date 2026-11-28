@@ -13,10 +13,11 @@
 ## Lost/expiring money
 - Underdog $19.09 bonus funds expired 11/23 (reminders came 11/16 and 11/22). Use bonus funds when reminded.
 
-## Active (as of Wed 11/25)
+## Active (as of Sat 11/28)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
-| Betr | Thanksgiving discounted lines: Jahmyr Gibbs, CeeDee Lamb, James Cook | Use the discounted line for Lamb (TG Power 2) / Cook (KC@BUF rushing) | Thu 11/26 games | 11/26 |
+| PrizePicks | Feast Week Flash Sale Token (Rewards tab): choose a discounted projection from a curated list + 1 more pick | Enter tonight on a Sunday NFL pick if one is listed (RB on a favorite, or a weather under-type spot); pair with 1 safe leg | Sat 11/28 11:59pm | 11/28 |
+| Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
 | Betr | Ghost Token (test promo) on Promotion page | Open Promotion page, claim before it disappears | unknown | 11/26 |
 | Polymarket | Tradesgiving: $5 bonus per day for a single trade of $25+ (max $35) | One $25 trade/day; the Kalshi-style favorites parlay or a game line works | Mon 11/30 11:59pm | 11/24 |
 | Underdog | 25% deposit match, up to $50 in bonus funds on next deposit | Only when reloading anyway: $50 reload = $12.50 bonus, $100 = $25 | "won't last long" (no date) | 11/24 |
@@ -28,6 +29,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sat 11/28 3:24pm: PrizePicks Flash Sale Token (expires tonight) + Betr 100% Double-Up on Picks Sunday -> TEXTED. Skipped: Betr Iron Man (needs $25 on Rips), Betr Free Pick (NBA). Removed expired Betr Thanksgiving discounts.
 - Sat 11/28 10:17am: no new promo emails since Fri scan (no Saturday games). Active list unchanged.
 - Fri 11/27 3:23pm: no Flex Friday Protected Play email yet today. New: PrizePicks Black Friday Double Packs, Underdog Rips, Betr Social Casino 25% purchase match (all packs/casino, skipped). Active list unchanged.
 - Thu 11/26 3:23pm: Betr Thanksgiving discounts (Gibbs/Lamb/Cook) + Ghost Token -> TEXTED. Skipped: Betr Ironman (needs $25 on Rips), Betr Rips $20 bonus (card packs), Polymarket daily bonus email (already listed).
