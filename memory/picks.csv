@@ -117,7 +117,7 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,12,2026-11-28,prizepicks,Flex 5 (O/U mix),flex,Justin Jefferson,MIN,ATL@MIN,rec,6.5,over,0.56,3,10,0,,,Standard
 2026,12,2026-11-28,prizepicks,Flex 5 (O/U mix),flex,Tommy DeVito,NE,NE@LAC,pass_yds,175.5,under,0.56,3,10,0,,,Standard Less
 2026,12,2026-11-28,prizepicks,Flex 5 (O/U mix),flex,Mac Jones,SF,SEA@SF,pass_yds,211.5,under,0.55,3,10,0,,,Standard Less
-2026,12,2026-11-28,kalshi,SNF weather unders combo,kalshi,Fernando Mendoza,LV,LV@CLE,pass_yds,200,under,0.62,5,2.8,0,,,NO on 200+; only if gusts 25+ Sunday
-2026,12,2026-11-28,kalshi,SNF weather unders combo,kalshi,Deshaun Watson,CLE,LV@CLE,pass_yds,225,under,0.66,5,2.8,0,,,NO on 225+; only if gusts 25+ Sunday
+2026,12,2026-11-28,kalshi,SNF Mendoza under single,kalshi,Fernando Mendoza,LV,LV@CLE,pass_yds,200,under,0.62,3,1.67,0,,,"NO 200+ at ~60c; gusts 27, rain 96%, Bowers unlikely"
+2026,12,2026-11-28,kalshi,SNF weather unders combo,kalshi,Deshaun Watson,CLE,LV@CLE,pass_yds,225,under,0.66,5,2.8,0,void,,dropped 6:47pm: market already moved (NO 225+ costs 63c); model has Watson ~230 vs LV #26 pass D
 2026,12,2026-11-29,prizepicks,Flex 5 (O/U mix),flex,Breece Hall,NYJ,NYJ@MIA,rec_yds,19.5,over,0.6,3,10,0,,,Standard; replaces Vele (weather)
 2026,12,2026-11-29,prizepicks,Sun Power 2,power,Hunter Henry,NE,NE@LAC,rec,2.5,over,0.6,10,2.8,0,,,Standard; replaces McBride goblin
