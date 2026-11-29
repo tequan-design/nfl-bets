@@ -59,6 +59,11 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
 - Model vs. market gaps of 10-15 pts are usually model noise (our 55-62% legs hit 44%). Trust big under edges only
   when a concrete cause (wind, QB change) explains them.
 
+## Line-level labels (Sun 11/29)
+- I called McBride 5.5 receptions "Standard" from Kalshi/form, but on PrizePicks it was a goblin (green icon, More only).
+  Two goblins paid 2x even with a 50% boost. Label a leg Standard only when the DFS book's own line (Odds API
+  prizepicks/underdog) matches. Otherwise write "take the standard line (More/Less both offered)".
+
 ## Thursday Night Football
 - Treat TNF results as noisy. Prior: halve stakes, favor floor props, at most one TNF leg per Power entry.
 
