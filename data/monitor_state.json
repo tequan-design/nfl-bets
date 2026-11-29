@@ -157,6 +157,15 @@
   "injury|Shane Buechele|Out",
   "injury|Carson Wentz|Out",
   "weather|SEA @ SF|None",
-  "weather|LV @ CLE|None"
+  "weather|LV @ CLE|None",
+  "kalshi_swing|Baltimore vs Houston|0.245",
+  "kalshi_swing|Baltimore vs Houston|0.755",
+  "kalshi_swing|New Orleans vs Cincinnati|0.885",
+  "kalshi_swing|New York G vs Indianapolis|0.525",
+  "kalshi_swing|New York G vs Indianapolis|0.485",
+  "kalshi_swing|New York J vs Miami|0.045",
+  "kalshi_swing|New York J vs Miami|0.955",
+  "kalshi_swing|Tennessee vs Jacksonville|0.995",
+  "kalshi_swing|Tennessee vs Jacksonville|0.01"
  ]
 }
