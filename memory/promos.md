@@ -13,10 +13,10 @@
 ## Lost/expiring money
 - Underdog $19.09 bonus funds expired 11/23 (reminders came 11/16 and 11/22). Use bonus funds when reminded.
 
-## Active (as of Sat 11/28)
+## Active (as of Sun 11/29)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
-| PrizePicks | Feast Week Flash Sale Token (Rewards tab): choose a discounted projection from a curated list + 1 more pick | Enter tonight on a Sunday NFL pick if one is listed (RB on a favorite, or a weather under-type spot); pair with 1 safe leg | Sat 11/28 11:59pm | 11/28 |
+| PrizePicks | 50% Profit Boost (opt-in, Rewards tab), player picks, any sport; can't combine with other promos | Put it on Sun Power 2 (McBride o5.5 rec + Lawrence goblin): ~2.5x becomes ~3.25x | Sun 11/29 11:59pm | 11/29 |
 | Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
 | Betr | Ghost Token (test promo) on Promotion page | Open Promotion page, claim before it disappears | unknown | 11/26 |
 | Polymarket | Tradesgiving: $5 bonus per day for a single trade of $25+ (max $35) | One $25 trade/day; the Kalshi-style favorites parlay or a game line works | Mon 11/30 11:59pm | 11/24 |
@@ -29,6 +29,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 11/29 10:17am: PrizePicks 50% Profit Boost (today) -> TEXTED with the Power 2 attachment. Flash Sale expired last night.
 - Sat 11/28 3:24pm: PrizePicks Flash Sale Token (expires tonight) + Betr 100% Double-Up on Picks Sunday -> TEXTED. Skipped: Betr Iron Man (needs $25 on Rips), Betr Free Pick (NBA). Removed expired Betr Thanksgiving discounts.
 - Sat 11/28 10:17am: no new promo emails since Fri scan (no Saturday games). Active list unchanged.
 - Fri 11/27 3:23pm: no Flex Friday Protected Play email yet today. New: PrizePicks Black Friday Double Packs, Underdog Rips, Betr Social Casino 25% purchase match (all packs/casino, skipped). Active list unchanged.
