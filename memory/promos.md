@@ -29,6 +29,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 11/29 3:23pm: nothing new to text. Betr "Double the F Up" 100% Profit Boost (the Double-Up already texted) + Iron Man last call (Rips, skipped); Polymarket Tradesgiving reminder (2 days left, already listed); Kalshi funding notice and Betr login notice (account emails, ignored).
 - Sun 11/29 10:17am: PrizePicks 50% Profit Boost (today) -> TEXTED with the Power 2 attachment. Flash Sale expired last night.
 - Sat 11/28 3:24pm: PrizePicks Flash Sale Token (expires tonight) + Betr 100% Double-Up on Picks Sunday -> TEXTED. Skipped: Betr Iron Man (needs $25 on Rips), Betr Free Pick (NBA). Removed expired Betr Thanksgiving discounts.
 - Sat 11/28 10:17am: no new promo emails since Fri scan (no Saturday games). Active list unchanged.
