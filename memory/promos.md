@@ -16,6 +16,7 @@
 ## Active (as of Sun 11/29)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| Underdog | No Sweat: next Fantasy pick'em entry refunded up to $5 in bonus funds if it misses (personal promo) | $5 on the next Underdog entry, e.g. MNF Bucky Irving Higher 81.5 rush yds in a 2-pick | not stated; use today | 11/30 |
 | PrizePicks | 50% Profit Boost (opt-in, Rewards tab), player picks, any sport; can't combine with other promos | Put it on Sun Power 2 (McBride o5.5 rec + Lawrence goblin): ~2.5x becomes ~3.25x | Sun 11/29 11:59pm | 11/29 |
 | Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
 | Betr | Ghost Token (test promo) on Promotion page | Open Promotion page, claim before it disappears | unknown | 11/26 |
@@ -29,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Mon 11/30 3:23pm: Underdog No Sweat (up to $5 back) -> TEXTED for MNF. Polymarket survey email skipped.
 - Sun 11/29 3:23pm: nothing new to text. Betr "Double the F Up" 100% Profit Boost (the Double-Up already texted) + Iron Man last call (Rips, skipped); Polymarket Tradesgiving reminder (2 days left, already listed); Kalshi funding notice and Betr login notice (account emails, ignored).
 - Sun 11/29 10:17am: PrizePicks 50% Profit Boost (today) -> TEXTED with the Power 2 attachment. Flash Sale expired last night.
 - Sat 11/28 3:24pm: PrizePicks Flash Sale Token (expires tonight) + Betr 100% Double-Up on Picks Sunday -> TEXTED. Skipped: Betr Iron Man (needs $25 on Rips), Betr Free Pick (NBA). Removed expired Betr Thanksgiving discounts.
