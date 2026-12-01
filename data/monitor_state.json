@@ -172,6 +172,23 @@
   "kalshi_swing|Washington vs Arizona|0.035",
   "kalshi_swing|Washington vs Arizona|0.965",
   "kalshi_swing|New England vs Los Angeles C|0.01",
-  "kalshi_swing|New England vs Los Angeles C|0.995"
+  "kalshi_swing|New England vs Los Angeles C|0.995",
+  "kalshi_swing|Green Bay vs New Orleans|0.255",
+  "kalshi_swing|Green Bay vs New Orleans|0.755",
+  "kalshi_swing|Houston vs Pittsburgh|0.445",
+  "kalshi_swing|Houston vs Pittsburgh|0.555",
+  "injury|Colston Loveland|Out",
+  "injury|Joe Burrow|Questionable",
+  "injury|Deshaun Watson|Injured Reserve",
+  "injury|Josh Jacobs|Questionable",
+  "injury|Justin Herbert|Questionable",
+  "injury|Kyren Williams|Questionable",
+  "injury|Malik Washington|Injured Reserve",
+  "injury|Mack Hollins|Questionable",
+  "injury|Tyler Shough|Out",
+  "injury|Cam Skattebo|Questionable",
+  "injury|Drew Lock|Injured Reserve",
+  "injury|Antonio Williams|Doubtful",
+  "weather|KC @ LAR|None"
  ]
 }
