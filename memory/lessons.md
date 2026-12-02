@@ -49,6 +49,17 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Week 12 results (graded Wed 12/2)
+- Best week yet: every Power entry hit (TG Power 2, TG Power 3, Sun Power 2 Lawrence goblin + Henry, Power 3 Irving/Henry/Fields).
+  The recipe worked: one 70%+ anchor (goblin or Kalshi-backed) plus standard legs on RBs/WRs in great matchups (Gibbs 205, Irving 144).
+- **Flex O/U mix went 1/5.** Backup-QB passing unders without weather both missed (DeVito 188, Mac Jones 225): the market prices
+  backup QBs correctly. Only take QB unders when weather or a big structural cause (gusts 25+, rookie vs top-8 D) backs them.
+  The weather under hit (Mendoza 174 in gusts 27/rain).
+- **RB timeshares are traps:** Breece Hall 23 rush and 0 rec in a game the Jets led (Braelon Allen took the work). Avoid splits.
+- Kalshi favorites parlay lost for the first time (DAL lost 39-38 on Thanksgiving); legs are 21/22 overall. Keep it, small stake.
+- Live TD call (Chris Rodriguez Jr. vs TEN's #30 scoring D) scored 3. Bad-defense + lead-back TD spots are worth offering live.
+- Calibration (103 legs): 70%+ 28/32 (88%), 62-70% 8/13, 55-62% 19/39 (49%), <55% 9/19.
+
 ## Unders and line choice (user feedback, Sat 11/28)
 - User hit a Kalshi combo NO Allen 250+ / NO Mahomes 250+ (2.17x) and a Polymarket NO 225+ combo (3.38x) in the
   KC @ BUF rain game (gusts 49): Allen 81, Mahomes 174. I had flagged the weather but only said "no picks there".

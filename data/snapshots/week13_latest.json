@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T22:48:55Z",
+ "at": "2026-12-02T13:46:41Z",
  "week": 13,
  "games": [
   {
@@ -327,14 +327,6 @@
    "date": "2026-11-30T22:06Z"
   },
   {
-   "team": "ARI",
-   "player": "Zachary Carter",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",
-   "date": "2026-11-28T02:25Z"
-  },
-  {
    "team": "ATL",
    "player": "Jahan Dotson",
    "pos": "WR",
@@ -469,14 +461,6 @@
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-01T12:33Z"
-  },
-  {
-   "team": "CAR",
-   "player": "Brady Christensen",
-   "pos": "G",
-   "status": "Injured Reserve",
-   "detail": "Christensen (hamstring) reverted to season-ending injured reserve after his 21-day practice window closed Tuesday, Mike Kaye of ESPN.com reports.",
-   "date": "2026-11-25T02:01Z"
   },
   {
    "team": "CHI",
@@ -967,14 +951,6 @@
    "date": "2026-11-28T02:18Z"
   },
   {
-   "team": "JAX",
-   "player": "B.J. Green II",
-   "pos": "DE",
-   "status": "Injured Reserve",
-   "detail": "Green (forearm) has been ruled out for Sunday's game against the Titans.",
-   "date": "2026-11-28T02:18Z"
-  },
-  {
    "team": "KC",
    "player": "Peter Woods",
    "pos": "DT",
@@ -1440,6 +1416,14 @@
   },
   {
    "team": "NYG",
+   "player": "Jameis Winston",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-02T12:59Z"
+  },
+  {
+   "team": "NYG",
    "player": "Dru Phillips",
    "pos": "CB",
    "status": "Questionable",
@@ -1703,14 +1687,6 @@
    "date": "2026-11-29T23:31Z"
   },
   {
-   "team": "SEA",
-   "player": "George Holani",
-   "pos": "RB",
-   "status": "Injured Reserve",
-   "detail": "The Seahawks placed Holani (knee) on injured reserve Monday, John Boyle of the team's official site reports.",
-   "date": "2026-11-23T23:11Z"
-  },
-  {
    "team": "TB",
    "player": "Antoine Winfield Jr.",
    "pos": "S",
@@ -1854,49 +1830,49 @@
    "team": "Los Angeles R",
    "prob": 0.445,
    "prev": 0.46,
-   "volume": 338808.93,
-   "volume_24h": 227543.49,
-   "open_interest": 289472.99
+   "volume": 472486.65,
+   "volume_24h": 236647.21,
+   "open_interest": 398307.52
   },
   {
    "event": "KXNFLGAME-26DEC03KCLAR",
    "title": "Kansas City vs Los Angeles R",
    "team": "Kansas City",
    "prob": 0.555,
-   "prev": 0.54,
-   "volume": 507386.22,
-   "volume_24h": 298954.56,
-   "open_interest": 401672.54
+   "prev": 0.55,
+   "volume": 647148.57,
+   "volume_24h": 254305.21,
+   "open_interest": 493890.71
   },
   {
    "event": "KXNFLGAME-26DEC06CINCLE",
    "title": "Cincinnati vs Cleveland",
    "team": "Cleveland",
-   "prob": 0.255,
+   "prob": 0.265,
    "prev": 0.25,
-   "volume": 51625.66,
-   "volume_24h": 18827.62,
-   "open_interest": 44816.3
+   "volume": 63959.76,
+   "volume_24h": 25140.18,
+   "open_interest": 53212.9
   },
   {
    "event": "KXNFLGAME-26DEC06CINCLE",
    "title": "Cincinnati vs Cleveland",
    "team": "Cincinnati",
-   "prob": 0.755,
+   "prob": 0.745,
    "prev": 0.76,
-   "volume": 32753.3,
-   "volume_24h": 9940.16,
-   "open_interest": 28286.42
+   "volume": 36265.19,
+   "volume_24h": 7254.77,
+   "open_interest": 31600.2
   },
   {
    "event": "KXNFLGAME-26DEC06DETATL",
    "title": "Detroit vs Atlanta",
    "team": "Atlanta",
    "prob": 0.305,
-   "prev": 0.32,
-   "volume": 13371.36,
-   "volume_24h": 7128.03,
-   "open_interest": 12270.78
+   "prev": 0.31,
+   "volume": 14517.64,
+   "volume_24h": 2750.58,
+   "open_interest": 13114.74
   },
   {
    "event": "KXNFLGAME-26DEC06DETATL",
@@ -1904,9 +1880,9 @@
    "team": "Detroit",
    "prob": 0.695,
    "prev": 0.7,
-   "volume": 53165.08,
-   "volume_24h": 13826.63,
-   "open_interest": 49656.6
+   "volume": 59127.66,
+   "volume_24h": 11293.91,
+   "open_interest": 54897.3
   },
   {
    "event": "KXNFLGAME-26DEC06GBNO",
@@ -1914,19 +1890,19 @@
    "team": "New Orleans",
    "prob": 0.255,
    "prev": 0.27,
-   "volume": 33534.45,
-   "volume_24h": 26742.26,
-   "open_interest": 28811.97
+   "volume": 36516.82,
+   "volume_24h": 25116.53,
+   "open_interest": 29909.79
   },
   {
    "event": "KXNFLGAME-26DEC06GBNO",
    "title": "Green Bay vs New Orleans",
    "team": "Green Bay",
-   "prob": 0.755,
+   "prob": 0.745,
    "prev": 0.73,
-   "volume": 43647.94,
-   "volume_24h": 24614.84,
-   "open_interest": 34557.5
+   "volume": 55327.25,
+   "volume_24h": 28887.14,
+   "open_interest": 45600.97
   },
   {
    "event": "KXNFLGAME-26DEC06JACCHI",
@@ -1934,19 +1910,19 @@
    "team": "Chicago",
    "prob": 0.635,
    "prev": 0.64,
-   "volume": 102724.57,
-   "volume_24h": 38070.74,
-   "open_interest": 88942.44
+   "volume": 120414.36,
+   "volume_24h": 35692.04,
+   "open_interest": 104660.08
   },
   {
    "event": "KXNFLGAME-26DEC06JACCHI",
    "title": "Jacksonville vs Chicago",
    "team": "Jacksonville",
    "prob": 0.365,
-   "prev": 0.38,
-   "volume": 61933.61,
-   "volume_24h": 28385.29,
-   "open_interest": 53273.11
+   "prev": 0.37,
+   "volume": 74971.07,
+   "volume_24h": 24752.17,
+   "open_interest": 64756.79
   },
   {
    "event": "KXNFLGAME-26DEC06LACTB",
@@ -1954,9 +1930,9 @@
    "team": "Tampa Bay",
    "prob": 0.755,
    "prev": 0.76,
-   "volume": 11624.59,
-   "volume_24h": 3362.52,
-   "open_interest": 9242.81
+   "volume": 12927.08,
+   "volume_24h": 2555.61,
+   "open_interest": 10437.92
   },
   {
    "event": "KXNFLGAME-26DEC06LACTB",
@@ -1964,19 +1940,19 @@
    "team": "Los Angeles C",
    "prob": 0.245,
    "prev": 0.26,
-   "volume": 27691.88,
-   "volume_24h": 12297.45,
-   "open_interest": 20169.83
+   "volume": 31109.0,
+   "volume_24h": 8431.4,
+   "open_interest": 22939.19
   },
   {
    "event": "KXNFLGAME-26DEC06SFNYG",
    "title": "San Francisco vs New York G",
    "team": "New York G",
    "prob": 0.285,
-   "prev": 0.29,
-   "volume": 229183.65,
-   "volume_24h": 131647.65,
-   "open_interest": 209176.87
+   "prev": 0.3,
+   "volume": 291850.44,
+   "volume_24h": 141170.54,
+   "open_interest": 265610.13
   },
   {
    "event": "KXNFLGAME-26DEC06SFNYG",
@@ -1984,69 +1960,69 @@
    "team": "San Francisco",
    "prob": 0.715,
    "prev": 0.71,
-   "volume": 186292.36,
-   "volume_24h": 96013.58,
-   "open_interest": 149325.95
+   "volume": 218934.66,
+   "volume_24h": 58112.42,
+   "open_interest": 174140.32
   },
   {
    "event": "KXNFLGAME-26DEC06WASTEN",
    "title": "Washington vs Tennessee",
    "team": "Tennessee",
-   "prob": 0.295,
+   "prob": 0.315,
    "prev": 0.3,
-   "volume": 8595.18,
-   "volume_24h": 3456.53,
-   "open_interest": 6280.36
+   "volume": 10480.73,
+   "volume_24h": 3167.14,
+   "open_interest": 7203.42
   },
   {
    "event": "KXNFLGAME-26DEC06WASTEN",
    "title": "Washington vs Tennessee",
    "team": "Washington",
-   "prob": 0.705,
+   "prob": 0.685,
    "prev": 0.71,
-   "volume": 25151.97,
-   "volume_24h": 8487.41,
-   "open_interest": 18813.59
+   "volume": 30037.27,
+   "volume_24h": 7499.15,
+   "open_interest": 23550.04
   },
   {
    "event": "KXNFLGAME-26DEC06MIADEN",
    "title": "Miami vs Denver",
    "team": "Denver",
-   "prob": 0.905,
-   "prev": 0.89,
-   "volume": 58248.53,
-   "volume_24h": 20443.09,
-   "open_interest": 47087.55
+   "prob": 0.915,
+   "prev": 0.91,
+   "volume": 71966.37,
+   "volume_24h": 23297.14,
+   "open_interest": 59786.91
   },
   {
    "event": "KXNFLGAME-26DEC06MIADEN",
    "title": "Miami vs Denver",
    "team": "Miami",
    "prob": 0.085,
-   "prev": 0.11,
-   "volume": 226683.57,
-   "volume_24h": 145056.14,
-   "open_interest": 177369.38
+   "prev": 0.1,
+   "volume": 293449.96,
+   "volume_24h": 167922.99,
+   "open_interest": 237737.42
   },
   {
    "event": "KXNFLGAME-26DEC06PHIARI",
    "title": "Philadelphia vs Arizona",
    "team": "Arizona",
-   "prob": 0.325,
+   "prob": 0.335,
    "prev": 0.34,
-   "volume": 12910.76,
-   "volume_24h": 5299.16,
-   "open_interest": 11052.57
+   "volume": 15067.61,
+   "volume_24h": 3974.87,
+   "open_interest": 12967.37
   },
   {
    "event": "KXNFLGAME-26DEC06PHIARI",
    "title": "Philadelphia vs Arizona",
    "team": "Philadelphia",
-   "prob": 0.675,
+   "prob": 0.665,
    "prev": 0.67,
-   "volume": 13844.21,
-   "volume_24h": 5356.36,
-   "open_interest": 10978.05
+   "volume": 16292.32,
+   "volume_24h": 4206.8,
+   "open_interest": 13097.2
   },
   {
    "event": "KXNFLGAME-26DEC06BUFNE",
@@ -2054,9 +2030,9 @@
    "team": "New England",
    "prob": 0.185,
    "prev": 0.19,
-   "volume": 96870.76,
-   "volume_24h": 24658.63,
-   "open_interest": 65478.1
+   "volume": 109024.73,
+   "volume_24h": 38718.11,
+   "open_interest": 75641.68
   },
   {
    "event": "KXNFLGAME-26DEC06BUFNE",
@@ -2064,159 +2040,159 @@
    "team": "Buffalo",
    "prob": 0.815,
    "prev": 0.82,
-   "volume": 55292.77,
-   "volume_24h": 8428.13,
-   "open_interest": 40896.83
+   "volume": 63725.0,
+   "volume_24h": 11755.09,
+   "open_interest": 43303.03
   },
   {
    "event": "KXNFLGAME-26DEC06CARMIN",
    "title": "Carolina vs Minnesota",
    "team": "Minnesota",
    "prob": 0.715,
-   "prev": 0.73,
-   "volume": 22437.98,
-   "volume_24h": 9653.61,
-   "open_interest": 19463.98
+   "prev": 0.74,
+   "volume": 24315.48,
+   "volume_24h": 4956.63,
+   "open_interest": 21263.72
   },
   {
    "event": "KXNFLGAME-26DEC06CARMIN",
    "title": "Carolina vs Minnesota",
    "team": "Carolina",
    "prob": 0.285,
-   "prev": 0.29,
-   "volume": 45152.13,
-   "volume_24h": 39733.37,
-   "open_interest": 30120.47
+   "prev": 0.27,
+   "volume": 60820.65,
+   "volume_24h": 25786.36,
+   "open_interest": 45476.08
   },
   {
    "event": "KXNFLGAME-26DEC06HOUPIT",
    "title": "Houston vs Pittsburgh",
    "team": "Pittsburgh",
    "prob": 0.445,
-   "prev": 0.41,
-   "volume": 75619.5,
-   "volume_24h": 28120.01,
-   "open_interest": 69224.99
+   "prev": 0.42,
+   "volume": 96726.03,
+   "volume_24h": 31208.5,
+   "open_interest": 87129.47
   },
   {
    "event": "KXNFLGAME-26DEC06HOUPIT",
    "title": "Houston vs Pittsburgh",
    "team": "Houston",
    "prob": 0.555,
-   "prev": 0.6,
-   "volume": 325708.13,
-   "volume_24h": 319905.22,
-   "open_interest": 323770.72
+   "prev": 0.59,
+   "volume": 334666.85,
+   "volume_24h": 327011.15,
+   "open_interest": 330756.57
   },
   {
    "event": "KXNFLGAME-26DEC07DALSEA",
    "title": "Dallas vs Seattle",
    "team": "Seattle",
    "prob": 0.735,
-   "prev": 0.74,
-   "volume": 15603.36,
-   "volume_24h": 5716.57,
-   "open_interest": 13714.72
+   "prev": 0.73,
+   "volume": 17785.13,
+   "volume_24h": 5193.25,
+   "open_interest": 15548.14
   },
   {
    "event": "KXNFLGAME-26DEC07DALSEA",
    "title": "Dallas vs Seattle",
    "team": "Dallas",
-   "prob": 0.275,
+   "prob": 0.27,
    "prev": 0.28,
-   "volume": 93146.24,
-   "volume_24h": 53293.27,
-   "open_interest": 79932.04
+   "volume": 121871.26,
+   "volume_24h": 49068.89,
+   "open_interest": 93771.71
   },
   {
    "event": "KXNFLGAME-26DEC10MINNE",
    "title": "Minnesota vs New England",
    "team": "New England",
-   "prob": 0.3,
-   "prev": 0.0,
-   "volume": 1308.94,
-   "volume_24h": 1278.17,
-   "open_interest": 1294.94
+   "prob": 0.305,
+   "prev": 0.41,
+   "volume": 1853.23,
+   "volume_24h": 1846.68,
+   "open_interest": 1839.0
   },
   {
    "event": "KXNFLGAME-26DEC10MINNE",
    "title": "Minnesota vs New England",
    "team": "Minnesota",
    "prob": 0.695,
-   "prev": 0.0,
-   "volume": 1315.76,
-   "volume_24h": 1301.77,
-   "open_interest": 863.29
+   "prev": 0.84,
+   "volume": 1570.98,
+   "volume_24h": 1558.37,
+   "open_interest": 1115.51
   },
   {
    "event": "KXNFLGAME-26DEC13ATLCLE",
    "title": "Atlanta vs Cleveland",
    "team": "Cleveland",
    "prob": 0.525,
-   "prev": 0.0,
-   "volume": 295.52,
-   "volume_24h": 295.52,
-   "open_interest": 293.28
+   "prev": 0.56,
+   "volume": 322.19,
+   "volume_24h": 309.66,
+   "open_interest": 311.54
   },
   {
    "event": "KXNFLGAME-26DEC13ATLCLE",
    "title": "Atlanta vs Cleveland",
    "team": "Atlanta",
    "prob": 0.475,
-   "prev": 0.0,
-   "volume": 4.12,
-   "volume_24h": 0.18,
-   "open_interest": 4.12
+   "prev": 0.51,
+   "volume": 352.87,
+   "volume_24h": 352.69,
+   "open_interest": 352.87
   },
   {
    "event": "KXNFLGAME-26DEC13CHIMIA",
    "title": "Chicago vs Miami",
    "team": "Miami",
    "prob": 0.085,
-   "prev": 0.0,
-   "volume": 2439.76,
-   "volume_24h": 2439.76,
-   "open_interest": 2303.76
+   "prev": 0.25,
+   "volume": 4484.95,
+   "volume_24h": 4473.21,
+   "open_interest": 4346.95
   },
   {
    "event": "KXNFLGAME-26DEC13CHIMIA",
    "title": "Chicago vs Miami",
    "team": "Chicago",
    "prob": 0.925,
-   "prev": 0.0,
-   "volume": 3238.96,
-   "volume_24h": 3238.96,
-   "open_interest": 2951.42
+   "prev": 0.9,
+   "volume": 3716.02,
+   "volume_24h": 3601.87,
+   "open_interest": 3374.98
   },
   {
    "event": "KXNFLGAME-26DEC13DENNYJ",
    "title": "Denver vs New York J",
    "team": "New York J",
-   "prob": 0.37,
-   "prev": 0.0,
-   "volume": 153.29,
-   "volume_24h": 153.29,
-   "open_interest": 144.93
+   "prob": 0.385,
+   "prev": 0.42,
+   "volume": 184.26,
+   "volume_24h": 176.91,
+   "open_interest": 175.9
   },
   {
    "event": "KXNFLGAME-26DEC13DENNYJ",
    "title": "Denver vs New York J",
    "team": "Denver",
-   "prob": 0.635,
-   "prev": 0.0,
-   "volume": 206.58,
-   "volume_24h": 206.58,
-   "open_interest": 185.56
+   "prob": 0.62,
+   "prev": 0.71,
+   "volume": 315.56,
+   "volume_24h": 302.03,
+   "open_interest": 292.95
   },
   {
    "event": "KXNFLGAME-26DEC13HOUWAS",
    "title": "Houston vs Washington",
    "team": "Washington",
-   "prob": 0.45,
-   "prev": 0.0,
-   "volume": 674.66,
-   "volume_24h": 674.66,
-   "open_interest": 674.66
+   "prob": 0.455,
+   "prev": 0.53,
+   "volume": 800.48,
+   "volume_24h": 798.87,
+   "open_interest": 800.48
   },
   {
    "event": "KXNFLGAME-26DEC13HOUWAS",
@@ -2224,224 +2200,222 @@
    "team": "Houston",
    "prob": 0.55,
    "prev": 0.0,
-   "volume": 687.66,
-   "volume_24h": 687.66,
-   "open_interest": 679.64
+   "volume": 733.45,
+   "volume_24h": 733.45,
+   "open_interest": 725.43
   },
   {
    "event": "KXNFLGAME-26DEC13INDPHI",
    "title": "Indianapolis vs Philadelphia",
    "team": "Philadelphia",
    "prob": 0.635,
-   "prev": 0.0,
-   "volume": 977.69,
-   "volume_24h": 977.69,
-   "open_interest": 977.69
+   "prev": 0.64,
+   "volume": 1047.66,
+   "volume_24h": 1045.84,
+   "open_interest": 1046.22
   },
   {
    "event": "KXNFLGAME-26DEC13INDPHI",
    "title": "Indianapolis vs Philadelphia",
    "team": "Indianapolis",
-   "prob": 0.36,
-   "prev": 0.0,
-   "volume": 1014.73,
-   "volume_24h": 1001.79,
-   "open_interest": 997.67
+   "prob": 0.37,
+   "prev": 0.53,
+   "volume": 1409.72,
+   "volume_24h": 1409.54,
+   "open_interest": 1148.72
   },
   {
    "event": "KXNFLGAME-26DEC13NOCAR",
    "title": "New Orleans vs Carolina",
    "team": "Carolina",
-   "prob": 0.715,
-   "prev": 0.0,
-   "volume": 49.21,
-   "volume_24h": 49.21,
-   "open_interest": 49.21
+   "prob": 0.725,
+   "prev": 0.69,
+   "volume": 100.3,
+   "volume_24h": 85.56,
+   "open_interest": 100.3
   },
   {
    "event": "KXNFLGAME-26DEC13NOCAR",
    "title": "New Orleans vs Carolina",
    "team": "New Orleans",
-   "prob": 0.28,
-   "prev": 0.0,
-   "volume": 642.35,
-   "volume_24h": 642.35,
-   "open_interest": 642.35
+   "prob": 0.285,
+   "prev": 0.48,
+   "volume": 654.72,
+   "volume_24h": 654.52,
+   "open_interest": 654.63
   },
   {
    "event": "KXNFLGAME-26DEC13TBBAL",
    "title": "Tampa Bay vs Baltimore",
    "team": "Baltimore",
-   "prob": 0.535,
-   "prev": 0.0,
-   "volume": 1701.03,
-   "volume_24h": 1701.03,
-   "open_interest": 1687.84
+   "prob": 0.555,
+   "prev": 0.61,
+   "volume": 2167.83,
+   "volume_24h": 2148.75,
+   "open_interest": 1918.97
   },
   {
    "event": "KXNFLGAME-26DEC13TBBAL",
    "title": "Tampa Bay vs Baltimore",
    "team": "Tampa Bay",
-   "prob": 0.46,
-   "prev": 0.0,
-   "volume": 4734.5,
-   "volume_24h": 4734.5,
-   "open_interest": 3696.11
+   "prob": 0.45,
+   "prev": 0.45,
+   "volume": 4986.72,
+   "volume_24h": 4948.83,
+   "open_interest": 3926.64
   },
   {
    "event": "KXNFLGAME-26DEC13TENDET",
    "title": "Tennessee vs Detroit",
    "team": "Detroit",
-   "prob": 0.875,
-   "prev": 0.0,
-   "volume": 133.89,
-   "volume_24h": 133.89,
-   "open_interest": 73.3
+   "prob": 0.855,
+   "prev": 0.77,
+   "volume": 45377.13,
+   "volume_24h": 45257.66,
+   "open_interest": 32073.87
   },
   {
    "event": "KXNFLGAME-26DEC13TENDET",
    "title": "Tennessee vs Detroit",
    "team": "Tennessee",
-   "prob": 0.125,
-   "prev": 0.0,
-   "volume": 80.13,
-   "volume_24h": 80.13,
-   "open_interest": 70.13
+   "prob": 0.135,
+   "prev": 0.3,
+   "volume": 49011.81,
+   "volume_24h": 48994.44,
+   "open_interest": 41983.91
   },
   {
    "event": "KXNFLGAME-26DEC13LACLV",
    "title": "Los Angeles C vs Las Vegas",
    "team": "Las Vegas",
-   "prob": 0.615,
-   "prev": 0.0,
-   "volume": 1705.02,
-   "volume_24h": 1705.02,
-   "open_interest": 1588.4
+   "prob": 0.625,
+   "prev": 0.72,
+   "volume": 2732.06,
+   "volume_24h": 2413.0,
+   "open_interest": 2600.68
   },
   {
    "event": "KXNFLGAME-26DEC13LACLV",
    "title": "Los Angeles C vs Las Vegas",
    "team": "Los Angeles C",
-   "prob": 0.395,
-   "prev": 0.0,
-   "volume": 215.35,
-   "volume_24h": 215.35,
-   "open_interest": 205.35
+   "prob": 0.375,
+   "prev": 0.54,
+   "volume": 441.65,
+   "volume_24h": 286.6,
+   "open_interest": 386.65
   },
   {
    "event": "KXNFLGAME-26DEC13KCCIN",
    "title": "Kansas City vs Cincinnati",
    "team": "Cincinnati",
    "prob": 0.52,
-   "prev": 0.0,
-   "volume": 1082.39,
-   "volume_24h": 807.98,
-   "open_interest": 676.94
+   "prev": 0.5,
+   "volume": 1137.87,
+   "volume_24h": 762.08,
+   "open_interest": 732.42
   },
   {
    "event": "KXNFLGAME-26DEC13KCCIN",
    "title": "Kansas City vs Cincinnati",
    "team": "Kansas City",
    "prob": 0.495,
-   "prev": 0.0,
-   "volume": 15747.92,
-   "volume_24h": 15747.92,
-   "open_interest": 13666.06
+   "prev": 0.52,
+   "volume": 19008.21,
+   "volume_24h": 11940.28,
+   "open_interest": 14101.6
   },
   {
    "event": "KXNFLGAME-26DEC13LARSF",
    "title": "Los Angeles R vs San Francisco",
    "team": "San Francisco",
    "prob": 0.645,
-   "prev": 0.0,
-   "volume": 1839.2,
-   "volume_24h": 1834.7,
-   "open_interest": 1830.26
+   "prev": 0.8,
+   "volume": 2784.73,
+   "volume_24h": 2751.43,
+   "open_interest": 2770.79
   },
   {
    "event": "KXNFLGAME-26DEC13LARSF",
    "title": "Los Angeles R vs San Francisco",
    "team": "Los Angeles R",
-   "prob": 0.355,
-   "prev": 0.0,
-   "volume": 88.85,
-   "volume_24h": 88.85,
-   "open_interest": 86.72
+   "prob": 0.36,
+   "prev": 0.52,
+   "volume": 230.36,
+   "volume_24h": 229.18,
+   "open_interest": 228.23
   },
   {
    "event": "KXNFLGAME-26DEC13NYGSEA",
    "title": "New York G vs Seattle",
    "team": "Seattle",
    "prob": 0.74,
-   "prev": 0.0,
-   "volume": 385.52,
-   "volume_24h": 385.52,
-   "open_interest": 382.59
+   "prev": 0.56,
+   "volume": 451.84,
+   "volume_24h": 419.99,
+   "open_interest": 448.91
   },
   {
    "event": "KXNFLGAME-26DEC13NYGSEA",
    "title": "New York G vs Seattle",
    "team": "New York G",
-   "prob": 0.25,
-   "prev": 0.0,
-   "volume": 2316.53,
-   "volume_24h": 2316.53,
-   "open_interest": 2307.53
+   "prob": 0.26,
+   "prev": 0.34,
+   "volume": 3504.12,
+   "volume_24h": 3360.13,
+   "open_interest": 3237.94
   },
   {
    "event": "KXNFLGAME-26DEC13BUFGB",
    "title": "Buffalo vs Green Bay",
    "team": "Green Bay",
    "prob": 0.41,
-   "prev": 0.0,
-   "volume": 177.64,
-   "volume_24h": 177.64,
-   "open_interest": 135.64
+   "prev": 0.52,
+   "volume": 395.63,
+   "volume_24h": 386.45,
+   "open_interest": 323.63
   },
   {
    "event": "KXNFLGAME-26DEC13BUFGB",
    "title": "Buffalo vs Green Bay",
    "team": "Buffalo",
-   "prob": 0.585,
-   "prev": 0.0,
-   "volume": 1283.53,
-   "volume_24h": 1283.53,
-   "open_interest": 1283.48
+   "prob": 0.595,
+   "prev": 0.61,
+   "volume": 1872.2,
+   "volume_24h": 1816.14,
+   "open_interest": 1870.15
   },
   {
    "event": "KXNFLGAME-26DEC14PITJAC",
    "title": "Pittsburgh vs Jacksonville",
    "team": "Jacksonville",
    "prob": 0.725,
-   "prev": 0.0,
-   "volume": 125.78,
-   "volume_24h": 125.78,
-   "open_interest": 118.86
+   "prev": 0.62,
+   "volume": 205.0,
+   "volume_24h": 190.99,
+   "open_interest": 132.56
   },
   {
    "event": "KXNFLGAME-26DEC14PITJAC",
    "title": "Pittsburgh vs Jacksonville",
    "team": "Pittsburgh",
-   "prob": 0.275,
-   "prev": 0.0,
-   "volume": 359.48,
-   "volume_24h": 359.48,
-   "open_interest": 355.46
+   "prob": 0.27,
+   "prev": 0.37,
+   "volume": 472.6,
+   "volume_24h": 199.17,
+   "open_interest": 468.58
   }
  ],
  "weather": [
   {
    "game": "KC @ LAR",
    "indoor": false,
-   "temp_f": 64,
-   "wind_mph": 12,
-   "gust_mph": 13,
-   "precip_prob": 0.52,
+   "temp_f": 60,
+   "wind_mph": 5,
+   "gust_mph": 8,
+   "precip_prob": 0.2,
    "snow": false,
-   "flags": [
-    "RAIN 52%"
-   ],
-   "summary": "64F, wind 12 mph (gusts 13), precip 52% -> RAIN 52%"
+   "flags": [],
+   "summary": "60F, wind 5 mph (gusts 8), precip 20%"
   }
  ]
 }
