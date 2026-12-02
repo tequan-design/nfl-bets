@@ -28,6 +28,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Wed 12/2 3:23pm: nothing usable. Betr "Starting 5" discounts (NBA, Tue only) and Betr casino slot email, both skipped.
 - Tue 12/1 3:23pm: no new promo emails today. Polymarket Tradesgiving ended 11/30; Underdog No Sweat still unused unless played MNF.
 - Mon 11/30 3:23pm: Underdog No Sweat (up to $5 back) -> TEXTED for MNF. Polymarket survey email skipped.
 - Sun 11/29 3:23pm: nothing new to text. Betr "Double the F Up" 100% Profit Boost (the Double-Up already texted) + Iron Man last call (Rips, skipped); Polymarket Tradesgiving reminder (2 days left, already listed); Kalshi funding notice and Betr login notice (account emails, ignored).
