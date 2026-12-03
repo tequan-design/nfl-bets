@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T22:47:59Z",
+ "at": "2026-12-03T23:48:10Z",
  "week": 13,
  "games": [
   {
@@ -270,6 +270,14 @@
   }
  ],
  "injuries": [
+  {
+   "team": "ARI",
+   "player": "Max Melton",
+   "pos": "CB",
+   "status": "Questionable",
+   "detail": "questionable",
+   "date": "2026-12-03T22:50Z"
+  },
   {
    "team": "ARI",
    "player": "Zaven Collins",
@@ -960,6 +968,14 @@
   },
   {
    "team": "HOU",
+   "player": "Kayshon Boutte",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",
+   "date": "2026-12-03T22:36Z"
+  },
+  {
+   "team": "HOU",
    "player": "David Montgomery",
    "pos": "RB",
    "status": "Questionable",
@@ -1005,14 +1021,6 @@
    "status": "Doubtful",
    "detail": "Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",
    "date": "2026-12-02T20:49Z"
-  },
-  {
-   "team": "HOU",
-   "player": "Kayshon Boutte",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports.",
-   "date": "2026-12-02T20:16Z"
   },
   {
    "team": "HOU",
@@ -1096,6 +1104,14 @@
   },
   {
    "team": "JAX",
+   "player": "Jakobi Meyers",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Meyers (ankle) remained limited at practice Thursday.",
+   "date": "2026-12-03T22:49Z"
+  },
+  {
+   "team": "JAX",
    "player": "Parker Washington",
    "pos": "WR",
    "status": "Questionable",
@@ -1157,14 +1173,6 @@
    "status": "Out",
    "detail": "Jones (knee) sustained a season-ending ACL tear in the Jaguars' win over the Titans on Sunday, Ryan O'Halloran of The Florida Times-Union reports.",
    "date": "2026-12-03T00:10Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Jakobi Meyers",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Meyers (ankle) was listed as a limited participant on Wednesday's injury report.",
-   "date": "2026-12-02T21:10Z"
   },
   {
    "team": "JAX",
@@ -1304,19 +1312,19 @@
   },
   {
    "team": "LAC",
+   "player": "Tre' Harris",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Harris (back) remained limited at practice Thursday.",
+   "date": "2026-12-03T23:12Z"
+  },
+  {
+   "team": "LAC",
    "player": "Justin Herbert",
    "pos": "QB",
    "status": "Questionable",
    "detail": "Herbert (concussion) was listed as a full participant in Thursday's practice.",
    "date": "2026-12-03T22:13Z"
-  },
-  {
-   "team": "LAC",
-   "player": "Tuli Tuipulotu",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Tuipulotu (ankle) was a limited participant at the Chargers' practice Wednesday.",
-   "date": "2026-12-03T02:15Z"
   },
   {
    "team": "LAC",
@@ -1349,14 +1357,6 @@
    "status": "Questionable",
    "detail": "Davis (concussion) did not participate in Wednesday's practice, Noah Furtado of The Athletic reports.",
    "date": "2026-12-03T00:20Z"
-  },
-  {
-   "team": "LAC",
-   "player": "Tre' Harris",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Harris (back) was a limited participant in Wednesday's practice.",
-   "date": "2026-12-03T00:06Z"
   },
   {
    "team": "LAC",
@@ -1568,14 +1568,6 @@
   },
   {
    "team": "MIA",
-   "player": "Ollie Gordon II",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",
-   "date": "2026-12-02T23:17Z"
-  },
-  {
-   "team": "MIA",
    "player": "Ronnie Harrison Jr.",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -1608,19 +1600,19 @@
   },
   {
    "team": "MIN",
+   "player": "Myles Price",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Price (groin) did not participate in practice Thursday.",
+   "date": "2026-12-03T22:50Z"
+  },
+  {
+   "team": "MIN",
    "player": "Jordan Addison",
    "pos": "WR",
    "status": "Questionable",
    "detail": "Addison (thumb) was listed as a limited participant in Thursday's practice.",
    "date": "2026-12-03T21:57Z"
-  },
-  {
-   "team": "MIN",
-   "player": "Myles Price",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Price (groin) was a limited participant in Minnesota's practice Wednesday,Ben Goessling of The Minnesota Star Tribune reports.",
-   "date": "2026-12-03T02:18Z"
   },
   {
    "team": "MIN",
@@ -1928,27 +1920,27 @@
   },
   {
    "team": "PHI",
-   "player": "Dallas Goedert",
-   "pos": "TE",
-   "status": "Doubtful",
-   "detail": "Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-   "date": "2026-12-03T20:00Z"
+   "player": "DeVonta Smith",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Smith (glute/elbow) was listed as a limited participant in Thursday's practice.",
+   "date": "2026-12-03T22:45Z"
   },
   {
    "team": "PHI",
    "player": "Saquon Barkley",
    "pos": "RB",
    "status": "Questionable",
-   "detail": "Barkley (neck) was on the field to begin Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-   "date": "2026-12-03T19:49Z"
+   "detail": "Barkley (neck) was listed as a limited participant in Thursday's practice.",
+   "date": "2026-12-03T22:42Z"
   },
   {
    "team": "PHI",
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Smith (glute/elbow) was on the field for the start of Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-   "date": "2026-12-03T19:45Z"
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Doubtful",
+   "detail": "Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
+   "date": "2026-12-03T20:00Z"
   },
   {
    "team": "PHI",
@@ -2002,14 +1994,6 @@
    "team": "PHI",
    "player": "Smael Mondon Jr.",
    "pos": "LB",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-02T22:53Z"
-  },
-  {
-   "team": "PHI",
-   "player": "Michael Carter II",
-   "pos": "CB",
    "status": "Questionable",
    "detail": "questionable",
    "date": "2026-12-02T22:53Z"
@@ -2080,6 +2064,46 @@
   },
   {
    "team": "SF",
+   "player": "Jordan Watkins",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Watkins (groin) was a limited participant in Thursday's practice.",
+   "date": "2026-12-03T23:34Z"
+  },
+  {
+   "team": "SF",
+   "player": "Mac Jones",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "Jones (ankle) was a limited participant in Thursday's practice.",
+   "date": "2026-12-03T23:21Z"
+  },
+  {
+   "team": "SF",
+   "player": "Mike Evans",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",
+   "date": "2026-12-03T23:01Z"
+  },
+  {
+   "team": "SF",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "status": "Questionable",
+   "detail": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports.",
+   "date": "2026-12-03T22:59Z"
+  },
+  {
+   "team": "SF",
+   "player": "Ji'Ayir Brown",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports.",
+   "date": "2026-12-03T22:41Z"
+  },
+  {
+   "team": "SF",
    "player": "Dre Greenlaw",
    "pos": "LB",
    "status": "Questionable",
@@ -2091,31 +2115,15 @@
    "player": "Deebo Samuel Sr.",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Samuel (shoulder) was out for Thursday's practice, Matt Barrows of The Athletic reports.",
+   "detail": "Samuel (shoulder) remained sidelined for Thursday's practice, Matt Barrows of The Athletic reports.",
    "date": "2026-12-03T21:50Z"
-  },
-  {
-   "team": "SF",
-   "player": "Mike Evans",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Evans (Achilles) was present for the walkthrough portion of Thursday's practice but wasn't seen mixing into drills, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-03T21:44Z"
-  },
-  {
-   "team": "SF",
-   "player": "Brock Purdy",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Purdy (ankle) appeared to be taking more reps than fellow quarterback Mac Jones (ankle) during the early portion of Thursday's practice and \"seems good to go\" for Sunday's game against the Giants, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-03T21:42Z"
   },
   {
    "team": "SF",
    "player": "Siran Neal",
    "pos": "S",
    "status": "Questionable",
-   "detail": "Neal (knee) did not participate in Wednesday's practice, Matt Barrows of The Athletic reports.",
+   "detail": "Neal didn't participate in Wednesday's practice due to knee and foot injuries, Matt Barrows of The Athletic reports.",
    "date": "2026-12-03T03:18Z"
   },
   {
@@ -2144,14 +2152,6 @@
   },
   {
    "team": "SF",
-   "player": "Ji'Ayir Brown",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-02T23:15Z"
-  },
-  {
-   "team": "SF",
    "player": "De'Zhaun Stribling",
    "pos": "WR",
    "status": "Injured Reserve",
@@ -2160,27 +2160,11 @@
   },
   {
    "team": "SF",
-   "player": "Mac Jones",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports.",
-   "date": "2026-12-02T19:30Z"
-  },
-  {
-   "team": "SF",
    "player": "Dominick Puni",
    "pos": "G",
    "status": "Doubtful",
    "detail": "Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",
    "date": "2026-12-01T01:17Z"
-  },
-  {
-   "team": "SF",
-   "player": "Jordan Watkins",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "49ers coach Kyle Shanahan said Monday that Watkins (groin) has a \"good chance\" to practice Wednesday, Nick Wagoner of ESPN.com reports.",
-   "date": "2026-11-30T22:37Z"
   },
   {
    "team": "SEA",
@@ -2232,14 +2216,6 @@
   },
   {
    "team": "TB",
-   "player": "Calijah Kancey",
-   "pos": "DT",
-   "status": "Questionable",
-   "detail": "questionable",
-   "date": "2026-12-02T23:23Z"
-  },
-  {
-   "team": "TB",
    "player": "Jalen McMillan",
    "pos": "WR",
    "status": "Injured Reserve",
@@ -2253,14 +2229,6 @@
    "status": "Injured Reserve",
    "detail": "Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",
    "date": "2026-12-02T21:06Z"
-  },
-  {
-   "team": "TB",
-   "player": "SirVocea Dennis",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Dennis (back) is inactive for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",
-   "date": "2026-12-01T00:16Z"
   },
   {
    "team": "TB",
@@ -2405,6 +2373,655 @@
    "status": "Questionable",
    "detail": "Head coach Dan Quinn stated Kaho suffered a hamstring injury late in Sunday's 27-17 win over Arizona, Ben Standig reports.",
    "date": "2026-11-30T01:38Z"
+  }
+ ],
+ "kalshi": [
+  {
+   "event": "KXNFLGAME-26DEC03KCLAR",
+   "title": "Kansas City vs Los Angeles R",
+   "team": "Los Angeles R",
+   "prob": 0.505,
+   "prev": 0.47,
+   "volume": 8370365.69,
+   "volume_24h": 7653211.79,
+   "open_interest": 8203180.82
+  },
+  {
+   "event": "KXNFLGAME-26DEC03KCLAR",
+   "title": "Kansas City vs Los Angeles R",
+   "team": "Kansas City",
+   "prob": 0.495,
+   "prev": 0.54,
+   "volume": 4825318.19,
+   "volume_24h": 3897120.31,
+   "open_interest": 4251766.71
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CINCLE",
+   "title": "Cincinnati vs Cleveland",
+   "team": "Cleveland",
+   "prob": 0.245,
+   "prev": 0.26,
+   "volume": 120473.2,
+   "volume_24h": 24073.44,
+   "open_interest": 106443.27
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CINCLE",
+   "title": "Cincinnati vs Cleveland",
+   "team": "Cincinnati",
+   "prob": 0.755,
+   "prev": 0.76,
+   "volume": 106660.48,
+   "volume_24h": 32797.68,
+   "open_interest": 95060.4
+  },
+  {
+   "event": "KXNFLGAME-26DEC06DETATL",
+   "title": "Detroit vs Atlanta",
+   "team": "Atlanta",
+   "prob": 0.305,
+   "prev": 0.31,
+   "volume": 19887.27,
+   "volume_24h": 3624.52,
+   "open_interest": 16764.56
+  },
+  {
+   "event": "KXNFLGAME-26DEC06DETATL",
+   "title": "Detroit vs Atlanta",
+   "team": "Detroit",
+   "prob": 0.695,
+   "prev": 0.7,
+   "volume": 108864.98,
+   "volume_24h": 40953.5,
+   "open_interest": 100712.22
+  },
+  {
+   "event": "KXNFLGAME-26DEC06GBNO",
+   "title": "Green Bay vs New Orleans",
+   "team": "New Orleans",
+   "prob": 0.275,
+   "prev": 0.28,
+   "volume": 88804.38,
+   "volume_24h": 5623.34,
+   "open_interest": 66454.56
+  },
+  {
+   "event": "KXNFLGAME-26DEC06GBNO",
+   "title": "Green Bay vs New Orleans",
+   "team": "Green Bay",
+   "prob": 0.725,
+   "prev": 0.73,
+   "volume": 120077.09,
+   "volume_24h": 17152.6,
+   "open_interest": 107285.93
+  },
+  {
+   "event": "KXNFLGAME-26DEC06JACCHI",
+   "title": "Jacksonville vs Chicago",
+   "team": "Chicago",
+   "prob": 0.605,
+   "prev": 0.6,
+   "volume": 152171.84,
+   "volume_24h": 22799.56,
+   "open_interest": 132615.45
+  },
+  {
+   "event": "KXNFLGAME-26DEC06JACCHI",
+   "title": "Jacksonville vs Chicago",
+   "team": "Jacksonville",
+   "prob": 0.395,
+   "prev": 0.41,
+   "volume": 133903.26,
+   "volume_24h": 35217.72,
+   "open_interest": 118720.65
+  },
+  {
+   "event": "KXNFLGAME-26DEC06LACTB",
+   "title": "Los Angeles C vs Tampa Bay",
+   "team": "Tampa Bay",
+   "prob": 0.725,
+   "prev": 0.74,
+   "volume": 17192.54,
+   "volume_24h": 2573.68,
+   "open_interest": 14302.73
+  },
+  {
+   "event": "KXNFLGAME-26DEC06LACTB",
+   "title": "Los Angeles C vs Tampa Bay",
+   "team": "Los Angeles C",
+   "prob": 0.275,
+   "prev": 0.27,
+   "volume": 92473.22,
+   "volume_24h": 13023.53,
+   "open_interest": 83050.49
+  },
+  {
+   "event": "KXNFLGAME-26DEC06SFNYG",
+   "title": "San Francisco vs New York G",
+   "team": "New York G",
+   "prob": 0.275,
+   "prev": 0.29,
+   "volume": 497918.64,
+   "volume_24h": 129898.91,
+   "open_interest": 434452.74
+  },
+  {
+   "event": "KXNFLGAME-26DEC06SFNYG",
+   "title": "San Francisco vs New York G",
+   "team": "San Francisco",
+   "prob": 0.725,
+   "prev": 0.73,
+   "volume": 402336.42,
+   "volume_24h": 84519.86,
+   "open_interest": 285081.95
+  },
+  {
+   "event": "KXNFLGAME-26DEC06WASTEN",
+   "title": "Washington vs Tennessee",
+   "team": "Tennessee",
+   "prob": 0.345,
+   "prev": 0.34,
+   "volume": 14339.75,
+   "volume_24h": 2917.28,
+   "open_interest": 10530.63
+  },
+  {
+   "event": "KXNFLGAME-26DEC06WASTEN",
+   "title": "Washington vs Tennessee",
+   "team": "Washington",
+   "prob": 0.655,
+   "prev": 0.68,
+   "volume": 42926.19,
+   "volume_24h": 7226.6,
+   "open_interest": 34704.08
+  },
+  {
+   "event": "KXNFLGAME-26DEC06MIADEN",
+   "title": "Miami vs Denver",
+   "team": "Denver",
+   "prob": 0.915,
+   "prev": 0.92,
+   "volume": 99716.1,
+   "volume_24h": 19584.22,
+   "open_interest": 78198.57
+  },
+  {
+   "event": "KXNFLGAME-26DEC06MIADEN",
+   "title": "Miami vs Denver",
+   "team": "Miami",
+   "prob": 0.085,
+   "prev": 0.09,
+   "volume": 521125.91,
+   "volume_24h": 188378.41,
+   "open_interest": 434626.77
+  },
+  {
+   "event": "KXNFLGAME-26DEC06PHIARI",
+   "title": "Philadelphia vs Arizona",
+   "team": "Arizona",
+   "prob": 0.335,
+   "prev": 0.33,
+   "volume": 64548.31,
+   "volume_24h": 4345.39,
+   "open_interest": 52362.72
+  },
+  {
+   "event": "KXNFLGAME-26DEC06PHIARI",
+   "title": "Philadelphia vs Arizona",
+   "team": "Philadelphia",
+   "prob": 0.665,
+   "prev": 0.67,
+   "volume": 35554.92,
+   "volume_24h": 16520.33,
+   "open_interest": 30864.39
+  },
+  {
+   "event": "KXNFLGAME-26DEC06BUFNE",
+   "title": "Buffalo vs New England",
+   "team": "New England",
+   "prob": 0.195,
+   "prev": 0.19,
+   "volume": 144355.03,
+   "volume_24h": 23854.01,
+   "open_interest": 104533.64
+  },
+  {
+   "event": "KXNFLGAME-26DEC06BUFNE",
+   "title": "Buffalo vs New England",
+   "team": "Buffalo",
+   "prob": 0.805,
+   "prev": 0.82,
+   "volume": 76962.84,
+   "volume_24h": 9131.43,
+   "open_interest": 53724.28
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CARMIN",
+   "title": "Carolina vs Minnesota",
+   "team": "Minnesota",
+   "prob": 0.735,
+   "prev": 0.74,
+   "volume": 35839.05,
+   "volume_24h": 7606.43,
+   "open_interest": 31838.21
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CARMIN",
+   "title": "Carolina vs Minnesota",
+   "team": "Carolina",
+   "prob": 0.265,
+   "prev": 0.27,
+   "volume": 102119.23,
+   "volume_24h": 25387.43,
+   "open_interest": 82962.41
+  },
+  {
+   "event": "KXNFLGAME-26DEC06HOUPIT",
+   "title": "Houston vs Pittsburgh",
+   "team": "Pittsburgh",
+   "prob": 0.445,
+   "prev": 0.45,
+   "volume": 132349.38,
+   "volume_24h": 20420.11,
+   "open_interest": 116323.35
+  },
+  {
+   "event": "KXNFLGAME-26DEC06HOUPIT",
+   "title": "Houston vs Pittsburgh",
+   "team": "Houston",
+   "prob": 0.555,
+   "prev": 0.56,
+   "volume": 351063.71,
+   "volume_24h": 10375.26,
+   "open_interest": 345290.09
+  },
+  {
+   "event": "KXNFLGAME-26DEC07DALSEA",
+   "title": "Dallas vs Seattle",
+   "team": "Seattle",
+   "prob": 0.725,
+   "prev": 0.73,
+   "volume": 28210.85,
+   "volume_24h": 7418.87,
+   "open_interest": 24255.91
+  },
+  {
+   "event": "KXNFLGAME-26DEC07DALSEA",
+   "title": "Dallas vs Seattle",
+   "team": "Dallas",
+   "prob": 0.275,
+   "prev": 0.28,
+   "volume": 177048.78,
+   "volume_24h": 37459.9,
+   "open_interest": 144289.45
+  },
+  {
+   "event": "KXNFLGAME-26DEC10MINNE",
+   "title": "Minnesota vs New England",
+   "team": "New England",
+   "prob": 0.285,
+   "prev": 0.3,
+   "volume": 3264.73,
+   "volume_24h": 1024.02,
+   "open_interest": 3243.64
+  },
+  {
+   "event": "KXNFLGAME-26DEC10MINNE",
+   "title": "Minnesota vs New England",
+   "team": "Minnesota",
+   "prob": 0.715,
+   "prev": 0.72,
+   "volume": 2603.09,
+   "volume_24h": 930.09,
+   "open_interest": 1961.41
+  },
+  {
+   "event": "KXNFLGAME-26DEC13ATLCLE",
+   "title": "Atlanta vs Cleveland",
+   "team": "Cleveland",
+   "prob": 0.525,
+   "prev": 0.53,
+   "volume": 506.55,
+   "volume_24h": 164.64,
+   "open_interest": 493.02
+  },
+  {
+   "event": "KXNFLGAME-26DEC13ATLCLE",
+   "title": "Atlanta vs Cleveland",
+   "team": "Atlanta",
+   "prob": 0.475,
+   "prev": 0.49,
+   "volume": 474.23,
+   "volume_24h": 26.83,
+   "open_interest": 442.05
+  },
+  {
+   "event": "KXNFLGAME-26DEC13CHIMIA",
+   "title": "Chicago vs Miami",
+   "team": "Miami",
+   "prob": 0.09,
+   "prev": 0.09,
+   "volume": 9428.2,
+   "volume_24h": 4191.26,
+   "open_interest": 8555.46
+  },
+  {
+   "event": "KXNFLGAME-26DEC13CHIMIA",
+   "title": "Chicago vs Miami",
+   "team": "Chicago",
+   "prob": 0.915,
+   "prev": 0.93,
+   "volume": 4896.33,
+   "volume_24h": 874.12,
+   "open_interest": 4202.88
+  },
+  {
+   "event": "KXNFLGAME-26DEC13DENNYJ",
+   "title": "Denver vs New York J",
+   "team": "New York J",
+   "prob": 0.385,
+   "prev": 0.39,
+   "volume": 661.8,
+   "volume_24h": 311.2,
+   "open_interest": 423.79
+  },
+  {
+   "event": "KXNFLGAME-26DEC13DENNYJ",
+   "title": "Denver vs New York J",
+   "team": "Denver",
+   "prob": 0.61,
+   "prev": 0.63,
+   "volume": 785.26,
+   "volume_24h": 420.81,
+   "open_interest": 685.81
+  },
+  {
+   "event": "KXNFLGAME-26DEC13HOUWAS",
+   "title": "Houston vs Washington",
+   "team": "Washington",
+   "prob": 0.455,
+   "prev": 0.46,
+   "volume": 1679.88,
+   "volume_24h": 592.09,
+   "open_interest": 1674.82
+  },
+  {
+   "event": "KXNFLGAME-26DEC13HOUWAS",
+   "title": "Houston vs Washington",
+   "team": "Houston",
+   "prob": 0.55,
+   "prev": 0.55,
+   "volume": 1018.76,
+   "volume_24h": 231.04,
+   "open_interest": 996.23
+  },
+  {
+   "event": "KXNFLGAME-26DEC13INDPHI",
+   "title": "Indianapolis vs Philadelphia",
+   "team": "Philadelphia",
+   "prob": 0.635,
+   "prev": 0.64,
+   "volume": 1386.03,
+   "volume_24h": 310.43,
+   "open_interest": 1384.59
+  },
+  {
+   "event": "KXNFLGAME-26DEC13INDPHI",
+   "title": "Indianapolis vs Philadelphia",
+   "team": "Indianapolis",
+   "prob": 0.365,
+   "prev": 0.38,
+   "volume": 1653.44,
+   "volume_24h": 178.7,
+   "open_interest": 1322.08
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NOCAR",
+   "title": "New Orleans vs Carolina",
+   "team": "Carolina",
+   "prob": 0.72,
+   "prev": 0.73,
+   "volume": 134.89,
+   "volume_24h": 34.39,
+   "open_interest": 106.11
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NOCAR",
+   "title": "New Orleans vs Carolina",
+   "team": "New Orleans",
+   "prob": 0.28,
+   "prev": 0.29,
+   "volume": 813.85,
+   "volume_24h": 155.85,
+   "open_interest": 812.83
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TBBAL",
+   "title": "Tampa Bay vs Baltimore",
+   "team": "Baltimore",
+   "prob": 0.555,
+   "prev": 0.56,
+   "volume": 2884.2,
+   "volume_24h": 668.57,
+   "open_interest": 2115.81
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TBBAL",
+   "title": "Tampa Bay vs Baltimore",
+   "team": "Tampa Bay",
+   "prob": 0.45,
+   "prev": 0.46,
+   "volume": 5252.31,
+   "volume_24h": 135.04,
+   "open_interest": 4176.53
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TENDET",
+   "title": "Tennessee vs Detroit",
+   "team": "Detroit",
+   "prob": 0.855,
+   "prev": 0.85,
+   "volume": 72780.1,
+   "volume_24h": 4914.67,
+   "open_interest": 41651.64
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TENDET",
+   "title": "Tennessee vs Detroit",
+   "team": "Tennessee",
+   "prob": 0.145,
+   "prev": 0.14,
+   "volume": 87768.05,
+   "volume_24h": 3891.69,
+   "open_interest": 73380.31
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LACLV",
+   "title": "Los Angeles C vs Las Vegas",
+   "team": "Las Vegas",
+   "prob": 0.625,
+   "prev": 0.63,
+   "volume": 6485.13,
+   "volume_24h": 2694.45,
+   "open_interest": 6283.77
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LACLV",
+   "title": "Los Angeles C vs Las Vegas",
+   "team": "Los Angeles C",
+   "prob": 0.375,
+   "prev": 0.38,
+   "volume": 794.63,
+   "volume_24h": 323.17,
+   "open_interest": 639.73
+  },
+  {
+   "event": "KXNFLGAME-26DEC13KCCIN",
+   "title": "Kansas City vs Cincinnati",
+   "team": "Cincinnati",
+   "prob": 0.515,
+   "prev": 0.53,
+   "volume": 1622.88,
+   "volume_24h": 232.99,
+   "open_interest": 1143.16
+  },
+  {
+   "event": "KXNFLGAME-26DEC13KCCIN",
+   "title": "Kansas City vs Cincinnati",
+   "team": "Kansas City",
+   "prob": 0.48,
+   "prev": 0.49,
+   "volume": 20499.77,
+   "volume_24h": 1068.71,
+   "open_interest": 15478.75
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LARSF",
+   "title": "Los Angeles R vs San Francisco",
+   "team": "San Francisco",
+   "prob": 0.64,
+   "prev": 0.65,
+   "volume": 4953.11,
+   "volume_24h": 1600.78,
+   "open_interest": 4939.17
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LARSF",
+   "title": "Los Angeles R vs San Francisco",
+   "team": "Los Angeles R",
+   "prob": 0.36,
+   "prev": 0.37,
+   "volume": 691.84,
+   "volume_24h": 278.74,
+   "open_interest": 636.66
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NYGSEA",
+   "title": "New York G vs Seattle",
+   "team": "Seattle",
+   "prob": 0.74,
+   "prev": 0.75,
+   "volume": 610.38,
+   "volume_24h": 86.39,
+   "open_interest": 607.45
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NYGSEA",
+   "title": "New York G vs Seattle",
+   "team": "New York G",
+   "prob": 0.26,
+   "prev": 0.27,
+   "volume": 5105.91,
+   "volume_24h": 999.73,
+   "open_interest": 4742.24
+  },
+  {
+   "event": "KXNFLGAME-26DEC13BUFGB",
+   "title": "Buffalo vs Green Bay",
+   "team": "Green Bay",
+   "prob": 0.4,
+   "prev": 0.43,
+   "volume": 795.5,
+   "volume_24h": 330.94,
+   "open_interest": 668.29
+  },
+  {
+   "event": "KXNFLGAME-26DEC13BUFGB",
+   "title": "Buffalo vs Green Bay",
+   "team": "Buffalo",
+   "prob": 0.595,
+   "prev": 0.6,
+   "volume": 2772.56,
+   "volume_24h": 642.73,
+   "open_interest": 2751.23
+  },
+  {
+   "event": "KXNFLGAME-26DEC14PITJAC",
+   "title": "Pittsburgh vs Jacksonville",
+   "team": "Jacksonville",
+   "prob": 0.725,
+   "prev": 0.74,
+   "volume": 253.21,
+   "volume_24h": 16.56,
+   "open_interest": 173.61
+  },
+  {
+   "event": "KXNFLGAME-26DEC14PITJAC",
+   "title": "Pittsburgh vs Jacksonville",
+   "team": "Pittsburgh",
+   "prob": 0.27,
+   "prev": 0.28,
+   "volume": 1766.78,
+   "volume_24h": 1150.81,
+   "open_interest": 1729.76
+  }
+ ],
+ "weather": [
+  {
+   "game": "KC @ LAR",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "DET @ ATL",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "JAX @ CHI",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "CIN @ CLE",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "WSH @ TEN",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "GB @ NO",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "SF @ NYG",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "LAC @ TB",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "MIA @ DEN",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "PHI @ ARI",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "CAR @ MIN",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "BUF @ NE",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "HOU @ PIT",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
   }
  ],
  "lines": [
@@ -2697,693 +3314,6 @@
    "total": 42.5,
    "home_win_prob": 0.719,
    "books": 5
-  }
- ],
- "kalshi": [
-  {
-   "event": "KXNFLGAME-26DEC03KCLAR",
-   "title": "Kansas City vs Los Angeles R",
-   "team": "Los Angeles R",
-   "prob": 0.505,
-   "prev": 0.46,
-   "volume": 7904753.05,
-   "volume_24h": 7222839.6,
-   "open_interest": 7746277.93
-  },
-  {
-   "event": "KXNFLGAME-26DEC03KCLAR",
-   "title": "Kansas City vs Los Angeles R",
-   "team": "Kansas City",
-   "prob": 0.495,
-   "prev": 0.54,
-   "volume": 3811107.51,
-   "volume_24h": 2994469.29,
-   "open_interest": 3260636.57
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CINCLE",
-   "title": "Cincinnati vs Cleveland",
-   "team": "Cleveland",
-   "prob": 0.245,
-   "prev": 0.25,
-   "volume": 119251.82,
-   "volume_24h": 24389.14,
-   "open_interest": 105240.81
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CINCLE",
-   "title": "Cincinnati vs Cleveland",
-   "team": "Cincinnati",
-   "prob": 0.755,
-   "prev": 0.76,
-   "volume": 80350.85,
-   "volume_24h": 6881.64,
-   "open_interest": 69363.76
-  },
-  {
-   "event": "KXNFLGAME-26DEC06DETATL",
-   "title": "Detroit vs Atlanta",
-   "team": "Atlanta",
-   "prob": 0.305,
-   "prev": 0.31,
-   "volume": 19775.34,
-   "volume_24h": 4270.8,
-   "open_interest": 16674.63
-  },
-  {
-   "event": "KXNFLGAME-26DEC06DETATL",
-   "title": "Detroit vs Atlanta",
-   "team": "Detroit",
-   "prob": 0.695,
-   "prev": 0.7,
-   "volume": 78851.69,
-   "volume_24h": 11423.91,
-   "open_interest": 71387.16
-  },
-  {
-   "event": "KXNFLGAME-26DEC06GBNO",
-   "title": "Green Bay vs New Orleans",
-   "team": "New Orleans",
-   "prob": 0.275,
-   "prev": 0.28,
-   "volume": 88646.18,
-   "volume_24h": 5922.27,
-   "open_interest": 66313.36
-  },
-  {
-   "event": "KXNFLGAME-26DEC06GBNO",
-   "title": "Green Bay vs New Orleans",
-   "team": "Green Bay",
-   "prob": 0.725,
-   "prev": 0.73,
-   "volume": 119536.46,
-   "volume_24h": 16936.07,
-   "open_interest": 106755.47
-  },
-  {
-   "event": "KXNFLGAME-26DEC06JACCHI",
-   "title": "Jacksonville vs Chicago",
-   "team": "Chicago",
-   "prob": 0.605,
-   "prev": 0.61,
-   "volume": 151412.0,
-   "volume_24h": 22868.33,
-   "open_interest": 131876.25
-  },
-  {
-   "event": "KXNFLGAME-26DEC06JACCHI",
-   "title": "Jacksonville vs Chicago",
-   "team": "Jacksonville",
-   "prob": 0.395,
-   "prev": 0.41,
-   "volume": 132498.46,
-   "volume_24h": 34500.6,
-   "open_interest": 117369.27
-  },
-  {
-   "event": "KXNFLGAME-26DEC06LACTB",
-   "title": "Los Angeles C vs Tampa Bay",
-   "team": "Tampa Bay",
-   "prob": 0.725,
-   "prev": 0.74,
-   "volume": 17001.78,
-   "volume_24h": 2889.77,
-   "open_interest": 14111.97
-  },
-  {
-   "event": "KXNFLGAME-26DEC06LACTB",
-   "title": "Los Angeles C vs Tampa Bay",
-   "team": "Los Angeles C",
-   "prob": 0.275,
-   "prev": 0.27,
-   "volume": 90103.43,
-   "volume_24h": 11761.89,
-   "open_interest": 80957.75
-  },
-  {
-   "event": "KXNFLGAME-26DEC06SFNYG",
-   "title": "San Francisco vs New York G",
-   "team": "New York G",
-   "prob": 0.275,
-   "prev": 0.29,
-   "volume": 490473.2,
-   "volume_24h": 129567.14,
-   "open_interest": 428557.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC06SFNYG",
-   "title": "San Francisco vs New York G",
-   "team": "San Francisco",
-   "prob": 0.725,
-   "prev": 0.73,
-   "volume": 395403.83,
-   "volume_24h": 80117.1,
-   "open_interest": 281601.85
-  },
-  {
-   "event": "KXNFLGAME-26DEC06WASTEN",
-   "title": "Washington vs Tennessee",
-   "team": "Tennessee",
-   "prob": 0.345,
-   "prev": 0.33,
-   "volume": 14084.89,
-   "volume_24h": 3056.66,
-   "open_interest": 10275.77
-  },
-  {
-   "event": "KXNFLGAME-26DEC06WASTEN",
-   "title": "Washington vs Tennessee",
-   "team": "Washington",
-   "prob": 0.655,
-   "prev": 0.68,
-   "volume": 42624.74,
-   "volume_24h": 7172.61,
-   "open_interest": 34441.1
-  },
-  {
-   "event": "KXNFLGAME-26DEC06MIADEN",
-   "title": "Miami vs Denver",
-   "team": "Denver",
-   "prob": 0.915,
-   "prev": 0.92,
-   "volume": 98075.07,
-   "volume_24h": 22407.47,
-   "open_interest": 77007.42
-  },
-  {
-   "event": "KXNFLGAME-26DEC06MIADEN",
-   "title": "Miami vs Denver",
-   "team": "Miami",
-   "prob": 0.085,
-   "prev": 0.09,
-   "volume": 509966.42,
-   "volume_24h": 180650.14,
-   "open_interest": 424819.4
-  },
-  {
-   "event": "KXNFLGAME-26DEC06PHIARI",
-   "title": "Philadelphia vs Arizona",
-   "team": "Arizona",
-   "prob": 0.335,
-   "prev": 0.33,
-   "volume": 64262.58,
-   "volume_24h": 4700.1,
-   "open_interest": 52076.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC06PHIARI",
-   "title": "Philadelphia vs Arizona",
-   "team": "Philadelphia",
-   "prob": 0.665,
-   "prev": 0.67,
-   "volume": 35120.62,
-   "volume_24h": 16386.96,
-   "open_interest": 30430.09
-  },
-  {
-   "event": "KXNFLGAME-26DEC06BUFNE",
-   "title": "Buffalo vs New England",
-   "team": "New England",
-   "prob": 0.195,
-   "prev": 0.19,
-   "volume": 143442.37,
-   "volume_24h": 24198.34,
-   "open_interest": 103666.98
-  },
-  {
-   "event": "KXNFLGAME-26DEC06BUFNE",
-   "title": "Buffalo vs New England",
-   "team": "Buffalo",
-   "prob": 0.805,
-   "prev": 0.82,
-   "volume": 76549.85,
-   "volume_24h": 10265.02,
-   "open_interest": 53334.96
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CARMIN",
-   "title": "Carolina vs Minnesota",
-   "team": "Minnesota",
-   "prob": 0.735,
-   "prev": 0.74,
-   "volume": 35184.22,
-   "volume_24h": 7202.43,
-   "open_interest": 31239.11
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CARMIN",
-   "title": "Carolina vs Minnesota",
-   "team": "Carolina",
-   "prob": 0.265,
-   "prev": 0.26,
-   "volume": 100845.59,
-   "volume_24h": 25165.98,
-   "open_interest": 81731.81
-  },
-  {
-   "event": "KXNFLGAME-26DEC06HOUPIT",
-   "title": "Houston vs Pittsburgh",
-   "team": "Pittsburgh",
-   "prob": 0.445,
-   "prev": 0.44,
-   "volume": 131199.82,
-   "volume_24h": 20531.7,
-   "open_interest": 115299.79
-  },
-  {
-   "event": "KXNFLGAME-26DEC06HOUPIT",
-   "title": "Houston vs Pittsburgh",
-   "team": "Houston",
-   "prob": 0.555,
-   "prev": 0.56,
-   "volume": 350746.76,
-   "volume_24h": 10629.47,
-   "open_interest": 344976.6
-  },
-  {
-   "event": "KXNFLGAME-26DEC07DALSEA",
-   "title": "Dallas vs Seattle",
-   "team": "Seattle",
-   "prob": 0.725,
-   "prev": 0.73,
-   "volume": 27586.84,
-   "volume_24h": 7208.34,
-   "open_interest": 23645.32
-  },
-  {
-   "event": "KXNFLGAME-26DEC07DALSEA",
-   "title": "Dallas vs Seattle",
-   "team": "Dallas",
-   "prob": 0.275,
-   "prev": 0.28,
-   "volume": 175132.57,
-   "volume_24h": 37712.61,
-   "open_interest": 142722.36
-  },
-  {
-   "event": "KXNFLGAME-26DEC10MINNE",
-   "title": "Minnesota vs New England",
-   "team": "New England",
-   "prob": 0.29,
-   "prev": 0.3,
-   "volume": 3229.76,
-   "volume_24h": 1099.7,
-   "open_interest": 3208.67
-  },
-  {
-   "event": "KXNFLGAME-26DEC10MINNE",
-   "title": "Minnesota vs New England",
-   "team": "Minnesota",
-   "prob": 0.715,
-   "prev": 0.72,
-   "volume": 2576.12,
-   "volume_24h": 910.06,
-   "open_interest": 1934.44
-  },
-  {
-   "event": "KXNFLGAME-26DEC13ATLCLE",
-   "title": "Atlanta vs Cleveland",
-   "team": "Cleveland",
-   "prob": 0.525,
-   "prev": 0.54,
-   "volume": 506.55,
-   "volume_24h": 164.73,
-   "open_interest": 493.02
-  },
-  {
-   "event": "KXNFLGAME-26DEC13ATLCLE",
-   "title": "Atlanta vs Cleveland",
-   "team": "Atlanta",
-   "prob": 0.48,
-   "prev": 0.47,
-   "volume": 474.23,
-   "volume_24h": 76.16,
-   "open_interest": 442.05
-  },
-  {
-   "event": "KXNFLGAME-26DEC13CHIMIA",
-   "title": "Chicago vs Miami",
-   "team": "Miami",
-   "prob": 0.085,
-   "prev": 0.08,
-   "volume": 9182.93,
-   "volume_24h": 4184.09,
-   "open_interest": 8310.19
-  },
-  {
-   "event": "KXNFLGAME-26DEC13CHIMIA",
-   "title": "Chicago vs Miami",
-   "team": "Chicago",
-   "prob": 0.915,
-   "prev": 0.93,
-   "volume": 4839.05,
-   "volume_24h": 873.09,
-   "open_interest": 4201.8
-  },
-  {
-   "event": "KXNFLGAME-26DEC13DENNYJ",
-   "title": "Denver vs New York J",
-   "team": "New York J",
-   "prob": 0.38,
-   "prev": 0.39,
-   "volume": 661.8,
-   "volume_24h": 339.47,
-   "open_interest": 423.79
-  },
-  {
-   "event": "KXNFLGAME-26DEC13DENNYJ",
-   "title": "Denver vs New York J",
-   "team": "Denver",
-   "prob": 0.62,
-   "prev": 0.63,
-   "volume": 782.12,
-   "volume_24h": 420.96,
-   "open_interest": 682.67
-  },
-  {
-   "event": "KXNFLGAME-26DEC13HOUWAS",
-   "title": "Houston vs Washington",
-   "team": "Washington",
-   "prob": 0.455,
-   "prev": 0.44,
-   "volume": 1669.63,
-   "volume_24h": 591.84,
-   "open_interest": 1664.57
-  },
-  {
-   "event": "KXNFLGAME-26DEC13HOUWAS",
-   "title": "Houston vs Washington",
-   "team": "Houston",
-   "prob": 0.55,
-   "prev": 0.55,
-   "volume": 1018.76,
-   "volume_24h": 231.04,
-   "open_interest": 996.23
-  },
-  {
-   "event": "KXNFLGAME-26DEC13INDPHI",
-   "title": "Indianapolis vs Philadelphia",
-   "team": "Philadelphia",
-   "prob": 0.64,
-   "prev": 0.65,
-   "volume": 1386.03,
-   "volume_24h": 311.77,
-   "open_interest": 1384.59
-  },
-  {
-   "event": "KXNFLGAME-26DEC13INDPHI",
-   "title": "Indianapolis vs Philadelphia",
-   "team": "Indianapolis",
-   "prob": 0.365,
-   "prev": 0.38,
-   "volume": 1588.39,
-   "volume_24h": 176.15,
-   "open_interest": 1319.5
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NOCAR",
-   "title": "New Orleans vs Carolina",
-   "team": "Carolina",
-   "prob": 0.72,
-   "prev": 0.73,
-   "volume": 134.89,
-   "volume_24h": 34.59,
-   "open_interest": 106.11
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NOCAR",
-   "title": "New Orleans vs Carolina",
-   "team": "New Orleans",
-   "prob": 0.28,
-   "prev": 0.29,
-   "volume": 813.85,
-   "volume_24h": 155.85,
-   "open_interest": 812.83
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TBBAL",
-   "title": "Tampa Bay vs Baltimore",
-   "team": "Baltimore",
-   "prob": 0.565,
-   "prev": 0.56,
-   "volume": 2884.2,
-   "volume_24h": 657.54,
-   "open_interest": 2115.81
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TBBAL",
-   "title": "Tampa Bay vs Baltimore",
-   "team": "Tampa Bay",
-   "prob": 0.44,
-   "prev": 0.45,
-   "volume": 5252.31,
-   "volume_24h": 187.3,
-   "open_interest": 4176.53
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TENDET",
-   "title": "Tennessee vs Detroit",
-   "team": "Detroit",
-   "prob": 0.855,
-   "prev": 0.85,
-   "volume": 72134.36,
-   "volume_24h": 4548.23,
-   "open_interest": 41651.64
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TENDET",
-   "title": "Tennessee vs Detroit",
-   "team": "Tennessee",
-   "prob": 0.145,
-   "prev": 0.17,
-   "volume": 87768.05,
-   "volume_24h": 4010.75,
-   "open_interest": 73380.31
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LACLV",
-   "title": "Los Angeles C vs Las Vegas",
-   "team": "Las Vegas",
-   "prob": 0.625,
-   "prev": 0.63,
-   "volume": 6469.77,
-   "volume_24h": 2839.42,
-   "open_interest": 6268.41
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LACLV",
-   "title": "Los Angeles C vs Las Vegas",
-   "team": "Los Angeles C",
-   "prob": 0.375,
-   "prev": 0.39,
-   "volume": 794.63,
-   "volume_24h": 323.17,
-   "open_interest": 639.73
-  },
-  {
-   "event": "KXNFLGAME-26DEC13KCCIN",
-   "title": "Kansas City vs Cincinnati",
-   "team": "Cincinnati",
-   "prob": 0.53,
-   "prev": 0.53,
-   "volume": 1622.88,
-   "volume_24h": 272.74,
-   "open_interest": 1143.16
-  },
-  {
-   "event": "KXNFLGAME-26DEC13KCCIN",
-   "title": "Kansas City vs Cincinnati",
-   "team": "Kansas City",
-   "prob": 0.475,
-   "prev": 0.5,
-   "volume": 20012.93,
-   "volume_24h": 846.11,
-   "open_interest": 14991.93
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LARSF",
-   "title": "Los Angeles R vs San Francisco",
-   "team": "San Francisco",
-   "prob": 0.645,
-   "prev": 0.65,
-   "volume": 4939.8,
-   "volume_24h": 1730.24,
-   "open_interest": 4925.86
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LARSF",
-   "title": "Los Angeles R vs San Francisco",
-   "team": "Los Angeles R",
-   "prob": 0.36,
-   "prev": 0.37,
-   "volume": 678.69,
-   "volume_24h": 265.59,
-   "open_interest": 623.51
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NYGSEA",
-   "title": "New York G vs Seattle",
-   "team": "Seattle",
-   "prob": 0.745,
-   "prev": 0.75,
-   "volume": 610.38,
-   "volume_24h": 86.39,
-   "open_interest": 607.45
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NYGSEA",
-   "title": "New York G vs Seattle",
-   "team": "New York G",
-   "prob": 0.255,
-   "prev": 0.27,
-   "volume": 4985.07,
-   "volume_24h": 902.75,
-   "open_interest": 4621.4
-  },
-  {
-   "event": "KXNFLGAME-26DEC13BUFGB",
-   "title": "Buffalo vs Green Bay",
-   "team": "Green Bay",
-   "prob": 0.405,
-   "prev": 0.42,
-   "volume": 793.22,
-   "volume_24h": 351.02,
-   "open_interest": 668.29
-  },
-  {
-   "event": "KXNFLGAME-26DEC13BUFGB",
-   "title": "Buffalo vs Green Bay",
-   "team": "Buffalo",
-   "prob": 0.595,
-   "prev": 0.6,
-   "volume": 2756.55,
-   "volume_24h": 635.94,
-   "open_interest": 2735.22
-  },
-  {
-   "event": "KXNFLGAME-26DEC14PITJAC",
-   "title": "Pittsburgh vs Jacksonville",
-   "team": "Jacksonville",
-   "prob": 0.73,
-   "prev": 0.72,
-   "volume": 253.21,
-   "volume_24h": 15.81,
-   "open_interest": 173.61
-  },
-  {
-   "event": "KXNFLGAME-26DEC14PITJAC",
-   "title": "Pittsburgh vs Jacksonville",
-   "team": "Pittsburgh",
-   "prob": 0.27,
-   "prev": 0.28,
-   "volume": 1660.78,
-   "volume_24h": 1061.47,
-   "open_interest": 1623.76
-  }
- ],
- "weather": [
-  {
-   "game": "KC @ LAR",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "DET @ ATL",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "JAX @ CHI",
-   "indoor": false,
-   "temp_f": 48,
-   "wind_mph": 7,
-   "gust_mph": 9,
-   "precip_prob": 1.0,
-   "snow": false,
-   "flags": [
-    "RAIN 100%"
-   ],
-   "summary": "48F, wind 7 mph (gusts 9), precip 100% -> RAIN 100%"
-  },
-  {
-   "game": "CIN @ CLE",
-   "indoor": false,
-   "temp_f": 52,
-   "wind_mph": 24,
-   "gust_mph": 46,
-   "precip_prob": 0.94,
-   "snow": false,
-   "flags": [
-    "WIND 24 mph (gusts 46)",
-    "RAIN 94%"
-   ],
-   "summary": "52F, wind 24 mph (gusts 46), precip 94% -> WIND 24 mph (gusts 46), RAIN 94%"
-  },
-  {
-   "game": "WSH @ TEN",
-   "indoor": false,
-   "temp_f": 69,
-   "wind_mph": 16,
-   "gust_mph": 42,
-   "precip_prob": 0.99,
-   "snow": false,
-   "flags": [
-    "WIND 16 mph (gusts 42)",
-    "RAIN 99%"
-   ],
-   "summary": "69F, wind 16 mph (gusts 42), precip 99% -> WIND 16 mph (gusts 42), RAIN 99%"
-  },
-  {
-   "game": "GB @ NO",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "SF @ NYG",
-   "indoor": false,
-   "temp_f": 50,
-   "wind_mph": 12,
-   "gust_mph": 18,
-   "precip_prob": 0.07,
-   "snow": false,
-   "flags": [],
-   "summary": "50F, wind 12 mph (gusts 18), precip 7%"
-  },
-  {
-   "game": "LAC @ TB",
-   "indoor": false,
-   "temp_f": 85,
-   "wind_mph": 11,
-   "gust_mph": 13,
-   "precip_prob": 0.0,
-   "snow": false,
-   "flags": [],
-   "summary": "85F, wind 11 mph (gusts 13), precip 0%"
-  },
-  {
-   "game": "MIA @ DEN",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "PHI @ ARI",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "CAR @ MIN",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "BUF @ NE",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "HOU @ PIT",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
   }
  ]
 }
