@@ -13,9 +13,10 @@
 ## Lost/expiring money
 - Underdog $19.09 bonus funds expired 11/23 (reminders came 11/16 and 11/22). Use bonus funds when reminded.
 
-## Active (as of Sun 11/29)
+## Active (as of Thu 12/3)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| PrizePicks | 40% Profit Boost (opt-in, Rewards tab), player picks, can't combine; Week 13 Sunday picks are already open | Put it on the $10 Sun Power 2 (Henry More 2.5 rec + Allen pass goblin) placed tonight; also K. Walker has a "Taco" discount at 39.5 rush | Thu 12/3 11:59pm | 12/3 |
 | Underdog | No Sweat: next Fantasy pick'em entry refunded up to $5 in bonus funds if it misses (personal promo) | $5 on the next Underdog entry, e.g. MNF Bucky Irving Higher 81.5 rush yds in a 2-pick | not stated; use today | 11/30 |
 | Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
 | Betr | Ghost Token (test promo) on Promotion page | Open Promotion page, claim before it disappears | unknown | 11/26 |
@@ -28,6 +29,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Thu 12/3 3:24pm: PrizePicks 40% Profit Boost (today) -> TEXTED. Betr Free Spins for $20+ on TNF (casino spins, skipped); Betr newsletter skipped.
 - Wed 12/2 3:23pm: nothing usable. Betr "Starting 5" discounts (NBA, Tue only) and Betr casino slot email, both skipped.
 - Tue 12/1 3:23pm: no new promo emails today. Polymarket Tradesgiving ended 11/30; Underdog No Sweat still unused unless played MNF.
 - Mon 11/30 3:23pm: Underdog No Sweat (up to $5 back) -> TEXTED for MNF. Polymarket survey email skipped.
