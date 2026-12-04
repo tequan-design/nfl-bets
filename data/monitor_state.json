@@ -206,6 +206,13 @@
   "injury|Antonio Williams|Out",
   "weather|JAX @ CHI|None",
   "weather|CIN @ CLE|None",
-  "weather|WSH @ TEN|None"
+  "weather|WSH @ TEN|None",
+  "spread_move|Detroit Lions @ Atlanta Falcons|6.5",
+  "spread_move|Kansas City Chiefs @ Cincinnati Bengals|0.0",
+  "injury|Michael Penix Jr.|Questionable",
+  "injury|Tank Dell|Questionable",
+  "injury|Cam Skattebo|Out",
+  "injury|Dallas Goedert|Out",
+  "injury|Jadarian Price|Questionable"
  ]
 }

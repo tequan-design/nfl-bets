@@ -729,8 +729,13 @@
    "at": "2026-12-03T22:48:00Z",
    "what": "game_lines",
    "cost": "3"
+  },
+  {
+   "at": "2026-12-04T22:47:58Z",
+   "what": "game_lines",
+   "cost": "3"
   }
  ],
- "remaining": 430,
- "used": 70
+ "remaining": 427,
+ "used": 73
 }
