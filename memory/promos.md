@@ -16,6 +16,7 @@
 ## Active (as of Thu 12/3)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| PrizePicks | Flex Friday Protected Play (opt-in): lose your Flex and get the net loss back as Bonus Lineups | Use on the Week 13 Flex 5 tonight (swap Dulcich for McCord MORE 146.5) | Fri 12/4 11:59pm | 12/4 |
 | PrizePicks | 40% Profit Boost (opt-in, Rewards tab), player picks, can't combine; Week 13 Sunday picks are already open | Put it on the $10 Sun Power 2 (Henry More 2.5 rec + Allen pass goblin) placed tonight; also K. Walker has a "Taco" discount at 39.5 rush | Thu 12/3 11:59pm | 12/3 |
 | Underdog | No Sweat: next Fantasy pick'em entry refunded up to $5 in bonus funds if it misses (personal promo) | $5 on the next Underdog entry, e.g. MNF Bucky Irving Higher 81.5 rush yds in a 2-pick | not stated; use today | 11/30 |
 | Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
@@ -29,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Fri 12/4 3:24pm: PrizePicks Flex Friday Protected Play -> TEXTED (Week 13 Flex 5). Skipped: Betr casino spins and Grand Race (casino), Polymarket CFB championship newsletter.
 - Thu 12/3 3:24pm: PrizePicks 40% Profit Boost (today) -> TEXTED. Betr Free Spins for $20+ on TNF (casino spins, skipped); Betr newsletter skipped.
 - Wed 12/2 3:23pm: nothing usable. Betr "Starting 5" discounts (NBA, Tue only) and Betr casino slot email, both skipped.
 - Tue 12/1 3:23pm: no new promo emails today. Polymarket Tradesgiving ended 11/30; Underdog No Sweat still unused unless played MNF.

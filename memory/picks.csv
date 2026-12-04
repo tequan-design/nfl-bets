@@ -134,9 +134,10 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Malachi Fields,NYG,SF@NYG,rec_yds,37.5,over,0.56,5,10,0,,,Standard
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Nico Collins,HOU,HOU@PIT,rec_yds,63.5,under,0.58,5,10,0,,,Standard; weather
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Justin Jefferson,MIN,CAR@MIN,rec_yds,83.5,under,0.58,5,10,0,,,Standard
-2026,13,2026-12-02,prizepicks,Flex 5,flex,Greg Dulcich,MIA,MIA@DEN,rec_yds,21.5,over,0.57,5,10,0,,,Standard
+2026,13,2026-12-02,prizepicks,Flex 5,flex,Greg Dulcich,MIA,MIA@DEN,rec_yds,21.5,over,0.57,5,10,0,void,,"swapped Fri (questionable, knee) -> Kyle McCord MORE 146.5 pass yds"
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,DEN,DEN,,ml,,win,0.915,3,3.4,0,,,
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,BUF,BUF,,ml,,win,0.815,3,3.4,0,,,
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.745,3,3.4,0,,,
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.715,3,3.4,0,,,
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.735,3,3.4,0,,,
+2026,13,2026-12-04,prizepicks,Flex 5,flex,Kyle McCord,MIA,MIA@DEN,pass_yds,146.5,over,0.6,5,10,0,,,Standard; MIA 16.5-pt dog throwing late; replaces Dulcich
