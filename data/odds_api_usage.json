@@ -734,8 +734,28 @@
    "at": "2026-12-04T22:47:58Z",
    "what": "game_lines",
    "cost": "3"
+  },
+  {
+   "at": "2026-12-05T22:47:51Z",
+   "what": "game_lines",
+   "cost": "3"
+  },
+  {
+   "at": "2026-12-05T22:49:31Z",
+   "what": "events",
+   "cost": "0"
+  },
+  {
+   "at": "2026-12-05T22:49:31Z",
+   "what": "props 0236f9aa68d65ea03bd1ca025b749c20 player_pass_yds,player_reception_yds",
+   "cost": "2"
+  },
+  {
+   "at": "2026-12-05T22:49:31Z",
+   "what": "props 26bf8e165d2d273ed0772a355f07ab16 player_pass_yds,player_reception_yds",
+   "cost": "2"
   }
  ],
- "remaining": 427,
- "used": 73
+ "remaining": 416,
+ "used": 84
 }

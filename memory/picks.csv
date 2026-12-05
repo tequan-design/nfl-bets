@@ -128,8 +128,8 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,13,2026-12-02,prizepicks,Power 3,power,Amon-Ra St. Brown,DET,DET@ATL,rec_yds,76.5,over,0.57,5,4.5,0,,,Standard
 2026,13,2026-12-02,prizepicks,Power 3,power,Khalil Shakir,BUF,BUF@NE,rec_yds,34.5,over,0.58,5,4.5,0,,,Standard
 2026,13,2026-12-02,prizepicks,Power 3,power,Jameson Williams,DET,DET@ATL,rec_yds,29.5,over,0.82,5,4.5,0,,,Goblin <=30
-2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,Caleb Williams,CHI,JAX@CHI,pass_yds,235.5,under,0.6,5,3,0,,,Standard; only if gusts 25+
-2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,C.J. Stroud,HOU,HOU@PIT,pass_yds,240.5,under,0.6,5,3,0,,,Standard; only if gusts 25+
+2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,Caleb Williams,CHI,JAX@CHI,pass_yds,235.5,under,0.6,5,3,0,void,,dropped Sat: CHI forecast unconfirmed
+2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,C.J. Stroud,HOU,HOU@PIT,pass_yds,215.5,under,0.6,3,3,0,,,Sat: line dropped 240.5 to 215.5; gusts 47 PIT
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Jahmyr Gibbs,DET,DET@ATL,rush_yds,104.5,over,0.56,5,10,0,,,Standard
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Malachi Fields,NYG,SF@NYG,rec_yds,37.5,over,0.56,5,10,0,,,Standard
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Nico Collins,HOU,HOU@PIT,rec_yds,63.5,under,0.58,5,10,0,,,Standard; weather
@@ -141,3 +141,4 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.715,3,3.4,0,,,
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.735,3,3.4,0,,,
 2026,13,2026-12-04,prizepicks,Flex 5,flex,Kyle McCord,MIA,MIA@DEN,pass_yds,146.5,over,0.6,5,10,0,,,Standard; MIA 16.5-pt dog throwing late; replaces Dulcich
+2026,13,2026-12-05,prizepicks,Weather Unders Power 2,power,Nico Collins,HOU,HOU@PIT,rec_yds,58.5,under,0.56,3,3,0,,,Standard; replaces Caleb Williams; same storm as Stroud
