@@ -221,6 +221,15 @@
   "weather|HOU @ PIT|None",
   "injury|Jake Browning|Out",
   "injury|Easton Stick|Out",
-  "weather|DAL @ SEA|None"
+  "weather|DAL @ SEA|None",
+  "kalshi_swing|Cincinnati vs Cleveland|0.475",
+  "kalshi_swing|Cincinnati vs Cleveland|0.525",
+  "kalshi_swing|Detroit vs Atlanta|0.165",
+  "kalshi_swing|Detroit vs Atlanta|0.835",
+  "kalshi_swing|Los Angeles C vs Tampa Bay|0.86",
+  "kalshi_swing|Los Angeles C vs Tampa Bay|0.14",
+  "kalshi_swing|Washington vs Tennessee|0.645",
+  "kalshi_swing|Washington vs Tennessee|0.355",
+  "injury|Sam Ehlinger|Out"
  ]
 }

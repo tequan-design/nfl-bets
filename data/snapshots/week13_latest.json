@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T16:48:05Z",
+ "at": "2026-12-06T19:47:42Z",
  "week": 13,
  "games": [
   {
@@ -7,12 +7,12 @@
    "name": "Detroit Lions at Atlanta Falcons",
    "short": "DET @ ATL",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "Halftime",
    "home": "ATL",
    "away": "DET",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "2",
+   "away_score": "7",
    "home_record": "3-8",
    "away_record": "8-3",
    "venue": "Mercedes-Benz Stadium",
@@ -26,12 +26,12 @@
    "name": "Jacksonville Jaguars at Chicago Bears",
    "short": "JAX @ CHI",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "Halftime",
    "home": "CHI",
    "away": "JAX",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "10",
+   "away_score": "9",
    "home_record": "9-2",
    "away_record": "8-3",
    "venue": "Soldier Field",
@@ -45,12 +45,12 @@
    "name": "Cincinnati Bengals at Cleveland Browns",
    "short": "CIN @ CLE",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "Halftime",
    "home": "CLE",
    "away": "CIN",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "14",
+   "away_score": "10",
    "home_record": "6-5",
    "away_record": "8-3",
    "venue": "Huntington Bank Field",
@@ -64,12 +64,12 @@
    "name": "Washington Commanders at Tennessee Titans",
    "short": "WSH @ TEN",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "9:18 - 3rd",
    "home": "TEN",
    "away": "WSH",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "13",
+   "away_score": "3",
    "home_record": "1-10",
    "away_record": "5-5-1",
    "venue": "Nissan Stadium",
@@ -83,12 +83,12 @@
    "name": "Green Bay Packers at New Orleans Saints",
    "short": "GB @ NO",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "12:47 - 3rd",
    "home": "NO",
    "away": "GB",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "10",
+   "away_score": "13",
    "home_record": "3-8",
    "away_record": "6-5",
    "venue": "Caesars Superdome",
@@ -102,12 +102,12 @@
    "name": "San Francisco 49ers at New York Giants",
    "short": "SF @ NYG",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "13:29 - 3rd",
    "home": "NYG",
    "away": "SF",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "16",
+   "away_score": "20",
    "home_record": "7-3-1",
    "away_record": "10-1",
    "venue": "MetLife Stadium",
@@ -121,12 +121,12 @@
    "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
    "short": "LAC @ TB",
    "date": "2026-12-06T18:00Z",
-   "state": "pre",
-   "detail": "12/6 - 1:00 PM EST",
+   "state": "in",
+   "detail": "12:04 - 3rd",
    "home": "TB",
    "away": "LAC",
-   "home_score": "0",
-   "away_score": "0",
+   "home_score": "13",
+   "away_score": "3",
    "home_record": "3-8",
    "away_record": "1-10",
    "venue": "Raymond James Stadium",
@@ -336,11 +336,43 @@
   },
   {
    "team": "ATL",
+   "player": "Austin Hooper",
+   "pos": "TE",
+   "status": "Questionable",
+   "detail": "Hooper is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",
+   "date": "2026-12-06T19:27Z"
+  },
+  {
+   "team": "ATL",
+   "player": "Beaux Collins",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Collins is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",
+   "date": "2026-12-06T19:13Z"
+  },
+  {
+   "team": "ATL",
+   "player": "Sydney Brown",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Brown (calf) is questionable to return to Sunday's game against the Lions, Marc Raimondi of ESPN.com reports.",
+   "date": "2026-12-06T19:01Z"
+  },
+  {
+   "team": "ATL",
+   "player": "Michael Penix Jr.",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports.",
+   "date": "2026-12-06T18:56Z"
+  },
+  {
+   "team": "ATL",
    "player": "Jack Strand",
    "pos": "QB",
    "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:35Z"
+   "detail": "Strand (coach's decision) is inactive but will serve as the emergency third quarterback against the Lions, Will McFadden of the Falcons' official site reports.",
+   "date": "2026-12-06T17:17Z"
   },
   {
    "team": "ATL",
@@ -389,14 +421,6 @@
    "status": "Injured Reserve",
    "detail": "The Falcons placed Deablo (hamstring) on injured reserve Saturday, Will McFadden of the team's official site reports.",
    "date": "2026-12-06T01:15Z"
-  },
-  {
-   "team": "ATL",
-   "player": "Delarrin Turner-Yell",
-   "pos": "S",
-   "status": "Injured Reserve",
-   "detail": "The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.",
-   "date": "2026-12-01T01:27Z"
   },
   {
    "team": "BAL",
@@ -512,27 +536,59 @@
   },
   {
    "team": "CHI",
-   "player": "Hayden Large",
-   "pos": "TE",
-   "status": "Injured Reserve",
-   "detail": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars.",
-   "date": "2026-12-06T00:42Z"
-  },
-  {
-   "team": "CHI",
-   "player": "Darnell Wright",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "Wright (calf) is questionable for Sunday's game against the Jaguars.",
-   "date": "2026-12-05T02:10Z"
+   "player": "Case Keenum",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Jaguars.",
+   "date": "2026-12-06T17:03Z"
   },
   {
    "team": "CHI",
    "player": "Kyler Gordon",
    "pos": "CB",
-   "status": "Questionable",
-   "detail": "Gordon (shoulder) is questionable for Sunday's game against the Jaguars.",
-   "date": "2026-12-05T00:22Z"
+   "status": "Out",
+   "detail": "Gordon (shoulder) is inactive for Sunday's game against the Jaguars.",
+   "date": "2026-12-06T17:01Z"
+  },
+  {
+   "team": "CHI",
+   "player": "Colston Loveland",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "CHI",
+   "player": "Jayden Loving",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "CHI",
+   "player": "Jordan McFadden",
+   "pos": "G",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "CHI",
+   "player": "Keyshaun Elliott",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "CHI",
+   "player": "Hayden Large",
+   "pos": "TE",
+   "status": "Injured Reserve",
+   "detail": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars.",
+   "date": "2026-12-06T00:42Z"
   },
   {
    "team": "CHI",
@@ -543,12 +599,12 @@
    "date": "2026-12-01T18:51Z"
   },
   {
-   "team": "CHI",
-   "player": "Colston Loveland",
-   "pos": "TE",
+   "team": "CIN",
+   "player": "Tee Higgins",
+   "pos": "WR",
    "status": "Out",
-   "detail": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.",
-   "date": "2026-11-30T18:01Z"
+   "detail": "Higgins (hamstring) is inactive for Sunday's game against the Browns, Jay Morrison of SI.com reports.",
+   "date": "2026-12-06T16:37Z"
   },
   {
    "team": "CIN",
@@ -584,22 +640,6 @@
   },
   {
    "team": "CIN",
-   "player": "Joe Burrow",
-   "pos": "QB",
-   "status": "Questionable",
-   "detail": "Burrow (ankle) is in line to start Sunday's game against the Browns, Adam Schefter of ESPN reports.",
-   "date": "2026-12-06T13:45Z"
-  },
-  {
-   "team": "CIN",
-   "player": "Tee Higgins",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "Higgins (hamstring) is expected to play in Sunday's game against the Browns, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-06T13:02Z"
-  },
-  {
-   "team": "CIN",
    "player": "Demetrius Knight Jr.",
    "pos": "LB",
    "status": "Out",
@@ -608,23 +648,15 @@
   },
   {
    "team": "CLE",
-   "player": "Malachi Corley",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:33Z"
-  },
-  {
-   "team": "CLE",
    "player": "Taylen Green",
    "pos": "QB",
    "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:33Z"
+   "detail": "Green (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals on Sunday, Kelsey Russo of the Browns' official site reports.",
+   "date": "2026-12-06T17:16Z"
   },
   {
    "team": "CLE",
-   "player": "Jimmy Horn Jr.",
+   "player": "Malachi Corley",
    "pos": "WR",
    "status": "Out",
    "detail": "inactive",
@@ -669,6 +701,14 @@
    "status": "Injured Reserve",
    "detail": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repair the torn ACL in his knee, Ian Rapoport and Adam Schefter of ESPN report.",
    "date": "2026-12-06T15:21Z"
+  },
+  {
+   "team": "CLE",
+   "player": "Jimmy Horn Jr.",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "The Browns elevated Horn from the practice squad to the active roster Saturday.",
+   "date": "2026-12-05T19:47Z"
   },
   {
    "team": "DAL",
@@ -736,11 +776,43 @@
   },
   {
    "team": "DEN",
-   "player": "RJ Harvey",
-   "pos": "RB",
-   "status": "Questionable",
-   "detail": "The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports.",
-   "date": "2026-12-05T21:32Z"
+   "player": "Taylor Rapp",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:35Z"
+  },
+  {
+   "team": "DEN",
+   "player": "Lil'Jordan Humphrey",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:35Z"
+  },
+  {
+   "team": "DEN",
+   "player": "Kage Casey",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:35Z"
+  },
+  {
+   "team": "DEN",
+   "player": "Sam Ehlinger",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:35Z"
+  },
+  {
+   "team": "DEN",
+   "player": "Dallen Bentley",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:35Z"
   },
   {
    "team": "DEN",
@@ -760,6 +832,46 @@
   },
   {
    "team": "DET",
+   "player": "Penei Sewell",
+   "pos": "OT",
+   "status": "Questionable",
+   "detail": "Sewell (knee) has been ruled out for the rest of Sunday's game against the Falcons, Nolan Bianchi of The Detroit News reports.",
+   "date": "2026-12-06T19:03Z"
+  },
+  {
+   "team": "DET",
+   "player": "Derrick Moore",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "Moore (ankle) is inactive for Sunday's game in Atlanta.",
+   "date": "2026-12-06T17:08Z"
+  },
+  {
+   "team": "DET",
+   "player": "Nick Whiteside",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:39Z"
+  },
+  {
+   "team": "DET",
+   "player": "Ennis Rakestraw Jr.",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:39Z"
+  },
+  {
+   "team": "DET",
+   "player": "Keith Abney II",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:39Z"
+  },
+  {
+   "team": "DET",
    "player": "Malcolm Rodriguez",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -776,46 +888,6 @@
   },
   {
    "team": "DET",
-   "player": "Tate Ratledge",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Ratledge (knee) is questionable for Sunday's game against the Falcons.",
-   "date": "2026-12-05T02:14Z"
-  },
-  {
-   "team": "DET",
-   "player": "Ennis Rakestraw Jr.",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Rakestraw (shoulder) has been ruled out for Sunday's game against the Falcons.",
-   "date": "2026-12-05T02:13Z"
-  },
-  {
-   "team": "DET",
-   "player": "Derrick Moore",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Moore (ankle) is listed as questionable for Sunday's game against the Panthers.",
-   "date": "2026-12-05T00:53Z"
-  },
-  {
-   "team": "DET",
-   "player": "DJ Wonnum",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Wonnum (back) is listed as questionable for Sunday's game against the Panthers.",
-   "date": "2026-12-05T00:43Z"
-  },
-  {
-   "team": "DET",
-   "player": "Brian Branch",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Branch (shoulder) is listed as questionable for Sunday's game against the Falcons.",
-   "date": "2026-12-05T00:34Z"
-  },
-  {
-   "team": "DET",
    "player": "Jack Campbell",
    "pos": "LB",
    "status": "Injured Reserve",
@@ -823,28 +895,52 @@
    "date": "2026-12-01T00:33Z"
   },
   {
-   "team": "DET",
-   "player": "Skyler Gill-Howard",
-   "pos": "DT",
-   "status": "Injured Reserve",
-   "detail": "The Lions placed Gill-Howard (knee) on injured reserve Wednesday.",
-   "date": "2026-11-26T03:23Z"
+   "team": "GB",
+   "player": "Kevin Zeitler",
+   "pos": "G",
+   "status": "Out",
+   "detail": "Zeitler (back) is inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",
+   "date": "2026-12-06T17:32Z"
   },
   {
    "team": "GB",
-   "player": "Josh Jacobs",
+   "player": "MarShawn Lloyd",
    "pos": "RB",
-   "status": "Questionable",
-   "detail": "Jacobs (finger) \"is slated to return\" Sunday against the Saints, Adam Schefter of ESPN reports.",
-   "date": "2026-12-06T11:25Z"
+   "status": "Out",
+   "detail": "Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",
+   "date": "2026-12-06T17:06Z"
   },
   {
    "team": "GB",
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Golden (ankle) \"is good to go\" for Sunday's game against the Saints, Tom Pelissero of Netflix reports.",
-   "date": "2026-12-06T11:19Z"
+   "player": "Jordon Riley",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "GB",
+   "player": "Benjamin St-Juste",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "GB",
+   "player": "Donovan Jennings",
+   "pos": "G",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "GB",
+   "player": "Mekhi Becton",
+   "pos": "G",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:44Z"
   },
   {
    "team": "GB",
@@ -855,67 +951,11 @@
    "date": "2026-12-06T02:29Z"
   },
   {
-   "team": "GB",
-   "player": "Christian Watson",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports.",
-   "date": "2026-12-05T17:48Z"
-  },
-  {
-   "team": "GB",
-   "player": "Kevin Zeitler",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Zeitler (back) is listed as questionable for Sunday's game against the Saints, Wes Hodkiewicz of the Packers' official site reports.",
-   "date": "2026-12-05T02:33Z"
-  },
-  {
-   "team": "GB",
-   "player": "Lukas Van Ness",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Van Ness (toe) is questionable for Sunday's game against the Saints.",
-   "date": "2026-12-05T01:42Z"
-  },
-  {
-   "team": "GB",
-   "player": "Keisean Nixon",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Nixon (foot) is questionable for Sunday's game against the Saints.",
-   "date": "2026-12-05T01:39Z"
-  },
-  {
-   "team": "GB",
-   "player": "Javon Bullard",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Bullard (neck) is questionable for Sunday's game against the Saints.",
-   "date": "2026-12-05T01:34Z"
-  },
-  {
-   "team": "GB",
-   "player": "Zaire Franklin",
-   "pos": "LB",
-   "status": "Questionable",
-   "detail": "Franklin (shin) is questionable for Sunday's game against the Saints.",
-   "date": "2026-12-05T01:31Z"
-  },
-  {
-   "team": "GB",
-   "player": "Jonnu Smith",
-   "pos": "TE",
-   "status": "Questionable",
-   "detail": "Smith (glute) is questionable for Sunday's game against the Saints.",
-   "date": "2026-12-05T01:19Z"
-  },
-  {
    "team": "HOU",
    "player": "Tank Dell",
    "pos": "WR",
    "status": "Questionable",
-   "detail": "Dell (shoulder) is expected to play Sunday night against the Steelers, Ian Rapoport of NFL Network reports.",
+   "detail": "Dell (shoulder) remains listed as questionable but is expected to play Sunday against the Steelers, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-06T13:38Z"
   },
   {
@@ -1040,6 +1080,70 @@
   },
   {
    "team": "JAX",
+   "player": "Caleb Ransaw",
+   "pos": "S",
+   "status": "Questionable",
+   "detail": "Ransaw (knee) is active for Sunday's game against Chicago.",
+   "date": "2026-12-06T17:22Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Kaevon Merriweather",
+   "pos": "S",
+   "status": "Out",
+   "detail": "Merriweather (foot) is inactive for Sunday's game against the Bears.",
+   "date": "2026-12-06T16:56Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Albert Regis",
+   "pos": "DT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Brenton Strange",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Bhayshul Tuten",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Parker Washington",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Jalen Huskey",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
+   "player": "Wyatt Milum",
+   "pos": "G",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "JAX",
    "player": "Walker Little",
    "pos": "OT",
    "status": "Injured Reserve",
@@ -1053,62 +1157,6 @@
    "status": "Injured Reserve",
    "detail": "The Jaguars placed Jones on injured reserve Friday.",
    "date": "2026-12-05T02:38Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Wyatt Milum",
-   "pos": "G",
-   "status": "Out",
-   "detail": "Milum (concussion) is out for Sunday's game against the Bears.",
-   "date": "2026-12-05T02:30Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Kaevon Merriweather",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "Merriweather (foot) is listed as questionable for Sunday's game against the Bears.",
-   "date": "2026-12-05T02:28Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Caleb Ransaw",
-   "pos": "S",
-   "status": "Questionable",
-   "detail": "The Jaguars activated Ransaw (knee) from injured reserve Friday, John Shipley of SI.com reports.",
-   "date": "2026-12-05T02:23Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Patrick Mekari",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "The Jaguars activated Mekari (back) from injured reserve Friday, John Shipley of SI.com reports.",
-   "date": "2026-12-05T02:19Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Brenton Strange",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports.",
-   "date": "2026-12-04T21:19Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Bhayshul Tuten",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
-   "date": "2026-12-04T17:33Z"
-  },
-  {
-   "team": "JAX",
-   "player": "Parker Washington",
-   "pos": "WR",
-   "status": "Out",
-   "detail": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports.",
-   "date": "2026-12-04T17:28Z"
   },
   {
    "team": "JAX",
@@ -1264,6 +1312,22 @@
   },
   {
    "team": "LAC",
+   "player": "Bud Dupree",
+   "pos": "LB",
+   "status": "Out",
+   "detail": "Dupree (illness) is listed as inactive for Sunday's matchup against the Buccaneers.",
+   "date": "2026-12-06T17:35Z"
+  },
+  {
+   "team": "LAC",
+   "player": "Jake Browning",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Buccaneers on Sunday.",
+   "date": "2026-12-06T16:59Z"
+  },
+  {
+   "team": "LAC",
    "player": "Logan Taylor",
    "pos": "G",
    "status": "Out",
@@ -1296,24 +1360,8 @@
   },
   {
    "team": "LAC",
-   "player": "Bud Dupree",
-   "pos": "LB",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:34Z"
-  },
-  {
-   "team": "LAC",
    "player": "Daiyan Henley",
    "pos": "LB",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:34Z"
-  },
-  {
-   "team": "LAC",
-   "player": "Jake Browning",
-   "pos": "QB",
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-06T16:34Z"
@@ -1336,19 +1384,27 @@
   },
   {
    "team": "LAR",
+   "player": "Myles Garrett",
+   "pos": "DE",
+   "status": "Questionable",
+   "detail": "Garrett's availability for the Rams' Week 14 matchup with the 49ers is \"up in the air\" after he tweaked both of his hamstrings in Thursday's 17-10 loss to the Chiefs, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-06T17:34Z"
+  },
+  {
+   "team": "LAR",
+   "player": "Davante Adams",
+   "pos": "WR",
+   "status": "Injured Reserve",
+   "detail": "Adams (hamstring) isn't expected to be ready to return from injured reserve for the Rams' Week 14 game against the 49ers on Dec. 13, Ian Rapoport of NFL Network reports.",
+   "date": "2026-12-06T17:29Z"
+  },
+  {
+   "team": "LAR",
    "player": "Ethan Evans",
    "pos": "P",
    "status": "Questionable",
    "detail": "Evans suffered a knee sprain during Thursday's loss versus the Chiefs, Zach Edwards of the Rams' official site reports.",
    "date": "2026-12-05T02:37Z"
-  },
-  {
-   "team": "LAR",
-   "player": "Myles Garrett",
-   "pos": "DE",
-   "status": "Questionable",
-   "detail": "Garrett (hamstring) has a hamstring strain and is week-to-week, Sarah Barshop of ESPN.com reports.",
-   "date": "2026-12-04T21:56Z"
   },
   {
    "team": "LAR",
@@ -1528,19 +1584,19 @@
   },
   {
    "team": "NE",
+   "player": "Romeo Doubs",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills but expected to play, is likely to have his snaps managed, Jeremy Fowler of ESPN.com reports.",
+   "date": "2026-12-06T17:20Z"
+  },
+  {
+   "team": "NE",
    "player": "Will Campbell",
    "pos": "OT",
    "status": "Questionable",
    "detail": "Campbell (ankle) is questionable for Sunday's game against the Bills but is expected to play, Ian Rapoport of NFL Network reports.",
    "date": "2026-12-06T15:01Z"
-  },
-  {
-   "team": "NE",
-   "player": "Romeo Doubs",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports.",
-   "date": "2026-12-05T21:42Z"
   },
   {
    "team": "NE",
@@ -1616,11 +1672,35 @@
   },
   {
    "team": "NO",
+   "player": "CJ Donaldson",
+   "pos": "RB",
+   "status": "Questionable",
+   "detail": "Donaldson (leg) was carted off the field during Sunday's game against the Packers, John Hendrix of NewOrleans.football reports.",
+   "date": "2026-12-06T19:18Z"
+  },
+  {
+   "team": "NO",
+   "player": "Barion Brown",
+   "pos": "WR",
+   "status": "Questionable",
+   "detail": "Brown (knee) is questionable to return to Sunday's game against the Packers, Katherine Terrell of ESPN.com reports.",
+   "date": "2026-12-06T18:27Z"
+  },
+  {
+   "team": "NO",
    "player": "Quincy Riley",
    "pos": "CB",
    "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:41Z"
+   "detail": "Riley (back) is inactive for Sunday's game against the Packers.",
+   "date": "2026-12-06T17:32Z"
+  },
+  {
+   "team": "NO",
+   "player": "Martin Emerson Jr.",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "Emerson (shin) is inactive for Sunday's game against the Packers.",
+   "date": "2026-12-06T17:26Z"
   },
   {
    "team": "NO",
@@ -1656,14 +1736,6 @@
   },
   {
    "team": "NO",
-   "player": "Martin Emerson Jr.",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:41Z"
-  },
-  {
-   "team": "NO",
    "player": "Jaylan Ford",
    "pos": "LB",
    "status": "Out",
@@ -1672,11 +1744,51 @@
   },
   {
    "team": "NYG",
+   "player": "Francis Mauigoa",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "Mauigoa (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",
+   "date": "2026-12-06T17:28Z"
+  },
+  {
+   "team": "NYG",
    "player": "Abdul Carter",
    "pos": "LB",
-   "status": "Questionable",
-   "detail": "Carter (neck), who is listed as questionable for Sunday's game against the 49ers, is expected to go through a pregame workout before the Giants decide on his status, Ian Rapoport of NFL Network reports.",
-   "date": "2026-12-06T14:32Z"
+   "status": "Out",
+   "detail": "Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",
+   "date": "2026-12-06T17:10Z"
+  },
+  {
+   "team": "NYG",
+   "player": "Theo Johnson",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "Johnson (coach's decision) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",
+   "date": "2026-12-06T17:06Z"
+  },
+  {
+   "team": "NYG",
+   "player": "Cam Skattebo",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:42Z"
+  },
+  {
+   "team": "NYG",
+   "player": "Tavierre Thomas",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:42Z"
+  },
+  {
+   "team": "NYG",
+   "player": "J.C. Davis",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:42Z"
   },
   {
    "team": "NYG",
@@ -1696,43 +1808,11 @@
   },
   {
    "team": "NYG",
-   "player": "Francis Mauigoa",
-   "pos": "OT",
-   "status": "Questionable",
-   "detail": "Mauigoa (neck) is listed as questionable for Sunday's game against the 49ers.",
-   "date": "2026-12-05T02:33Z"
-  },
-  {
-   "team": "NYG",
-   "player": "Tavierre Thomas",
-   "pos": "S",
-   "status": "Out",
-   "detail": "Thomas (hamstring) does not carry an injury designation into Sunday's game against the Giants.",
-   "date": "2026-12-05T02:29Z"
-  },
-  {
-   "team": "NYG",
-   "player": "Deonte Banks",
-   "pos": "CB",
-   "status": "Questionable",
-   "detail": "Banks (hamstring) is listed as questionable for Sunday's game against the 49ers.",
-   "date": "2026-12-05T01:24Z"
-  },
-  {
-   "team": "NYG",
    "player": "Jaxson Dart",
    "pos": "QB",
    "status": "Injured Reserve",
    "detail": "Quarterbacks coach Brian Callahan said Friday that Dart is \"getting better\" in his recovery from MCL surgery on his left knee that he underwent in late September, Jordan Raanan of ESPN.com reports.",
    "date": "2026-12-05T00:19Z"
-  },
-  {
-   "team": "NYG",
-   "player": "Cam Skattebo",
-   "pos": "RB",
-   "status": "Out",
-   "detail": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports.",
-   "date": "2026-12-04T17:10Z"
   },
   {
    "team": "NYJ",
@@ -1760,11 +1840,51 @@
   },
   {
    "team": "PHI",
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "status": "Questionable",
-   "detail": "Smith (glute/elbow) is considered likely to play Sunday against the Cardinals, according to Ian Rapoport of NFL Network.",
-   "date": "2026-12-06T12:44Z"
+   "player": "Cole Payton",
+   "pos": "QB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
+  },
+  {
+   "team": "PHI",
+   "player": "Jonathan Jones",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
+  },
+  {
+   "team": "PHI",
+   "player": "Ajani Cornelius",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
+  },
+  {
+   "team": "PHI",
+   "player": "A.J. Epenesa",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
+  },
+  {
+   "team": "PHI",
+   "player": "Marcus Epps",
+   "pos": "S",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
+  },
+  {
+   "team": "PHI",
+   "player": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T19:36Z"
   },
   {
    "team": "PHI",
@@ -1776,35 +1896,11 @@
   },
   {
    "team": "PHI",
-   "player": "Jonathan Jones",
-   "pos": "CB",
-   "status": "Out",
-   "detail": "Jones (ankle) is out for Sunday's game against the Cardinals.",
-   "date": "2026-12-05T02:22Z"
-  },
-  {
-   "team": "PHI",
-   "player": "Marcus Epps",
-   "pos": "S",
-   "status": "Out",
-   "detail": "Epps (foot) has been ruled out for Sunday's game against the Cardinals.",
-   "date": "2026-12-05T01:09Z"
-  },
-  {
-   "team": "PHI",
    "player": "Jalen Hurts",
    "pos": "QB",
    "status": "Injured Reserve",
    "detail": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",
    "date": "2026-12-05T00:32Z"
-  },
-  {
-   "team": "PHI",
-   "player": "Dallas Goedert",
-   "pos": "TE",
-   "status": "Out",
-   "detail": "Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.",
-   "date": "2026-12-04T21:37Z"
   },
   {
    "team": "PIT",
@@ -1856,35 +1952,51 @@
   },
   {
    "team": "SF",
-   "player": "DeForest Buckner",
-   "pos": "DT",
+   "player": "Malik Mustapha",
+   "pos": "S",
    "status": "Questionable",
-   "detail": "Buckner (neck) remains listed questionable for Sunday's game against the Giants but is expected to play, Adam Schefter of ESPN reports.",
-   "date": "2026-12-06T14:35Z"
+   "detail": "Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports.",
+   "date": "2026-12-06T18:29Z"
   },
   {
    "team": "SF",
    "player": "Dominick Puni",
    "pos": "G",
-   "status": "Questionable",
-   "detail": "Puni (knee) is listed as questionable for Sunday's game against the Giants, Matt Barrows of The Athletic reports.",
-   "date": "2026-12-05T02:39Z"
+   "status": "Out",
+   "detail": "Puni (knee) is inactive for Sunday's game against the Giants, Brooke Evans reports.",
+   "date": "2026-12-06T17:29Z"
   },
   {
    "team": "SF",
-   "player": "Mac Jones",
+   "player": "Kurtis Rourke",
    "pos": "QB",
-   "status": "Questionable",
-   "detail": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13.",
-   "date": "2026-12-05T01:54Z"
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:41Z"
   },
   {
    "team": "SF",
    "player": "Deebo Samuel Sr.",
    "pos": "WR",
    "status": "Out",
-   "detail": "Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports.",
-   "date": "2026-12-04T21:12Z"
+   "detail": "inactive",
+   "date": "2026-12-06T16:41Z"
+  },
+  {
+   "team": "SF",
+   "player": "Khalid Kareem",
+   "pos": "DE",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:41Z"
+  },
+  {
+   "team": "SF",
+   "player": "Ephesians Prysock",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:41Z"
   },
   {
    "team": "SF",
@@ -1944,16 +2056,16 @@
   },
   {
    "team": "TB",
-   "player": "Antoine Winfield Jr.",
-   "pos": "S",
+   "player": "Easton Stick",
+   "pos": "QB",
    "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:33Z"
+   "detail": "Stick (coach's decision) is inactive but will serve as the emergency third quarterback against the Chargers on Sunday, Scott Smith of the Buccaneers' official site reports.",
+   "date": "2026-12-06T16:52Z"
   },
   {
    "team": "TB",
-   "player": "Easton Stick",
-   "pos": "QB",
+   "player": "Antoine Winfield Jr.",
+   "pos": "S",
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-06T16:33Z"
@@ -2008,16 +2120,40 @@
   },
   {
    "team": "TEN",
-   "player": "Chandler Zavala",
-   "pos": "G",
+   "player": "Truman Jones",
+   "pos": "DE",
+   "status": "Questionable",
+   "detail": "Jones (hamstring) is questionable to return against the Commanders Sunday.",
+   "date": "2026-12-06T18:40Z"
+  },
+  {
+   "team": "TEN",
+   "player": "John Franklin-Myers",
+   "pos": "DE",
    "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:34Z"
+   "detail": "Franklin-Myers (back) is inactive for Sunday's game against the Commanders.",
+   "date": "2026-12-06T16:44Z"
+  },
+  {
+   "team": "TEN",
+   "player": "Terrell Burgess",
+   "pos": "S",
+   "status": "Out",
+   "detail": "Burgess (knee) is inactive for Sunday's game against Washington.",
+   "date": "2026-12-06T16:41Z"
   },
   {
    "team": "TEN",
    "player": "Alontae Taylor",
    "pos": "CB",
+   "status": "Out",
+   "detail": "Taylor (neck) is inactive for Sunday's game against the Commanders.",
+   "date": "2026-12-06T16:40Z"
+  },
+  {
+   "team": "TEN",
+   "player": "Chandler Zavala",
+   "pos": "G",
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-06T16:34Z"
@@ -2032,24 +2168,8 @@
   },
   {
    "team": "TEN",
-   "player": "John Franklin-Myers",
-   "pos": "DE",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:34Z"
-  },
-  {
-   "team": "TEN",
    "player": "Jaylon Jones",
    "pos": "CB",
-   "status": "Out",
-   "detail": "inactive",
-   "date": "2026-12-06T16:34Z"
-  },
-  {
-   "team": "TEN",
-   "player": "Terrell Burgess",
-   "pos": "S",
    "status": "Out",
    "detail": "inactive",
    "date": "2026-12-06T16:34Z"
@@ -2072,43 +2192,678 @@
   },
   {
    "team": "WSH",
-   "player": "Ale Kaho",
-   "pos": "LB",
-   "status": "Injured Reserve",
-   "detail": "The Commanders placed Kaho (hamstring) on injured reserve Saturday.",
-   "date": "2026-12-06T02:02Z"
-  },
-  {
-   "team": "WSH",
-   "player": "Lucas Patrick",
-   "pos": "G",
-   "status": "Questionable",
-   "detail": "Patrick (back) is officially listed as questionable for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",
-   "date": "2026-12-05T02:24Z"
-  },
-  {
-   "team": "WSH",
-   "player": "Luke McCaffrey",
-   "pos": "WR",
+   "player": "Jayden Daniels",
+   "pos": "QB",
    "status": "Out",
-   "detail": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports.",
-   "date": "2026-12-05T01:09Z"
+   "detail": "Daniels (ankle) is questionable to return to Sunday's game against the Titans.",
+   "date": "2026-12-06T19:05Z"
   },
   {
    "team": "WSH",
-   "player": "Amik Robertson",
-   "pos": "CB",
+   "player": "Athan Kaliakmanis",
+   "pos": "QB",
    "status": "Out",
-   "detail": "Robertson (ankle) has been ruled out for Sunday's game against the Titans, Nicki Jhabvala of The Athletic reports.",
-   "date": "2026-12-04T23:07Z"
+   "detail": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Titans on Sunday.",
+   "date": "2026-12-06T16:53Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Robert Henry Jr.",
+   "pos": "RB",
+   "status": "Out",
+   "detail": "Henry (coach's decision) is inactive for Sunday's game against the Titans.",
+   "date": "2026-12-06T16:52Z"
   },
   {
    "team": "WSH",
    "player": "Antonio Williams",
    "pos": "WR",
    "status": "Out",
-   "detail": "Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports.",
-   "date": "2026-12-02T17:42Z"
+   "detail": "inactive",
+   "date": "2026-12-06T16:36Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Amik Robertson",
+   "pos": "CB",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:36Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Tanoa Togiai",
+   "pos": "G",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:36Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Luke McCaffrey",
+   "pos": "WR",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:36Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Esa Pole",
+   "pos": "OT",
+   "status": "Out",
+   "detail": "inactive",
+   "date": "2026-12-06T16:36Z"
+  },
+  {
+   "team": "WSH",
+   "player": "Ale Kaho",
+   "pos": "LB",
+   "status": "Injured Reserve",
+   "detail": "The Commanders placed Kaho (hamstring) on injured reserve Saturday.",
+   "date": "2026-12-06T02:02Z"
+  }
+ ],
+ "kalshi": [
+  {
+   "event": "KXNFLGAME-26DEC06CINCLE",
+   "title": "Cincinnati vs Cleveland",
+   "team": "Cleveland",
+   "prob": 0.475,
+   "prev": 0.25,
+   "volume": 2987100.29,
+   "volume_24h": 2696515.44,
+   "open_interest": 1877255.92
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CINCLE",
+   "title": "Cincinnati vs Cleveland",
+   "team": "Cincinnati",
+   "prob": 0.525,
+   "prev": 0.76,
+   "volume": 3673724.45,
+   "volume_24h": 3451827.4,
+   "open_interest": 2362736.79
+  },
+  {
+   "event": "KXNFLGAME-26DEC06DETATL",
+   "title": "Detroit vs Atlanta",
+   "team": "Atlanta",
+   "prob": 0.165,
+   "prev": 0.26,
+   "volume": 3359389.26,
+   "volume_24h": 3254014.01,
+   "open_interest": 2388187.63
+  },
+  {
+   "event": "KXNFLGAME-26DEC06DETATL",
+   "title": "Detroit vs Atlanta",
+   "team": "Detroit",
+   "prob": 0.835,
+   "prev": 0.75,
+   "volume": 2858278.51,
+   "volume_24h": 2514303.06,
+   "open_interest": 1982231.25
+  },
+  {
+   "event": "KXNFLGAME-26DEC06GBNO",
+   "title": "Green Bay vs New Orleans",
+   "team": "New Orleans",
+   "prob": 0.285,
+   "prev": 0.28,
+   "volume": 2281359.5,
+   "volume_24h": 1984805.24,
+   "open_interest": 1501480.19
+  },
+  {
+   "event": "KXNFLGAME-26DEC06GBNO",
+   "title": "Green Bay vs New Orleans",
+   "team": "Green Bay",
+   "prob": 0.715,
+   "prev": 0.73,
+   "volume": 2527329.31,
+   "volume_24h": 2259233.53,
+   "open_interest": 1866201.06
+  },
+  {
+   "event": "KXNFLGAME-26DEC06JACCHI",
+   "title": "Jacksonville vs Chicago",
+   "team": "Chicago",
+   "prob": 0.645,
+   "prev": 0.61,
+   "volume": 4897703.88,
+   "volume_24h": 4508684.66,
+   "open_interest": 3568827.85
+  },
+  {
+   "event": "KXNFLGAME-26DEC06JACCHI",
+   "title": "Jacksonville vs Chicago",
+   "team": "Jacksonville",
+   "prob": 0.355,
+   "prev": 0.4,
+   "volume": 3340050.78,
+   "volume_24h": 3038647.99,
+   "open_interest": 2255012.3
+  },
+  {
+   "event": "KXNFLGAME-26DEC06LACTB",
+   "title": "Los Angeles C vs Tampa Bay",
+   "team": "Tampa Bay",
+   "prob": 0.86,
+   "prev": 0.72,
+   "volume": 1044821.24,
+   "volume_24h": 800903.82,
+   "open_interest": 557344.1
+  },
+  {
+   "event": "KXNFLGAME-26DEC06LACTB",
+   "title": "Los Angeles C vs Tampa Bay",
+   "team": "Los Angeles C",
+   "prob": 0.14,
+   "prev": 0.28,
+   "volume": 1869937.28,
+   "volume_24h": 1548984.68,
+   "open_interest": 1115178.66
+  },
+  {
+   "event": "KXNFLGAME-26DEC06SFNYG",
+   "title": "San Francisco vs New York G",
+   "team": "New York G",
+   "prob": 0.195,
+   "prev": 0.28,
+   "volume": 8196697.45,
+   "volume_24h": 7013956.88,
+   "open_interest": 5732897.74
+  },
+  {
+   "event": "KXNFLGAME-26DEC06SFNYG",
+   "title": "San Francisco vs New York G",
+   "team": "San Francisco",
+   "prob": 0.805,
+   "prev": 0.73,
+   "volume": 4633753.87,
+   "volume_24h": 3880455.45,
+   "open_interest": 3184970.28
+  },
+  {
+   "event": "KXNFLGAME-26DEC06WASTEN",
+   "title": "Washington vs Tennessee",
+   "team": "Tennessee",
+   "prob": 0.645,
+   "prev": 0.35,
+   "volume": 2993672.67,
+   "volume_24h": 2638393.97,
+   "open_interest": 1446553.74
+  },
+  {
+   "event": "KXNFLGAME-26DEC06WASTEN",
+   "title": "Washington vs Tennessee",
+   "team": "Washington",
+   "prob": 0.355,
+   "prev": 0.66,
+   "volume": 4855690.25,
+   "volume_24h": 4360269.73,
+   "open_interest": 2746180.33
+  },
+  {
+   "event": "KXNFLGAME-26DEC06MIADEN",
+   "title": "Miami vs Denver",
+   "team": "Denver",
+   "prob": 0.915,
+   "prev": 0.92,
+   "volume": 358729.4,
+   "volume_24h": 171113.67,
+   "open_interest": 295601.17
+  },
+  {
+   "event": "KXNFLGAME-26DEC06MIADEN",
+   "title": "Miami vs Denver",
+   "team": "Miami",
+   "prob": 0.085,
+   "prev": 0.09,
+   "volume": 1784107.1,
+   "volume_24h": 851004.29,
+   "open_interest": 1587364.65
+  },
+  {
+   "event": "KXNFLGAME-26DEC06PHIARI",
+   "title": "Philadelphia vs Arizona",
+   "team": "Arizona",
+   "prob": 0.345,
+   "prev": 0.36,
+   "volume": 230725.6,
+   "volume_24h": 141718.0,
+   "open_interest": 212572.08
+  },
+  {
+   "event": "KXNFLGAME-26DEC06PHIARI",
+   "title": "Philadelphia vs Arizona",
+   "team": "Philadelphia",
+   "prob": 0.655,
+   "prev": 0.65,
+   "volume": 188017.3,
+   "volume_24h": 118017.18,
+   "open_interest": 167758.94
+  },
+  {
+   "event": "KXNFLGAME-26DEC06BUFNE",
+   "title": "Buffalo vs New England",
+   "team": "New England",
+   "prob": 0.205,
+   "prev": 0.2,
+   "volume": 510470.85,
+   "volume_24h": 264346.45,
+   "open_interest": 459236.27
+  },
+  {
+   "event": "KXNFLGAME-26DEC06BUFNE",
+   "title": "Buffalo vs New England",
+   "team": "Buffalo",
+   "prob": 0.795,
+   "prev": 0.8,
+   "volume": 314671.95,
+   "volume_24h": 196386.94,
+   "open_interest": 277162.77
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CARMIN",
+   "title": "Carolina vs Minnesota",
+   "team": "Minnesota",
+   "prob": 0.725,
+   "prev": 0.74,
+   "volume": 157233.29,
+   "volume_24h": 102210.95,
+   "open_interest": 150459.65
+  },
+  {
+   "event": "KXNFLGAME-26DEC06CARMIN",
+   "title": "Carolina vs Minnesota",
+   "team": "Carolina",
+   "prob": 0.275,
+   "prev": 0.27,
+   "volume": 518356.77,
+   "volume_24h": 318658.08,
+   "open_interest": 482791.67
+  },
+  {
+   "event": "KXNFLGAME-26DEC06HOUPIT",
+   "title": "Houston vs Pittsburgh",
+   "team": "Pittsburgh",
+   "prob": 0.455,
+   "prev": 0.46,
+   "volume": 413699.95,
+   "volume_24h": 208711.22,
+   "open_interest": 375400.78
+  },
+  {
+   "event": "KXNFLGAME-26DEC06HOUPIT",
+   "title": "Houston vs Pittsburgh",
+   "team": "Houston",
+   "prob": 0.545,
+   "prev": 0.55,
+   "volume": 603501.81,
+   "volume_24h": 219825.29,
+   "open_interest": 584850.42
+  },
+  {
+   "event": "KXNFLGAME-26DEC07DALSEA",
+   "title": "Dallas vs Seattle",
+   "team": "Seattle",
+   "prob": 0.735,
+   "prev": 0.73,
+   "volume": 75174.48,
+   "volume_24h": 22664.98,
+   "open_interest": 68037.0
+  },
+  {
+   "event": "KXNFLGAME-26DEC07DALSEA",
+   "title": "Dallas vs Seattle",
+   "team": "Dallas",
+   "prob": 0.265,
+   "prev": 0.28,
+   "volume": 506498.09,
+   "volume_24h": 200965.37,
+   "open_interest": 432302.0
+  },
+  {
+   "event": "KXNFLGAME-26DEC10MINNE",
+   "title": "Minnesota vs New England",
+   "team": "New England",
+   "prob": 0.285,
+   "prev": 0.29,
+   "volume": 24564.97,
+   "volume_24h": 3419.97,
+   "open_interest": 10379.53
+  },
+  {
+   "event": "KXNFLGAME-26DEC10MINNE",
+   "title": "Minnesota vs New England",
+   "team": "Minnesota",
+   "prob": 0.72,
+   "prev": 0.72,
+   "volume": 6437.56,
+   "volume_24h": 2606.42,
+   "open_interest": 5623.3
+  },
+  {
+   "event": "KXNFLGAME-26DEC13ATLCLE",
+   "title": "Atlanta vs Cleveland",
+   "team": "Cleveland",
+   "prob": 0.55,
+   "prev": 0.53,
+   "volume": 2673.72,
+   "volume_24h": 1785.8,
+   "open_interest": 2658.19
+  },
+  {
+   "event": "KXNFLGAME-26DEC13ATLCLE",
+   "title": "Atlanta vs Cleveland",
+   "team": "Atlanta",
+   "prob": 0.445,
+   "prev": 0.48,
+   "volume": 1200.54,
+   "volume_24h": 323.13,
+   "open_interest": 1090.98
+  },
+  {
+   "event": "KXNFLGAME-26DEC13CHIMIA",
+   "title": "Chicago vs Miami",
+   "team": "Miami",
+   "prob": 0.115,
+   "prev": 0.11,
+   "volume": 32562.34,
+   "volume_24h": 14077.29,
+   "open_interest": 26828.86
+  },
+  {
+   "event": "KXNFLGAME-26DEC13CHIMIA",
+   "title": "Chicago vs Miami",
+   "team": "Chicago",
+   "prob": 0.895,
+   "prev": 0.92,
+   "volume": 8086.4,
+   "volume_24h": 1598.72,
+   "open_interest": 6070.71
+  },
+  {
+   "event": "KXNFLGAME-26DEC13DENNYJ",
+   "title": "Denver vs New York J",
+   "team": "New York J",
+   "prob": 0.365,
+   "prev": 0.4,
+   "volume": 2288.63,
+   "volume_24h": 920.1,
+   "open_interest": 1917.69
+  },
+  {
+   "event": "KXNFLGAME-26DEC13DENNYJ",
+   "title": "Denver vs New York J",
+   "team": "Denver",
+   "prob": 0.635,
+   "prev": 0.63,
+   "volume": 4030.11,
+   "volume_24h": 2086.99,
+   "open_interest": 3701.97
+  },
+  {
+   "event": "KXNFLGAME-26DEC13HOUWAS",
+   "title": "Houston vs Washington",
+   "team": "Washington",
+   "prob": 0.4,
+   "prev": 0.47,
+   "volume": 6348.21,
+   "volume_24h": 1553.64,
+   "open_interest": 5305.12
+  },
+  {
+   "event": "KXNFLGAME-26DEC13HOUWAS",
+   "title": "Houston vs Washington",
+   "team": "Houston",
+   "prob": 0.585,
+   "prev": 0.57,
+   "volume": 4067.0,
+   "volume_24h": 1358.27,
+   "open_interest": 3689.19
+  },
+  {
+   "event": "KXNFLGAME-26DEC13INDPHI",
+   "title": "Indianapolis vs Philadelphia",
+   "team": "Philadelphia",
+   "prob": 0.645,
+   "prev": 0.65,
+   "volume": 2244.61,
+   "volume_24h": 270.71,
+   "open_interest": 1859.61
+  },
+  {
+   "event": "KXNFLGAME-26DEC13INDPHI",
+   "title": "Indianapolis vs Philadelphia",
+   "team": "Indianapolis",
+   "prob": 0.36,
+   "prev": 0.38,
+   "volume": 2916.2,
+   "volume_24h": 969.92,
+   "open_interest": 2449.43
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NOCAR",
+   "title": "New Orleans vs Carolina",
+   "team": "Carolina",
+   "prob": 0.72,
+   "prev": 0.74,
+   "volume": 541.94,
+   "volume_24h": 254.78,
+   "open_interest": 510.3
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NOCAR",
+   "title": "New Orleans vs Carolina",
+   "team": "New Orleans",
+   "prob": 0.29,
+   "prev": 0.28,
+   "volume": 1915.84,
+   "volume_24h": 1069.17,
+   "open_interest": 1686.22
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TBBAL",
+   "title": "Tampa Bay vs Baltimore",
+   "team": "Baltimore",
+   "prob": 0.545,
+   "prev": 0.55,
+   "volume": 5216.87,
+   "volume_24h": 1266.62,
+   "open_interest": 3217.21
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TBBAL",
+   "title": "Tampa Bay vs Baltimore",
+   "team": "Tampa Bay",
+   "prob": 0.46,
+   "prev": 0.45,
+   "volume": 6791.35,
+   "volume_24h": 1088.09,
+   "open_interest": 5416.12
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TENDET",
+   "title": "Tennessee vs Detroit",
+   "team": "Detroit",
+   "prob": 0.845,
+   "prev": 0.86,
+   "volume": 123769.28,
+   "volume_24h": 39747.26,
+   "open_interest": 70292.86
+  },
+  {
+   "event": "KXNFLGAME-26DEC13TENDET",
+   "title": "Tennessee vs Detroit",
+   "team": "Tennessee",
+   "prob": 0.15,
+   "prev": 0.15,
+   "volume": 152968.52,
+   "volume_24h": 25787.67,
+   "open_interest": 101272.11
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LACLV",
+   "title": "Los Angeles C vs Las Vegas",
+   "team": "Las Vegas",
+   "prob": 0.635,
+   "prev": 0.64,
+   "volume": 15032.99,
+   "volume_24h": 2811.11,
+   "open_interest": 11673.72
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LACLV",
+   "title": "Los Angeles C vs Las Vegas",
+   "team": "Los Angeles C",
+   "prob": 0.375,
+   "prev": 0.35,
+   "volume": 1860.53,
+   "volume_24h": 557.18,
+   "open_interest": 1568.99
+  },
+  {
+   "event": "KXNFLGAME-26DEC13KCCIN",
+   "title": "Kansas City vs Cincinnati",
+   "team": "Cincinnati",
+   "prob": 0.495,
+   "prev": 0.51,
+   "volume": 9532.09,
+   "volume_24h": 5276.86,
+   "open_interest": 8089.83
+  },
+  {
+   "event": "KXNFLGAME-26DEC13KCCIN",
+   "title": "Kansas City vs Cincinnati",
+   "team": "Kansas City",
+   "prob": 0.505,
+   "prev": 0.52,
+   "volume": 49600.41,
+   "volume_24h": 14249.62,
+   "open_interest": 37523.14
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LARSF",
+   "title": "Los Angeles R vs San Francisco",
+   "team": "San Francisco",
+   "prob": 0.67,
+   "prev": 0.67,
+   "volume": 16712.1,
+   "volume_24h": 3588.73,
+   "open_interest": 15619.4
+  },
+  {
+   "event": "KXNFLGAME-26DEC13LARSF",
+   "title": "Los Angeles R vs San Francisco",
+   "team": "Los Angeles R",
+   "prob": 0.325,
+   "prev": 0.36,
+   "volume": 7322.99,
+   "volume_24h": 1239.03,
+   "open_interest": 4502.9
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NYGSEA",
+   "title": "New York G vs Seattle",
+   "team": "Seattle",
+   "prob": 0.725,
+   "prev": 0.76,
+   "volume": 973.69,
+   "volume_24h": 118.67,
+   "open_interest": 859.18
+  },
+  {
+   "event": "KXNFLGAME-26DEC13NYGSEA",
+   "title": "New York G vs Seattle",
+   "team": "New York G",
+   "prob": 0.265,
+   "prev": 0.27,
+   "volume": 11734.56,
+   "volume_24h": 2613.61,
+   "open_interest": 10006.5
+  },
+  {
+   "event": "KXNFLGAME-26DEC13BUFGB",
+   "title": "Buffalo vs Green Bay",
+   "team": "Green Bay",
+   "prob": 0.41,
+   "prev": 0.42,
+   "volume": 1734.17,
+   "volume_24h": 745.89,
+   "open_interest": 1552.51
+  },
+  {
+   "event": "KXNFLGAME-26DEC13BUFGB",
+   "title": "Buffalo vs Green Bay",
+   "team": "Buffalo",
+   "prob": 0.6,
+   "prev": 0.6,
+   "volume": 9555.85,
+   "volume_24h": 3575.25,
+   "open_interest": 7650.56
+  },
+  {
+   "event": "KXNFLGAME-26DEC14PITJAC",
+   "title": "Pittsburgh vs Jacksonville",
+   "team": "Jacksonville",
+   "prob": 0.73,
+   "prev": 0.7,
+   "volume": 642.01,
+   "volume_24h": 244.5,
+   "open_interest": 491.64
+  },
+  {
+   "event": "KXNFLGAME-26DEC14PITJAC",
+   "title": "Pittsburgh vs Jacksonville",
+   "team": "Pittsburgh",
+   "prob": 0.27,
+   "prev": 0.3,
+   "volume": 9583.43,
+   "volume_24h": 4035.17,
+   "open_interest": 8137.29
+  }
+ ],
+ "weather": [
+  {
+   "game": "MIA @ DEN",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "PHI @ ARI",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "CAR @ MIN",
+   "indoor": true,
+   "summary": "Indoors/roof - weather not a factor"
+  },
+  {
+   "game": "BUF @ NE",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
+  },
+  {
+   "game": "HOU @ PIT",
+   "indoor": false,
+   "temp_f": 56,
+   "wind_mph": 25,
+   "gust_mph": 43,
+   "precip_prob": 0.93,
+   "snow": false,
+   "flags": [
+    "WIND 25 mph (gusts 43)",
+    "RAIN 93%"
+   ],
+   "summary": "56F, wind 25 mph (gusts 43), precip 93% -> WIND 25 mph (gusts 43), RAIN 93%"
+  },
+  {
+   "game": "DAL @ SEA",
+   "indoor": false,
+   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
   }
  ],
  "lines": [
@@ -2381,670 +3136,6 @@
    "total": 42.5,
    "home_win_prob": 0.726,
    "books": 3
-  }
- ],
- "kalshi": [
-  {
-   "event": "KXNFLGAME-26DEC06CINCLE",
-   "title": "Cincinnati vs Cleveland",
-   "team": "Cleveland",
-   "prob": 0.245,
-   "prev": 0.25,
-   "volume": 573861.91,
-   "volume_24h": 332355.12,
-   "open_interest": 535187.62
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CINCLE",
-   "title": "Cincinnati vs Cleveland",
-   "team": "Cincinnati",
-   "prob": 0.755,
-   "prev": 0.76,
-   "volume": 284911.36,
-   "volume_24h": 147044.65,
-   "open_interest": 247284.72
-  },
-  {
-   "event": "KXNFLGAME-26DEC06DETATL",
-   "title": "Detroit vs Atlanta",
-   "team": "Atlanta",
-   "prob": 0.265,
-   "prev": 0.26,
-   "volume": 1276028.28,
-   "volume_24h": 1205967.16,
-   "open_interest": 1248153.35
-  },
-  {
-   "event": "KXNFLGAME-26DEC06DETATL",
-   "title": "Detroit vs Atlanta",
-   "team": "Detroit",
-   "prob": 0.735,
-   "prev": 0.75,
-   "volume": 835663.4,
-   "volume_24h": 503563.86,
-   "open_interest": 800800.08
-  },
-  {
-   "event": "KXNFLGAME-26DEC06GBNO",
-   "title": "Green Bay vs New Orleans",
-   "team": "New Orleans",
-   "prob": 0.275,
-   "prev": 0.28,
-   "volume": 190808.11,
-   "volume_24h": 75539.97,
-   "open_interest": 150084.07
-  },
-  {
-   "event": "KXNFLGAME-26DEC06GBNO",
-   "title": "Green Bay vs New Orleans",
-   "team": "Green Bay",
-   "prob": 0.725,
-   "prev": 0.73,
-   "volume": 348444.45,
-   "volume_24h": 184638.89,
-   "open_interest": 331061.94
-  },
-  {
-   "event": "KXNFLGAME-26DEC06JACCHI",
-   "title": "Jacksonville vs Chicago",
-   "team": "Chicago",
-   "prob": 0.605,
-   "prev": 0.61,
-   "volume": 950160.03,
-   "volume_24h": 630747.46,
-   "open_interest": 903054.6
-  },
-  {
-   "event": "KXNFLGAME-26DEC06JACCHI",
-   "title": "Jacksonville vs Chicago",
-   "team": "Jacksonville",
-   "prob": 0.395,
-   "prev": 0.4,
-   "volume": 589634.01,
-   "volume_24h": 370076.66,
-   "open_interest": 549278.45
-  },
-  {
-   "event": "KXNFLGAME-26DEC06LACTB",
-   "title": "Los Angeles C vs Tampa Bay",
-   "team": "Tampa Bay",
-   "prob": 0.715,
-   "prev": 0.73,
-   "volume": 289577.44,
-   "volume_24h": 262387.94,
-   "open_interest": 184332.5
-  },
-  {
-   "event": "KXNFLGAME-26DEC06LACTB",
-   "title": "Los Angeles C vs Tampa Bay",
-   "team": "Los Angeles C",
-   "prob": 0.275,
-   "prev": 0.28,
-   "volume": 539440.88,
-   "volume_24h": 409435.71,
-   "open_interest": 468077.43
-  },
-  {
-   "event": "KXNFLGAME-26DEC06SFNYG",
-   "title": "San Francisco vs New York G",
-   "team": "New York G",
-   "prob": 0.235,
-   "prev": 0.28,
-   "volume": 2179231.2,
-   "volume_24h": 1145069.6,
-   "open_interest": 1856248.84
-  },
-  {
-   "event": "KXNFLGAME-26DEC06SFNYG",
-   "title": "San Francisco vs New York G",
-   "team": "San Francisco",
-   "prob": 0.765,
-   "prev": 0.73,
-   "volume": 1204121.84,
-   "volume_24h": 494135.13,
-   "open_interest": 936599.44
-  },
-  {
-   "event": "KXNFLGAME-26DEC06WASTEN",
-   "title": "Washington vs Tennessee",
-   "team": "Tennessee",
-   "prob": 0.345,
-   "prev": 0.35,
-   "volume": 111132.07,
-   "volume_24h": 77692.92,
-   "open_interest": 102574.27
-  },
-  {
-   "event": "KXNFLGAME-26DEC06WASTEN",
-   "title": "Washington vs Tennessee",
-   "team": "Washington",
-   "prob": 0.655,
-   "prev": 0.66,
-   "volume": 434707.41,
-   "volume_24h": 336543.66,
-   "open_interest": 407236.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC06MIADEN",
-   "title": "Miami vs Denver",
-   "team": "Denver",
-   "prob": 0.915,
-   "prev": 0.92,
-   "volume": 279965.36,
-   "volume_24h": 101246.56,
-   "open_interest": 229337.52
-  },
-  {
-   "event": "KXNFLGAME-26DEC06MIADEN",
-   "title": "Miami vs Denver",
-   "team": "Miami",
-   "prob": 0.085,
-   "prev": 0.09,
-   "volume": 1370408.5,
-   "volume_24h": 479906.04,
-   "open_interest": 1177973.43
-  },
-  {
-   "event": "KXNFLGAME-26DEC06PHIARI",
-   "title": "Philadelphia vs Arizona",
-   "team": "Arizona",
-   "prob": 0.345,
-   "prev": 0.36,
-   "volume": 157577.93,
-   "volume_24h": 71189.42,
-   "open_interest": 139992.54
-  },
-  {
-   "event": "KXNFLGAME-26DEC06PHIARI",
-   "title": "Philadelphia vs Arizona",
-   "team": "Philadelphia",
-   "prob": 0.655,
-   "prev": 0.66,
-   "volume": 129415.22,
-   "volume_24h": 62076.81,
-   "open_interest": 119273.15
-  },
-  {
-   "event": "KXNFLGAME-26DEC06BUFNE",
-   "title": "Buffalo vs New England",
-   "team": "New England",
-   "prob": 0.205,
-   "prev": 0.21,
-   "volume": 388906.1,
-   "volume_24h": 151606.31,
-   "open_interest": 340206.45
-  },
-  {
-   "event": "KXNFLGAME-26DEC06BUFNE",
-   "title": "Buffalo vs New England",
-   "team": "Buffalo",
-   "prob": 0.795,
-   "prev": 0.8,
-   "volume": 244815.01,
-   "volume_24h": 129634.54,
-   "open_interest": 209571.61
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CARMIN",
-   "title": "Carolina vs Minnesota",
-   "team": "Minnesota",
-   "prob": 0.735,
-   "prev": 0.74,
-   "volume": 109856.54,
-   "volume_24h": 56878.26,
-   "open_interest": 103442.9
-  },
-  {
-   "event": "KXNFLGAME-26DEC06CARMIN",
-   "title": "Carolina vs Minnesota",
-   "team": "Carolina",
-   "prob": 0.265,
-   "prev": 0.27,
-   "volume": 379805.52,
-   "volume_24h": 189332.36,
-   "open_interest": 345795.24
-  },
-  {
-   "event": "KXNFLGAME-26DEC06HOUPIT",
-   "title": "Houston vs Pittsburgh",
-   "team": "Pittsburgh",
-   "prob": 0.455,
-   "prev": 0.46,
-   "volume": 323279.72,
-   "volume_24h": 124512.99,
-   "open_interest": 289064.39
-  },
-  {
-   "event": "KXNFLGAME-26DEC06HOUPIT",
-   "title": "Houston vs Pittsburgh",
-   "team": "Houston",
-   "prob": 0.545,
-   "prev": 0.55,
-   "volume": 526895.65,
-   "volume_24h": 144503.08,
-   "open_interest": 517529.16
-  },
-  {
-   "event": "KXNFLGAME-26DEC07DALSEA",
-   "title": "Dallas vs Seattle",
-   "team": "Seattle",
-   "prob": 0.735,
-   "prev": 0.72,
-   "volume": 67046.53,
-   "volume_24h": 15817.75,
-   "open_interest": 60077.43
-  },
-  {
-   "event": "KXNFLGAME-26DEC07DALSEA",
-   "title": "Dallas vs Seattle",
-   "team": "Dallas",
-   "prob": 0.275,
-   "prev": 0.29,
-   "volume": 460877.45,
-   "volume_24h": 167217.16,
-   "open_interest": 388016.26
-  },
-  {
-   "event": "KXNFLGAME-26DEC10MINNE",
-   "title": "Minnesota vs New England",
-   "team": "New England",
-   "prob": 0.285,
-   "prev": 0.29,
-   "volume": 23378.52,
-   "volume_24h": 2373.4,
-   "open_interest": 9368.78
-  },
-  {
-   "event": "KXNFLGAME-26DEC10MINNE",
-   "title": "Minnesota vs New England",
-   "team": "Minnesota",
-   "prob": 0.725,
-   "prev": 0.72,
-   "volume": 5232.55,
-   "volume_24h": 1403.57,
-   "open_interest": 4420.95
-  },
-  {
-   "event": "KXNFLGAME-26DEC13ATLCLE",
-   "title": "Atlanta vs Cleveland",
-   "team": "Cleveland",
-   "prob": 0.53,
-   "prev": 0.54,
-   "volume": 2059.38,
-   "volume_24h": 1180.59,
-   "open_interest": 2043.85
-  },
-  {
-   "event": "KXNFLGAME-26DEC13ATLCLE",
-   "title": "Atlanta vs Cleveland",
-   "team": "Atlanta",
-   "prob": 0.47,
-   "prev": 0.49,
-   "volume": 845.3,
-   "volume_24h": 74.24,
-   "open_interest": 805.24
-  },
-  {
-   "event": "KXNFLGAME-26DEC13CHIMIA",
-   "title": "Chicago vs Miami",
-   "team": "Miami",
-   "prob": 0.1,
-   "prev": 0.11,
-   "volume": 23815.46,
-   "volume_24h": 5222.76,
-   "open_interest": 19360.51
-  },
-  {
-   "event": "KXNFLGAME-26DEC13CHIMIA",
-   "title": "Chicago vs Miami",
-   "team": "Chicago",
-   "prob": 0.905,
-   "prev": 0.92,
-   "volume": 7632.58,
-   "volume_24h": 2009.12,
-   "open_interest": 5860.14
-  },
-  {
-   "event": "KXNFLGAME-26DEC13DENNYJ",
-   "title": "Denver vs New York J",
-   "team": "New York J",
-   "prob": 0.38,
-   "prev": 0.4,
-   "volume": 2143.93,
-   "volume_24h": 772.95,
-   "open_interest": 1772.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC13DENNYJ",
-   "title": "Denver vs New York J",
-   "team": "Denver",
-   "prob": 0.62,
-   "prev": 0.64,
-   "volume": 2855.38,
-   "volume_24h": 1033.22,
-   "open_interest": 2529.24
-  },
-  {
-   "event": "KXNFLGAME-26DEC13HOUWAS",
-   "title": "Houston vs Washington",
-   "team": "Washington",
-   "prob": 0.445,
-   "prev": 0.47,
-   "volume": 5781.62,
-   "volume_24h": 1332.97,
-   "open_interest": 5197.16
-  },
-  {
-   "event": "KXNFLGAME-26DEC13HOUWAS",
-   "title": "Houston vs Washington",
-   "team": "Houston",
-   "prob": 0.565,
-   "prev": 0.57,
-   "volume": 3338.31,
-   "volume_24h": 930.22,
-   "open_interest": 2962.5
-  },
-  {
-   "event": "KXNFLGAME-26DEC13INDPHI",
-   "title": "Indianapolis vs Philadelphia",
-   "team": "Philadelphia",
-   "prob": 0.64,
-   "prev": 0.65,
-   "volume": 2105.05,
-   "volume_24h": 163.16,
-   "open_interest": 1720.05
-  },
-  {
-   "event": "KXNFLGAME-26DEC13INDPHI",
-   "title": "Indianapolis vs Philadelphia",
-   "team": "Indianapolis",
-   "prob": 0.365,
-   "prev": 0.38,
-   "volume": 2522.53,
-   "volume_24h": 593.9,
-   "open_interest": 2096.86
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NOCAR",
-   "title": "New Orleans vs Carolina",
-   "team": "Carolina",
-   "prob": 0.745,
-   "prev": 0.74,
-   "volume": 359.75,
-   "volume_24h": 140.62,
-   "open_interest": 328.11
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NOCAR",
-   "title": "New Orleans vs Carolina",
-   "team": "New Orleans",
-   "prob": 0.275,
-   "prev": 0.29,
-   "volume": 1099.22,
-   "volume_24h": 258.55,
-   "open_interest": 1012.82
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TBBAL",
-   "title": "Tampa Bay vs Baltimore",
-   "team": "Baltimore",
-   "prob": 0.565,
-   "prev": 0.58,
-   "volume": 5067.41,
-   "volume_24h": 1121.16,
-   "open_interest": 3162.74
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TBBAL",
-   "title": "Tampa Bay vs Baltimore",
-   "team": "Tampa Bay",
-   "prob": 0.44,
-   "prev": 0.46,
-   "volume": 6547.49,
-   "volume_24h": 857.05,
-   "open_interest": 5236.67
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TENDET",
-   "title": "Tennessee vs Detroit",
-   "team": "Detroit",
-   "prob": 0.855,
-   "prev": 0.86,
-   "volume": 123029.95,
-   "volume_24h": 40065.0,
-   "open_interest": 70155.59
-  },
-  {
-   "event": "KXNFLGAME-26DEC13TENDET",
-   "title": "Tennessee vs Detroit",
-   "team": "Tennessee",
-   "prob": 0.15,
-   "prev": 0.16,
-   "volume": 129881.75,
-   "volume_24h": 2754.76,
-   "open_interest": 111080.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LACLV",
-   "title": "Los Angeles C vs Las Vegas",
-   "team": "Las Vegas",
-   "prob": 0.635,
-   "prev": 0.64,
-   "volume": 14018.27,
-   "volume_24h": 1925.24,
-   "open_interest": 11006.06
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LACLV",
-   "title": "Los Angeles C vs Las Vegas",
-   "team": "Los Angeles C",
-   "prob": 0.375,
-   "prev": 0.38,
-   "volume": 1766.74,
-   "volume_24h": 467.39,
-   "open_interest": 1477.74
-  },
-  {
-   "event": "KXNFLGAME-26DEC13KCCIN",
-   "title": "Kansas City vs Cincinnati",
-   "team": "Cincinnati",
-   "prob": 0.495,
-   "prev": 0.52,
-   "volume": 6548.03,
-   "volume_24h": 2316.6,
-   "open_interest": 5292.67
-  },
-  {
-   "event": "KXNFLGAME-26DEC13KCCIN",
-   "title": "Kansas City vs Cincinnati",
-   "team": "Kansas City",
-   "prob": 0.51,
-   "prev": 0.51,
-   "volume": 46524.99,
-   "volume_24h": 13578.76,
-   "open_interest": 35500.73
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LARSF",
-   "title": "Los Angeles R vs San Francisco",
-   "team": "San Francisco",
-   "prob": 0.655,
-   "prev": 0.67,
-   "volume": 15011.11,
-   "volume_24h": 2018.4,
-   "open_interest": 14165.8
-  },
-  {
-   "event": "KXNFLGAME-26DEC13LARSF",
-   "title": "Los Angeles R vs San Francisco",
-   "team": "Los Angeles R",
-   "prob": 0.34,
-   "prev": 0.36,
-   "volume": 6888.0,
-   "volume_24h": 801.31,
-   "open_interest": 4346.23
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NYGSEA",
-   "title": "New York G vs Seattle",
-   "team": "Seattle",
-   "prob": 0.735,
-   "prev": 0.75,
-   "volume": 924.82,
-   "volume_24h": 72.43,
-   "open_interest": 812.99
-  },
-  {
-   "event": "KXNFLGAME-26DEC13NYGSEA",
-   "title": "New York G vs Seattle",
-   "team": "New York G",
-   "prob": 0.27,
-   "prev": 0.27,
-   "volume": 10809.94,
-   "volume_24h": 1748.63,
-   "open_interest": 9444.08
-  },
-  {
-   "event": "KXNFLGAME-26DEC13BUFGB",
-   "title": "Buffalo vs Green Bay",
-   "team": "Green Bay",
-   "prob": 0.415,
-   "prev": 0.42,
-   "volume": 1430.73,
-   "volume_24h": 465.33,
-   "open_interest": 1278.81
-  },
-  {
-   "event": "KXNFLGAME-26DEC13BUFGB",
-   "title": "Buffalo vs Green Bay",
-   "team": "Buffalo",
-   "prob": 0.595,
-   "prev": 0.6,
-   "volume": 7391.4,
-   "volume_24h": 1659.17,
-   "open_interest": 6930.5
-  },
-  {
-   "event": "KXNFLGAME-26DEC14PITJAC",
-   "title": "Pittsburgh vs Jacksonville",
-   "team": "Jacksonville",
-   "prob": 0.73,
-   "prev": 0.74,
-   "volume": 601.08,
-   "volume_24h": 211.56,
-   "open_interest": 452.58
-  },
-  {
-   "event": "KXNFLGAME-26DEC14PITJAC",
-   "title": "Pittsburgh vs Jacksonville",
-   "team": "Pittsburgh",
-   "prob": 0.27,
-   "prev": 0.29,
-   "volume": 7700.32,
-   "volume_24h": 2379.98,
-   "open_interest": 6796.62
-  }
- ],
- "weather": [
-  {
-   "game": "DET @ ATL",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "JAX @ CHI",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "CIN @ CLE",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "WSH @ TEN",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "GB @ NO",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "SF @ NYG",
-   "indoor": false,
-   "summary": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news"
-  },
-  {
-   "game": "LAC @ TB",
-   "indoor": false,
-   "temp_f": 80,
-   "wind_mph": 8,
-   "gust_mph": 13,
-   "precip_prob": 0.0,
-   "snow": false,
-   "flags": [],
-   "summary": "80F, wind 8 mph (gusts 13), precip 0%"
-  },
-  {
-   "game": "MIA @ DEN",
-   "indoor": false,
-   "temp_f": 35,
-   "wind_mph": 2,
-   "gust_mph": 8,
-   "precip_prob": 0.0,
-   "snow": false,
-   "flags": [],
-   "summary": "35F, wind 2 mph (gusts 8), precip 0%"
-  },
-  {
-   "game": "PHI @ ARI",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "CAR @ MIN",
-   "indoor": true,
-   "summary": "Indoors/roof - weather not a factor"
-  },
-  {
-   "game": "BUF @ NE",
-   "indoor": false,
-   "temp_f": 39,
-   "wind_mph": 6,
-   "gust_mph": 13,
-   "precip_prob": 0.0,
-   "snow": false,
-   "flags": [],
-   "summary": "39F, wind 6 mph (gusts 13), precip 0%"
-  },
-  {
-   "game": "HOU @ PIT",
-   "indoor": false,
-   "temp_f": 57,
-   "wind_mph": 16,
-   "gust_mph": 36,
-   "precip_prob": 0.86,
-   "snow": false,
-   "flags": [
-    "WIND 16 mph (gusts 36)",
-    "RAIN 86%"
-   ],
-   "summary": "57F, wind 16 mph (gusts 36), precip 86% -> WIND 16 mph (gusts 36), RAIN 86%"
-  },
-  {
-   "game": "DAL @ SEA",
-   "indoor": false,
-   "temp_f": 48,
-   "wind_mph": 11,
-   "gust_mph": 29,
-   "precip_prob": 0.25,
-   "snow": false,
-   "flags": [
-    "WIND 11 mph (gusts 29)"
-   ],
-   "summary": "48F, wind 11 mph (gusts 29), precip 25% -> WIND 11 mph (gusts 29)"
   }
  ]
 }
