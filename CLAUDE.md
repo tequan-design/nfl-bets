@@ -12,9 +12,15 @@ just ask questions; the same rules apply.
 3. Pull **live** data. Never reuse rosters, scores or injury news from memory or from a
    previous run's notes.
 4. Write results to the dashboard (`agent/dashboard.md` explains the data store).
-5. End with a short plain-text summary. It becomes the phone push notification, so the
-   first line must say the single most important thing (e.g. "Start Chase Brown over
-   Ollie Gordon in End Zone Bound"). If nothing needs action, say so in one line.
+5. **Text Quan** with `python3 scripts/text.py "<message>"`: one plain line, under 450
+   characters, leading with the action and league (e.g. "SWAP (End Zone Bound): start Chase
+   Brown over Ollie Gordon before 1pm"). Quan asked for texts; the app push is only a backup.
+   Text only when there's something to do or know. The transaction monitor doesn't text
+   "nothing happened". Quiet hours are 11pm–7:30am ET (held unless `--urgent`; use
+   `--urgent` only for a lineup move that must happen before a kickoff inside that window).
+   If the script prints a status other than "sent", say so on the first line of the summary.
+6. End with a short plain-text summary (it also goes out as an app push). First line = the
+   single most important thing. If nothing needs action, say so in one line.
 
 ## Data sources, in priority order
 
@@ -26,6 +32,7 @@ just ask questions; the same rules apply.
 | Expert start/sit and waiver articles | Same sites; see `agent/playbooks/research.md` |
 | Game spreads/totals → implied team totals; player props | `python3 scripts/odds.py` (The Odds API; credentials are injected by the proxy) |
 | Prediction-market signals and NFL player props | **Billy Bets** connector (optional; show its attribution and disclosure lines if used) |
+| Texting Quan | `python3 scripts/text.py "message"` (Gmail script → his phone; config lives in the cloud environment) |
 
 Flaim session context: call `get_user_session` once, then `get_league_info` once per
 league, before other Flaim calls (the connector requires this order). IDs are in
@@ -74,4 +81,5 @@ Write with the `ArtifactData` tool (load via ToolSearch). Schemas: `agent/dashbo
 - `agent/schedule.md` — when each run fires and why (incl. transaction-timing analysis)
 - `scripts/odds.py` — NFL lines → implied team totals, optional player props
 - `scripts/player_stats.py` — per-player PPG in both leagues' scoring, usage, ROS schedule
+- `scripts/text.py` — send Quan a text alert
 - `scripts/tx_timing.py` — re-run the transaction-timing analysis from a JSON dump
