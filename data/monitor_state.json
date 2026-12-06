@@ -230,6 +230,16 @@
   "kalshi_swing|Los Angeles C vs Tampa Bay|0.14",
   "kalshi_swing|Washington vs Tennessee|0.645",
   "kalshi_swing|Washington vs Tennessee|0.355",
-  "injury|Sam Ehlinger|Out"
+  "injury|Sam Ehlinger|Out",
+  "kalshi_swing|Miami vs Denver|0.995",
+  "kalshi_swing|Miami vs Denver|0.01",
+  "kalshi_swing|Philadelphia vs Arizona|0.065",
+  "kalshi_swing|Philadelphia vs Arizona|0.935",
+  "kalshi_swing|Buffalo vs New England|0.445",
+  "kalshi_swing|Buffalo vs New England|0.555",
+  "kalshi_swing|Carolina vs Minnesota|0.995",
+  "kalshi_swing|Carolina vs Minnesota|0.01",
+  "kalshi_swing|Atlanta vs Cleveland|0.635",
+  "kalshi_swing|Atlanta vs Cleveland|0.36"
  ]
 }
