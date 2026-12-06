@@ -50,6 +50,11 @@ league, before other Flaim calls (the connector requires this order). IDs are in
 - **Judge players by what they're actually producing** in Quan's league scoring, not by
   name, draft position or a value-chart rank. Every start/sit, pickup and trade cites
   league points per game and usage.
+- **A role change beats past points.** When a player's situation changes this week (the
+  starter ahead of him is out, a trade, a depth-chart move), his past points from the old
+  role don't predict this week. Weigh the new role (expected touches/targets per beat
+  reports) first, and never bench a player who just inherited a lead role in favor of
+  someone whose numbers came from a different situation. Say which role you're projecting.
 - Run the opportunity scan in `agent/playbooks/research.md` every preview, waivers and
   monitor run: injured starters create pickups.
 - **Never state a player's team, role or health from memory.** Verify with a current web
