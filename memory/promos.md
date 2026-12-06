@@ -30,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 12/6 10:17am: only Betr "Super Spin Sunday" (casino spins), skipped. No Sunday pick boosts yet.
 - Sat 12/5 3:23pm: still no promo emails today.
 - Sat 12/5 10:17am: no new promo emails this morning (no Saturday NFL games).
 - Fri 12/4 3:24pm: PrizePicks Flex Friday Protected Play -> TEXTED (Week 13 Flex 5). Skipped: Betr casino spins and Grand Race (casino), Polymarket CFB championship newsletter.
