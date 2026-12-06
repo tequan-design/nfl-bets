@@ -16,6 +16,8 @@
 ## Active (as of Thu 12/3)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| Betr | 100% Profit Boost token on Picks (opt in on Promotions page) | SNF weather 2-pick (Stroud Less + Collins Less) on Betr if lines match | Sun 12/6 EOD | 12/6 |
+| PrizePicks | 30% Profit Boost (opt-in) | Alternative for the SNF weather 2-pick if played on PrizePicks | Sun 12/6 11:59pm | 12/6 |
 | PrizePicks | Flex Friday Protected Play (opt-in): lose your Flex and get the net loss back as Bonus Lineups | Use on the Week 13 Flex 5 tonight (swap Dulcich for McCord MORE 146.5) | Fri 12/4 11:59pm | 12/4 |
 | PrizePicks | 40% Profit Boost (opt-in, Rewards tab), player picks, can't combine; Week 13 Sunday picks are already open | Put it on the $10 Sun Power 2 (Henry More 2.5 rec + Allen pass goblin) placed tonight; also K. Walker has a "Taco" discount at 39.5 rush | Thu 12/3 11:59pm | 12/3 |
 | Underdog | No Sweat: next Fantasy pick'em entry refunded up to $5 in bonus funds if it misses (personal promo) | $5 on the next Underdog entry, e.g. MNF Bucky Irving Higher 81.5 rush yds in a 2-pick | not stated; use today | 11/30 |
@@ -30,6 +32,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 12/6 3:23pm: Betr 100% Profit Boost + PrizePicks 30% Boost (today) -> TEXTED for the SNF weather 2-pick. Polymarket newsletter skipped.
 - Sun 12/6 10:17am: only Betr "Super Spin Sunday" (casino spins), skipped. No Sunday pick boosts yet.
 - Sat 12/5 3:23pm: still no promo emails today.
 - Sat 12/5 10:17am: no new promo emails this morning (no Saturday NFL games).
