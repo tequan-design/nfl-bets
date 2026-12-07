@@ -32,6 +32,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Mon 12/7 3:23pm: PrizePicks 30% Profit Boost (today) -> TEXTED as an MNF (DAL @ SEA) heads-up; no MNF entry on this week's card.
 - Sun 12/6 3:23pm: Betr 100% Profit Boost + PrizePicks 30% Boost (today) -> TEXTED for the SNF weather 2-pick. Polymarket newsletter skipped.
 - Sun 12/6 10:17am: only Betr "Super Spin Sunday" (casino spins), skipped. No Sunday pick boosts yet.
 - Sat 12/5 3:23pm: still no promo emails today.
