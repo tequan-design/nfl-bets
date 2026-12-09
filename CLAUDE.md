@@ -55,6 +55,11 @@ league, before other Flaim calls (the connector requires this order). IDs are in
   role don't predict this week. Weigh the new role (expected touches/targets per beat
   reports) first, and never bench a player who just inherited a lead role in favor of
   someone whose numbers came from a different situation. Say which role you're projecting.
+- **Compare the whole field, not two players.** For any add/drop or start/sit at a position
+  (kickers and defenses included), pull every available player at that position
+  (`get_free_agents` with the position, count 25) and rank them by league points plus this
+  week's matchup. Show the top few with their numbers, and say plainly when the pick isn't
+  the season leader and why.
 - Run the opportunity scan in `agent/playbooks/research.md` every preview, waivers and
   monitor run: injured starters create pickups.
 - **Never state a player's team, role or health from memory.** Verify with a current web
