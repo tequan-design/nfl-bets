@@ -49,6 +49,17 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Week 13 results (graded Wed 12/9)
+- Rough week: only the TNF 2-pick hit (sharp Under read + Walker goblin). Sun Power 2 missed (Henry 2 rec), Power 3 missed
+  (Amon-Ra 61; Jameson goblin 28 vs 29.5), Flex 2/5 (Protected Play refund), Kalshi parlay lost on BUF.
+- **Never fade a star WR1 without a concrete cause:** Jefferson LESS 83.5 went for 219. The model's "low ceiling" came from
+  stale QB-era averages. Unders need weather, a QB downgrade, or an elite D; a "cold stretch" is not a cause.
+- **Weather unders only at the early line.** The PIT forecast was right (gusts 36-47) but books cut Stroud 240.5 to 215.5 by
+  Saturday and he threw 238. Once the line moves 20+, the edge is gone; skip it. Collins under hit easily (15).
+- **Kalshi favorites parlay: both recent losses were divisional games** (DAL vs PHI, BUF @ NE). Exclude divisional matchups.
+- Goblins at 82% missed by 1-2 yards twice (Jameson 28). Prefer goblins with a floor clearly above the line (low game > line).
+- Calibration (122 legs): 70%+ 34/40 (85%), 62-70% 8/14, 55-62% 24/49 (49%).
+
 ## Week 12 results (graded Wed 12/2)
 - Best week yet: every Power entry hit (TG Power 2, TG Power 3, Sun Power 2 Lawrence goblin + Henry, Power 3 Irving/Henry/Fields).
   The recipe worked: one 70%+ anchor (goblin or Kalshi-backed) plus standard legs on RBs/WRs in great matchups (Gibbs 205, Irving 144).

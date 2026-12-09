@@ -121,24 +121,41 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,12,2026-11-28,kalshi,SNF weather unders combo,kalshi,Deshaun Watson,CLE,LV@CLE,pass_yds,225,under,0.66,5,2.8,0,void,,dropped 6:47pm: market already moved (NO 225+ costs 63c); model has Watson ~230 vs LV #26 pass D
 2026,12,2026-11-29,prizepicks,Flex 5 (O/U mix),flex,Breece Hall,NYJ,NYJ@MIA,rec_yds,19.5,over,0.6,3,10,0,miss,0.0,Standard; replaces Vele (weather)
 2026,12,2026-11-29,prizepicks,Sun Power 2,power,Hunter Henry,NE,NE@LAC,rec,2.5,over,0.6,10,2.8,0,hit,5.0,Standard; replaces McBride goblin
-2026,13,2026-12-02,prizepicks,TNF Power 2,power,Konata Mumpfield,LAR,KC@LAR,rec_yds,45.5,under,0.6,5,2.3,1,,,Standard
-2026,13,2026-12-02,prizepicks,TNF Power 2,power,Kenneth Walker III,KC,KC@LAR,rush_yds,44.5,over,0.78,5,2.3,1,,,Goblin <=45
-2026,13,2026-12-02,prizepicks,Sun Power 2,power,Hunter Henry,NE,BUF@NE,rec,2.5,over,0.64,10,2.5,0,,,Standard
-2026,13,2026-12-02,prizepicks,Sun Power 2,power,Josh Allen,BUF,BUF@NE,pass_yds,199.5,over,0.72,10,2.5,0,,,Goblin <=200
-2026,13,2026-12-02,prizepicks,Power 3,power,Amon-Ra St. Brown,DET,DET@ATL,rec_yds,76.5,over,0.57,5,4.5,0,,,Standard
-2026,13,2026-12-02,prizepicks,Power 3,power,Khalil Shakir,BUF,BUF@NE,rec_yds,34.5,over,0.58,5,4.5,0,,,Standard
-2026,13,2026-12-02,prizepicks,Power 3,power,Jameson Williams,DET,DET@ATL,rec_yds,29.5,over,0.82,5,4.5,0,,,Goblin <=30
+2026,13,2026-12-02,prizepicks,TNF Power 2,power,Konata Mumpfield,LAR,KC@LAR,rec_yds,45.5,under,0.6,5,2.3,1,hit,33.0,Standard
+2026,13,2026-12-02,prizepicks,TNF Power 2,power,Kenneth Walker III,KC,KC@LAR,rush_yds,44.5,over,0.78,5,2.3,1,hit,60.0,Goblin <=45
+2026,13,2026-12-02,prizepicks,Sun Power 2,power,Hunter Henry,NE,BUF@NE,rec,2.5,over,0.64,10,2.5,0,miss,2.0,Standard
+2026,13,2026-12-02,prizepicks,Sun Power 2,power,Josh Allen,BUF,BUF@NE,pass_yds,199.5,over,0.72,10,2.5,0,hit,217.0,Goblin <=200
+2026,13,2026-12-02,prizepicks,Power 3,power,Amon-Ra St. Brown,DET,DET@ATL,rec_yds,76.5,over,0.57,5,4.5,0,miss,61.0,Standard
+2026,13,2026-12-02,prizepicks,Power 3,power,Khalil Shakir,BUF,BUF@NE,rec_yds,34.5,over,0.58,5,4.5,0,hit,90.0,Standard
+2026,13,2026-12-02,prizepicks,Power 3,power,Jameson Williams,DET,DET@ATL,rec_yds,29.5,over,0.82,5,4.5,0,miss,28.0,Goblin <=30
 2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,Caleb Williams,CHI,JAX@CHI,pass_yds,235.5,under,0.6,5,3,0,void,,dropped Sat: CHI forecast unconfirmed
-2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,C.J. Stroud,HOU,HOU@PIT,pass_yds,215.5,under,0.6,3,3,0,,,Sat: line dropped 240.5 to 215.5; gusts 47 PIT
-2026,13,2026-12-02,prizepicks,Flex 5,flex,Jahmyr Gibbs,DET,DET@ATL,rush_yds,104.5,over,0.56,5,10,0,,,Standard
-2026,13,2026-12-02,prizepicks,Flex 5,flex,Malachi Fields,NYG,SF@NYG,rec_yds,37.5,over,0.56,5,10,0,,,Standard
-2026,13,2026-12-02,prizepicks,Flex 5,flex,Nico Collins,HOU,HOU@PIT,rec_yds,63.5,under,0.58,5,10,0,,,Standard; weather
-2026,13,2026-12-02,prizepicks,Flex 5,flex,Justin Jefferson,MIN,CAR@MIN,rec_yds,83.5,under,0.58,5,10,0,,,Standard
+2026,13,2026-12-02,prizepicks,Weather Unders Power 2,power,C.J. Stroud,HOU,HOU@PIT,pass_yds,215.5,under,0.6,3,3,0,miss,238.0,Sat: line dropped 240.5 to 215.5; gusts 47 PIT
+2026,13,2026-12-02,prizepicks,Flex 5,flex,Jahmyr Gibbs,DET,DET@ATL,rush_yds,104.5,over,0.56,5,10,0,miss,34.0,Standard
+2026,13,2026-12-02,prizepicks,Flex 5,flex,Malachi Fields,NYG,SF@NYG,rec_yds,37.5,over,0.56,5,10,0,miss,24.0,Standard
+2026,13,2026-12-02,prizepicks,Flex 5,flex,Nico Collins,HOU,HOU@PIT,rec_yds,63.5,under,0.58,5,10,0,hit,15.0,Standard; weather
+2026,13,2026-12-02,prizepicks,Flex 5,flex,Justin Jefferson,MIN,CAR@MIN,rec_yds,83.5,under,0.58,5,10,0,miss,219.0,Standard
 2026,13,2026-12-02,prizepicks,Flex 5,flex,Greg Dulcich,MIA,MIA@DEN,rec_yds,21.5,over,0.57,5,10,0,void,,"swapped Fri (questionable, knee) -> Kyle McCord MORE 146.5 pass yds"
-2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,DEN,DEN,,ml,,win,0.915,3,3.4,0,,,
-2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,BUF,BUF,,ml,,win,0.815,3,3.4,0,,,
-2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.745,3,3.4,0,,,
-2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.715,3,3.4,0,,,
-2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.735,3,3.4,0,,,
-2026,13,2026-12-04,prizepicks,Flex 5,flex,Kyle McCord,MIA,MIA@DEN,pass_yds,146.5,over,0.6,5,10,0,,,Standard; MIA 16.5-pt dog throwing late; replaces Dulcich
-2026,13,2026-12-05,prizepicks,Weather Unders Power 2,power,Nico Collins,HOU,HOU@PIT,rec_yds,58.5,under,0.56,3,3,0,,,Standard; replaces Caleb Williams; same storm as Stroud
+2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,DEN,DEN,,ml,,win,0.915,3,3.4,0,hit,W,
+2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,BUF,BUF,,ml,,win,0.815,3,3.4,0,miss,L,
+2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.745,3,3.4,0,hit,W,
+2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.715,3,3.4,0,hit,W,
+2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.735,3,3.4,0,hit,W,
+2026,13,2026-12-04,prizepicks,Flex 5,flex,Kyle McCord,MIA,MIA@DEN,pass_yds,146.5,over,0.6,5,10,0,hit,162.0,Standard; MIA 16.5-pt dog throwing late; replaces Dulcich
+2026,13,2026-12-05,prizepicks,Weather Unders Power 2,power,Nico Collins,HOU,HOU@PIT,rec_yds,58.5,under,0.56,3,3,0,hit,15.0,Standard; replaces Caleb Williams; same storm as Stroud
+2026,14,2026-12-09,prizepicks,TNF Power 2,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,5,2.3,1,,,Standard
+2026,14,2026-12-09,prizepicks,TNF Power 2,power,Mack Hollins,NE,MIN@NE,rec,1.5,over,0.86,5,2.3,1,,,Goblin 2+ rec
+2026,14,2026-12-09,prizepicks,Sun Power 2,power,Chuba Hubbard,CAR,NO@CAR,rush_yds,81.5,over,0.58,10,2.5,0,,,Standard
+2026,14,2026-12-09,prizepicks,Sun Power 2,power,DeVonta Smith,PHI,IND@PHI,rec_yds,39.5,over,0.88,10,2.5,0,,,Goblin <=40
+2026,14,2026-12-09,prizepicks,Power 3,power,Garrett Wilson,NYJ,DEN@NYJ,rec_yds,47.5,over,0.58,5,4.5,0,,,Standard
+2026,14,2026-12-09,prizepicks,Power 3,power,Ashton Jeanty,LV,LAC@LV,rec_yds,28.5,over,0.62,5,4.5,0,,,Standard
+2026,14,2026-12-09,prizepicks,Power 3,power,Mike Evans,SF,LAR@SF,rec_yds,29.5,over,0.85,5,4.5,0,,,Goblin <=30
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Emmett Johnson,KC,KC@CIN,rec_yds,15.5,over,0.6,5,10,0,,,Standard
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Darren Waller,CAR,NO@CAR,rec_yds,22.5,over,0.58,5,10,0,,,Standard
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Chris Olave,NO,NO@CAR,rec_yds,56.5,over,0.57,5,10,0,,,Standard
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Rome Odunze,CHI,CHI@MIA,rec_yds,57.5,over,0.57,5,10,0,,,Standard
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Kyle Pitts,ATL,ATL@CLE,rec_yds,28.5,under,0.6,5,10,0,,,Standard; wind + backup QB
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,CHI,CHI,,ml,,win,0.925,3,3.5,0,,,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.805,3,3.5,0,,,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.755,3,3.5,0,,,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,JAX,JAX,,ml,,win,0.735,3,3.5,0,,,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.685,3,3.5,1,,,non-divisional only
