@@ -16,6 +16,7 @@
 ## Active (as of Thu 12/3)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| PrizePicks | FREE $15 Bonus Lineup (Rewards tab, opt in); winnings withdrawable | Play the TNF 2-pick (Cousins MORE 234.5 + Hollins goblin) at $15 with it instead of $5 cash | ~Thu 12/10 11pm ET (48h from email) | 12/9 |
 | Underdog | Wild Card: choose ONE of 2x 50% Profit Boosts, Rips pack discount, or $5 No Sweat (each needs a cash entry) | Pick the 2x 50% Boosts; put them on Week 14 Power entries (Wednesday report will assign them) | not stated | 12/8 |
 | Betr | 100% Profit Boost token on Picks (opt in on Promotions page) | SNF weather 2-pick (Stroud Less + Collins Less) on Betr if lines match | Sun 12/6 EOD | 12/6 |
 | PrizePicks | 30% Profit Boost (opt-in) | Alternative for the SNF weather 2-pick if played on PrizePicks | Sun 12/6 11:59pm | 12/6 |
@@ -33,6 +34,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Wed 12/9 3:23pm: PrizePicks FREE $15 Bonus Lineup (48h) -> TEXTED for TNF. Skipped: PrizePicks packs sale, Underdog free Rips pack (cards), Betr newsletter.
 - Tue 12/8 3:23pm: Underdog Wild Card (choose a promo) -> logged for the Week 14 report, no text (no games until Thursday). No text replies from the user's phone found in Gmail.
 - Mon 12/7 3:23pm: PrizePicks 30% Profit Boost (today) -> TEXTED as an MNF (DAL @ SEA) heads-up; no MNF entry on this week's card.
 - Sun 12/6 3:23pm: Betr 100% Profit Boost + PrizePicks 30% Boost (today) -> TEXTED for the SNF weather 2-pick. Polymarket newsletter skipped.
