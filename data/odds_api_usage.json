@@ -924,8 +924,13 @@
    "at": "2026-12-09T13:45:13Z",
    "what": "props b2759105c27a25289ea1938f290c50fd player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
    "cost": "0"
+  },
+  {
+   "at": "2026-12-10T22:47:40Z",
+   "what": "game_lines",
+   "cost": "3"
   }
  ],
- "remaining": 340,
- "used": 160
+ "remaining": 335,
+ "used": 165
 }
