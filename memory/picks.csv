@@ -142,8 +142,8 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,13,2026-12-02,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.735,3,3.4,0,hit,W,
 2026,13,2026-12-04,prizepicks,Flex 5,flex,Kyle McCord,MIA,MIA@DEN,pass_yds,146.5,over,0.6,5,10,0,hit,162.0,Standard; MIA 16.5-pt dog throwing late; replaces Dulcich
 2026,13,2026-12-05,prizepicks,Weather Unders Power 2,power,Nico Collins,HOU,HOU@PIT,rec_yds,58.5,under,0.56,3,3,0,hit,15.0,Standard; replaces Caleb Williams; same storm as Stroud
-2026,14,2026-12-09,prizepicks,TNF Power 2,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,5,2.3,1,,,Standard
-2026,14,2026-12-09,prizepicks,TNF Power 2,power,Mack Hollins,NE,MIN@NE,rec,1.5,over,0.86,5,2.3,1,,,Goblin 2+ rec
+2026,14,2026-12-09,prizepicks,TNF Power 2,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,5,2.3,1,void,,replaced Thu: user used free $15 bonus lineup; 3 standards instead
+2026,14,2026-12-09,prizepicks,TNF Power 2,power,Mack Hollins,NE,MIN@NE,rec,1.5,over,0.86,5,2.3,1,void,,replaced Thu: user used free $15 bonus lineup; 3 standards instead
 2026,14,2026-12-09,prizepicks,Sun Power 2,power,Chuba Hubbard,CAR,NO@CAR,rush_yds,81.5,over,0.58,10,2.5,0,,,Standard
 2026,14,2026-12-09,prizepicks,Sun Power 2,power,DeVonta Smith,PHI,IND@PHI,rec_yds,39.5,over,0.88,10,2.5,0,,,Goblin <=40
 2026,14,2026-12-09,prizepicks,Power 3,power,Garrett Wilson,NYJ,DEN@NYJ,rec_yds,47.5,over,0.58,5,4.5,0,,,Standard
@@ -159,3 +159,6 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.755,3,3.5,0,,,non-divisional only
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,JAX,JAX,,ml,,win,0.735,3,3.5,0,,,non-divisional only
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.685,3,3.5,1,,,non-divisional only
+2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,0,6,1,,,Standard; free $15 bonus lineup
+2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Mack Hollins,NE,MIN@NE,rec_yds,26.5,over,0.68,0,6,1,,,Standard
+2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Romeo Doubs,NE,MIN@NE,rec_yds,24.5,over,0.62,0,6,1,,,Standard
