@@ -150,10 +150,10 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-09,prizepicks,Power 3,power,Ashton Jeanty,LV,LAC@LV,rec_yds,28.5,over,0.62,5,4.5,0,,,Standard
 2026,14,2026-12-09,prizepicks,Power 3,power,Mike Evans,SF,LAR@SF,rec_yds,29.5,over,0.85,5,4.5,0,,,Goblin <=30
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Emmett Johnson,KC,KC@CIN,rec_yds,15.5,over,0.6,5,10,0,,,Standard
-2026,14,2026-12-09,prizepicks,Flex 5,flex,Darren Waller,CAR,NO@CAR,rec_yds,22.5,over,0.58,5,10,0,,,Standard
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Darren Waller,CAR,NO@CAR,rec_yds,22.5,over,0.58,5,10,0,void,,swapped Fri (questionable) for Protected Play flex
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Chris Olave,NO,NO@CAR,rec_yds,56.5,over,0.57,5,10,0,,,Standard
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Rome Odunze,CHI,CHI@MIA,rec_yds,57.5,over,0.57,5,10,0,,,Standard
-2026,14,2026-12-09,prizepicks,Flex 5,flex,Kyle Pitts,ATL,ATL@CLE,rec_yds,28.5,under,0.6,5,10,0,,,Standard; wind + backup QB
+2026,14,2026-12-09,prizepicks,Flex 5,flex,Kyle Pitts,ATL,ATL@CLE,rec_yds,28.5,under,0.6,5,10,0,void,,swapped Fri (questionable) for Protected Play flex
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,CHI,CHI,,ml,,win,0.925,3,3.5,0,,,non-divisional only
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.805,3,3.5,0,,,non-divisional only
 2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.755,3,3.5,0,,,non-divisional only
@@ -165,3 +165,5 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Hunter Henry,NE,MIN@NE,rec_yds,19.5,over,0.85,0,2.75,1,,,Goblin; 11/12 this season
 2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,0,2.75,1,,,Standard
 2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Mack Hollins,NE,MIN@NE,rec_yds,29.5,over,0.7,0,2.75,1,,,Standard; 7/8 this season
+2026,14,2026-12-11,prizepicks,Flex 5,flex,Pat Bryant,DEN,DEN@NYJ,rec_yds,29.5,over,0.6,5,10,0,,,Standard; replaces Waller
+2026,14,2026-12-11,prizepicks,Flex 5,flex,Darnell Washington,PIT,PIT@JAX,rec_yds,11.5,over,0.62,5,10,0,,,Standard; MNF; replaces Pitts
