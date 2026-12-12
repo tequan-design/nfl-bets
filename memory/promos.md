@@ -36,6 +36,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sat 12/12 10:17am: no new promo emails this morning.
 - Fri 12/11 3:23pm: PrizePicks Flex Friday Protected Play -> TEXTED (Week 14 Flex, Waller/Pitts swapped out as questionable). Skipped: Betr 50% boost (NBA Finals), Betr casino spins, Betr Rips-for-entry, Underdog Rips games.
 - Thu 12/10 3:23pm: Betr No Sweat + Jefferson -10 discount (TNF) -> TEXTED. Polymarket $10/day for $50+ trades (logged, skip).
 - Wed 12/9 3:23pm: PrizePicks FREE $15 Bonus Lineup (48h) -> TEXTED for TNF. Skipped: PrizePicks packs sale, Underdog free Rips pack (cards), Betr newsletter.
