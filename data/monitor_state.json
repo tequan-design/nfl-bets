@@ -265,6 +265,15 @@
   "injury|Chris Godwin Jr.|Out",
   "injury|Athan Kaliakmanis|Out",
   "weather|NYG @ SEA|None",
-  "weather|PIT @ JAX|None"
+  "weather|PIT @ JAX|None",
+  "kalshi_swing|Atlanta vs Cleveland|0.975",
+  "kalshi_swing|Atlanta vs Cleveland|0.025",
+  "kalshi_swing|Houston vs Washington|0.275",
+  "kalshi_swing|Houston vs Washington|0.715",
+  "kalshi_swing|Indianapolis vs Philadelphia|0.045",
+  "kalshi_swing|Indianapolis vs Philadelphia|0.955",
+  "kalshi_swing|New Orleans vs Carolina|0.865",
+  "kalshi_swing|New Orleans vs Carolina|0.135",
+  "kalshi_swing|Tampa Bay vs Baltimore|0.375"
  ]
 }
