@@ -167,3 +167,12 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Mack Hollins,NE,MIN@NE,rec_yds,29.5,over,0.7,0,2.75,1,,,Standard; 7/8 this season
 2026,14,2026-12-11,prizepicks,Flex 5,flex,Pat Bryant,DEN,DEN@NYJ,rec_yds,29.5,over,0.6,5,10,0,,,Standard; replaces Waller
 2026,14,2026-12-11,prizepicks,Flex 5,flex,Darnell Washington,PIT,PIT@JAX,rec_yds,11.5,over,0.62,5,10,0,,,Standard; MNF; replaces Pitts
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Kenneth Walker III,KC,KC@CIN,anytime_td,2,over,0.33,2,4.2,0,,,2+ TDs at 24c; 56% multi-TD games
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Chuba Hubbard,CAR,NO@CAR,anytime_td,2,over,0.32,2,3.8,0,,,2+ TDs at 26c; NO allows 2.75 TD/g
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Pat Bryant,DEN,DEN@NYJ,anytime_td,1,over,0.32,2,4.2,0,,,ATD at 24c; NYJ allows 2.83 TD/g
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Sam Darnold,SEA,NYG@SEA,pass_int,2,over,0.27,2,5.3,0,,,2+ INT at 19c; 2+ INT in 4 of 8
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Justin Herbert,LAC,LAC@LV,pass_int,2,over,0.24,1,5.6,0,,,2+ INT at 18c
+2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Josh Allen,BUF,BUF@GB,anytime_td,2,over,0.25,1,5.3,0,,,SNF 2+ TDs at 19c
+2026,14,2026-12-13,kalshi,INT trio,parlay,Justin Herbert,LAC,LAC@LV,pass_int,1,over,0.66,2,6.5,0,,,1+ INT at 55c
+2026,14,2026-12-13,kalshi,INT trio,parlay,Sam Darnold,SEA,NYG@SEA,pass_int,1,over,0.68,2,6.5,0,,,1+ INT at 53c
+2026,14,2026-12-13,kalshi,INT trio,parlay,Josh Allen,BUF,BUF@GB,pass_int,1,over,0.63,2,6.5,0,,,1+ INT at 53c; GB D 1.33 INT/g
