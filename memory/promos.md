@@ -36,6 +36,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 12/13 10:17am: no new promo emails yet this morning.
 - Sat 12/12 3:23pm: only a PrizePicks packs flash sale (skipped).
 - Sat 12/12 10:17am: no new promo emails this morning.
 - Fri 12/11 3:23pm: PrizePicks Flex Friday Protected Play -> TEXTED (Week 14 Flex, Waller/Pitts swapped out as questionable). Skipped: Betr 50% boost (NBA Finals), Betr casino spins, Betr Rips-for-entry, Underdog Rips games.
