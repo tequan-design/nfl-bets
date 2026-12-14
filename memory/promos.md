@@ -19,6 +19,7 @@
 | Betr | Midweek No Sweat token (Picks, opt in) + TNF discount: Justin Jefferson rec yds -10 | TNF 2-pick on Betr: Jefferson MORE discounted (~71.5) + Cousins MORE pass yds; the No Sweat refunds a loss | Thu 12/10 EOD | 12/10 |
 | Polymarket | $10 bonus/day for one $50+ trade, through Mon 12/14 | Skip: $50 min is above the usual stake | Mon 12/14 | 12/10 |
 | PrizePicks | FREE $15 Bonus Lineup (Rewards tab, opt in); winnings withdrawable | Play the TNF 2-pick (Cousins MORE 234.5 + Hollins goblin) at $15 with it instead of $5 cash | ~Thu 12/10 11pm ET (48h from email) | 12/9 |
+| PrizePicks | 30% Profit Boost (Rewards tab, opt-in) | MNF PIT @ JAX small 2-pick (Lawrence 0.5 INT More lean) | Mon 12/14 (assumed EOD) | 12/14 |
 | Betr | 100% Profit Boost on Picks (opt in); discounted lines: Christian Watson, Blake Corum | 2-pick for the late games: Herbert + Darnold 0.5 INT More if listed, or Watson discount on SNF | Sun 12/13 EOD | 12/13 |
 | PrizePicks | 25% Profit Boost (opt-in, Rewards tab), player picks only | Any SNF 2-pick | Sun 12/13 11:59pm | 12/13 |
 | Underdog | Wild Card: choose ONE of 2x 50% Profit Boosts, Rips pack discount, or $5 No Sweat (each needs a cash entry) | Pick the 2x 50% Boosts; put them on Week 14 Power entries (Wednesday report will assign them) | not stated | 12/8 |
@@ -38,6 +39,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Mon 12/14 3:23pm: PrizePicks 30% Profit Boost (Monday) -> TEXTED as an MNF heads-up. Skipped: Polymarket weather-markets newsletter.
 - Sun 12/13 3:23pm: Betr 100% Profit Boost + Watson/Corum discounts, PrizePicks 25% Boost (both today) -> TEXTED for the late games/SNF. Skipped: Betr Rips $50 offer, Polymarket newsletter.
 - Sun 12/13 10:17am: no new promo emails yet this morning.
 - Sat 12/12 3:23pm: only a PrizePicks packs flash sale (skipped).
