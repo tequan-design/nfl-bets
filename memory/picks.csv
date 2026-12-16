@@ -144,27 +144,27 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,13,2026-12-05,prizepicks,Weather Unders Power 2,power,Nico Collins,HOU,HOU@PIT,rec_yds,58.5,under,0.56,3,3,0,hit,15.0,Standard; replaces Caleb Williams; same storm as Stroud
 2026,14,2026-12-09,prizepicks,TNF Power 2,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,5,2.3,1,void,,replaced Thu: user used free $15 bonus lineup; 3 standards instead
 2026,14,2026-12-09,prizepicks,TNF Power 2,power,Mack Hollins,NE,MIN@NE,rec,1.5,over,0.86,5,2.3,1,void,,replaced Thu: user used free $15 bonus lineup; 3 standards instead
-2026,14,2026-12-09,prizepicks,Sun Power 2,power,Chuba Hubbard,CAR,NO@CAR,rush_yds,81.5,over,0.58,10,2.5,0,,,Standard
-2026,14,2026-12-09,prizepicks,Sun Power 2,power,DeVonta Smith,PHI,IND@PHI,rec_yds,39.5,over,0.88,10,2.5,0,,,Goblin <=40
-2026,14,2026-12-09,prizepicks,Power 3,power,Garrett Wilson,NYJ,DEN@NYJ,rec_yds,47.5,over,0.58,5,4.5,0,,,Standard
-2026,14,2026-12-09,prizepicks,Power 3,power,Ashton Jeanty,LV,LAC@LV,rec_yds,28.5,over,0.62,5,4.5,0,,,Standard
-2026,14,2026-12-09,prizepicks,Power 3,power,Mike Evans,SF,LAR@SF,rec_yds,29.5,over,0.85,5,4.5,0,,,Goblin <=30
+2026,14,2026-12-09,prizepicks,Sun Power 2,power,Chuba Hubbard,CAR,NO@CAR,rush_yds,81.5,over,0.58,10,2.5,0,hit,174.0,Standard
+2026,14,2026-12-09,prizepicks,Sun Power 2,power,DeVonta Smith,PHI,IND@PHI,rec_yds,39.5,over,0.88,10,2.5,0,miss,0.0,Goblin <=40
+2026,14,2026-12-09,prizepicks,Power 3,power,Garrett Wilson,NYJ,DEN@NYJ,rec_yds,47.5,over,0.58,5,4.5,0,miss,46.0,Standard
+2026,14,2026-12-09,prizepicks,Power 3,power,Ashton Jeanty,LV,LAC@LV,rec_yds,28.5,over,0.62,5,4.5,0,hit,29.0,Standard
+2026,14,2026-12-09,prizepicks,Power 3,power,Mike Evans,SF,LAR@SF,rec_yds,29.5,over,0.85,5,4.5,0,miss,18.0,Goblin <=30
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Emmett Johnson,KC,KC@CIN,rec_yds,15.5,over,0.6,5,10,0,not_placed,,Standard; user played a 3-pick version instead
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Darren Waller,CAR,NO@CAR,rec_yds,22.5,over,0.58,5,10,0,not_placed,,swapped Fri (questionable) for Protected Play flex; user played a 3-pick version instead
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Chris Olave,NO,NO@CAR,rec_yds,56.5,over,0.57,5,10,0,not_placed,,Standard; user played a 3-pick version instead
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Rome Odunze,CHI,CHI@MIA,rec_yds,57.5,over,0.57,5,10,0,not_placed,,Standard; user played a 3-pick version instead
 2026,14,2026-12-09,prizepicks,Flex 5,flex,Kyle Pitts,ATL,ATL@CLE,rec_yds,28.5,under,0.6,5,10,0,hit,28,swapped Fri (questionable) for Protected Play flex; user played a 3-pick version instead; user played it (28 vs Less 28.5)
-2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,CHI,CHI,,ml,,win,0.925,3,3.5,0,,,non-divisional only
-2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.805,3,3.5,0,,,non-divisional only
-2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.755,3,3.5,0,,,non-divisional only
-2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,JAX,JAX,,ml,,win,0.735,3,3.5,0,,,non-divisional only
-2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.685,3,3.5,1,,,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,CHI,CHI,,ml,,win,0.925,3,3.5,0,hit,W,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.805,3,3.5,0,hit,W,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.755,3,3.5,0,hit,W,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,JAX,JAX,,ml,,win,0.735,3,3.5,0,hit,W,non-divisional only
+2026,14,2026-12-09,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.685,3,3.5,1,hit,W,non-divisional only
 2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,0,6,1,void,,not placed; user built own bonus 3-pick
 2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Mack Hollins,NE,MIN@NE,rec_yds,26.5,over,0.68,0,6,1,void,,not placed; user built own bonus 3-pick
 2026,14,2026-12-10,prizepicks,TNF Bonus Power 3,power,Romeo Doubs,NE,MIN@NE,rec_yds,24.5,over,0.62,0,6,1,void,,not placed; user built own bonus 3-pick
-2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Hunter Henry,NE,MIN@NE,rec_yds,19.5,over,0.85,0,2.75,1,,,Goblin; 11/12 this season
-2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,0,2.75,1,,,Standard
-2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Mack Hollins,NE,MIN@NE,rec_yds,29.5,over,0.7,0,2.75,1,,,Standard; 7/8 this season
+2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Hunter Henry,NE,MIN@NE,rec_yds,19.5,over,0.85,0,2.75,1,hit,43.0,Goblin; 11/12 this season
+2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Kirk Cousins,MIN,MIN@NE,pass_yds,234.5,over,0.62,0,2.75,1,hit,266.0,Standard
+2026,14,2026-12-09,prizepicks,TNF Bonus 3-pick (user),power,Mack Hollins,NE,MIN@NE,rec_yds,29.5,over,0.7,0,2.75,1,miss,14.0,Standard; 7/8 this season
 2026,14,2026-12-11,prizepicks,Flex 5,flex,Pat Bryant,DEN,DEN@NYJ,rec_yds,29.5,over,0.6,5,10,0,not_placed,,Standard; replaces Waller; user played a 3-pick version instead
 2026,14,2026-12-11,prizepicks,Flex 5,flex,Darnell Washington,PIT,PIT@JAX,rec_yds,11.5,over,0.62,5,10,0,not_placed,,Standard; MNF; replaces Pitts; user played a 3-pick version instead
 2026,14,2026-12-13,kalshi,Sun TD/INT longshots,single,Kenneth Walker III,KC,KC@CIN,anytime_td,2,over,0.33,2,4.2,0,miss,0,2+ TDs at 24c; 56% multi-TD games
@@ -179,3 +179,22 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Emmett Johnson,KC,KC@CIN,rec_yds,14.5,over,0.65,0,,0,miss,0,Goblin; bonus entry
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Rome Odunze,CHI,CHI@MIA,rec_yds,44.5,over,0.7,0,,0,hit,63,Goblin; bonus entry
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Chris Olave,NO,NO@CAR,rec_yds,49.5,over,0.7,0,,0,hit,146,Goblin; bonus entry; 2/3 cashed $0.50 bonus
+2026,15,2026-12-16,prizepicks,TNF Power 2,power,Keenan Allen,SF,SF@LAC,rec_yds,20.5,over,0.72,5,2.5,1,,,Goblin
+2026,15,2026-12-16,prizepicks,TNF Power 2,power,Christian McCaffrey,SF,SF@LAC,rush_yds,61.5,over,0.6,5,2.5,1,,,Standard
+2026,15,2026-12-16,prizepicks,Sun Power 2,power,Pat Bryant,DEN,DEN@LV,rec_yds,30.5,over,0.73,10,2.5,0,,,Goblin anchor
+2026,15,2026-12-16,prizepicks,Sun Power 2,power,Zach Charbonnet,SEA,SEA@PHI,rush_yds,73.5,over,0.57,10,2.5,0,,,Standard; Saturday game
+2026,15,2026-12-16,prizepicks,Power 3,power,Chuba Hubbard,CAR,CIN@CAR,rush_yds,80.5,over,0.6,5,5,0,,,Standard
+2026,15,2026-12-16,prizepicks,Power 3,power,Nico Collins,HOU,JAX@HOU,rec_yds,61.5,over,0.57,5,5,0,,,Standard; book 66
+2026,15,2026-12-16,prizepicks,Power 3,power,T.J. Hockenson,MIN,DET@MIN,rec_yds,35.5,over,0.72,5,5,0,,,Goblin
+2026,15,2026-12-16,underdog,Flex 5,flex,Tank Dell,HOU,JAX@HOU,rec_yds,30.5,over,0.55,0,10,0,,,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Ryan Flournoy,DAL,DAL@LAR,rec_yds,30.5,over,0.58,0,10,0,,,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Jacoby Brissett,BAL,BAL@PIT,pass_yds,239.5,under,0.56,0,10,0,,,"Free entry; gusts 24, total 39"
+2026,15,2026-12-16,underdog,Flex 5,flex,Kyle Pitts Sr.,ATL,ATL@WSH,rec_yds,30.5,over,0.53,0,10,0,,,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Bijan Robinson,ATL,ATL@WSH,rec_yds,27.5,under,0.55,0,10,0,,,Free entry
+2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Josh Jacobs,GB,MIA@GB,anytime_td,2,over,0.28,2,4.3,0,,,23c
+2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Zach Charbonnet,SEA,SEA@PHI,anytime_td,2,over,0.23,1,5,0,,,20c; Saturday
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SF,SF,,ml,,win,0.845,3,3.5,1,,,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.845,3,3.5,0,,,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.885,3,3.5,0,,,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,WSH,WSH,,ml,,win,0.695,3,3.5,0,,,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.645,3,3.5,0,,,non-divisional

@@ -274,6 +274,12 @@
   "kalshi_swing|Indianapolis vs Philadelphia|0.955",
   "kalshi_swing|New Orleans vs Carolina|0.865",
   "kalshi_swing|New Orleans vs Carolina|0.135",
-  "kalshi_swing|Tampa Bay vs Baltimore|0.375"
+  "kalshi_swing|Tampa Bay vs Baltimore|0.375",
+  "injury|Tucker Kraft|Injured Reserve",
+  "injury|Brock Bowers|Questionable",
+  "injury|Dallas Goedert|Questionable",
+  "injury|Bucky Irving|Questionable",
+  "weather|CHI @ BUF|None",
+  "weather|BAL @ PIT|None"
  ]
 }

@@ -49,6 +49,17 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Week 14 results (graded Wed 12/16)
+- **Kalshi favorites parlay, non-divisional only: 5/5 HIT** (CHI, DET, SEA, JAX, MIN). Keep excluding divisional games.
+- **Both goblin anchors missed:** DeVonta Smith 0 yds on 4 targets with backup QB Joe Milton (PHI got routed); Mike Evans 18,
+  questionable (Achilles) all week. Rule: no anchor on a WR with a backup QB, or on a player listed Questionable all week.
+- G. Wilson missed by 1.5 (46 vs 47.5); Jeanty hit by 0.5. Half-point lines keep deciding legs: shop the lowest line.
+- TD longshots vs leaky TD defenses hit: Hubbard 3 TDs vs NO, Pat Bryant TD vs NYJ (both 3.8-4.2x). 2+ INT props went 0/2 and
+  the 1+ INT trio lost on one leg (Darnold 0). INTs are too random for parlays; at most one INT leg.
+- RB receiving lines can zero out: Emmett Johnson 0 yds (goblin 14.5). Keep RB rec yds out of all-must-hit entries.
+- TNF: Cousins 266 and Henry 43 hit; Hollins 14 missed (2 rec). Low-volume WR3s on TNF are coin flips.
+- Calibration (148 legs): 70%+ 41/50 (82%), 62-70% 13/21, 55-62% 26/52 (50%), <55% 11/25.
+
 ## Week 13 results (graded Wed 12/9)
 - Rough week: only the TNF 2-pick hit (sharp Under read + Walker goblin). Sun Power 2 missed (Henry 2 rec), Power 3 missed
   (Amon-Ra 61; Jameson goblin 28 vs 29.5), Flex 2/5 (Protected Play refund), Kalshi parlay lost on BUF.
