@@ -2,11 +2,6 @@
  "log": [
   {
    "at": "2026-11-13T02:28:23Z",
-   "what": "props 74d39e19225caf211ad2c8eb4110179f player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-13T02:28:23Z",
    "what": "props b8c10fdf1e0ac4e13deee7f7c0af0b0b player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
    "cost": "4"
   },
@@ -999,8 +994,13 @@
    "at": "2026-12-16T13:43:17Z",
    "what": "props ca92c191ebf7361ea56f9bbc09a5f51b player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
    "cost": "0"
+  },
+  {
+   "at": "2026-12-17T22:48:47Z",
+   "what": "game_lines",
+   "cost": "3"
   }
  ],
- "remaining": 251,
- "used": 249
+ "remaining": 246,
+ "used": 254
 }
