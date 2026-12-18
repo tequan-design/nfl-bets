@@ -6,30 +6,30 @@
   "venue": "SoFi Stadium",
   "indoor": false,
   "records": "SF 12-1 / LAC 2-11",
-  "home_spread": 11.0,
-  "total": 50.5,
-  "home_win_prob_books": 0.159,
+  "home_spread": 23.5,
+  "total": 38.5,
+  "home_win_prob_books": null,
   "kalshi": {
    "Los Angeles C": {
-    "p": 0.155,
-    "vol": 1192525.25,
-    "vol24h": 291811.7
+    "p": 0.01,
+    "vol": 22315208.55,
+    "vol24h": 20804267.04
    },
    "San Francisco": {
-    "p": 0.845,
-    "vol": 1244476.43,
-    "vol24h": 275051.2
+    "p": 0.995,
+    "vol": 12334469.37,
+    "vol24h": 10864047.43
    }
   },
   "polymarket": {
    "prices": {
-    "49ers": 0.845,
-    "Chargers": 0.155
+    "49ers": 0.9995,
+    "Chargers": 0.0005
    },
-   "volume": 63638.412088
+   "volume": 2635869.768487
   },
-  "weather": "64F, wind 5 mph (gusts 8), precip 0%",
-  "state": "12/17 - 8:15 PM EST"
+  "weather": null,
+  "state": "4:53 - 4th"
  },
  {
   "game": "SEA @ PHI",
@@ -39,28 +39,28 @@
   "indoor": false,
   "records": "SEA 8-5 / PHI 4-9",
   "home_spread": 11.5,
-  "total": 39.5,
-  "home_win_prob_books": 0.166,
+  "total": 39.0,
+  "home_win_prob_books": 0.163,
   "kalshi": {
    "Philadelphia": {
     "p": 0.155,
-    "vol": 83621.81,
-    "vol24h": 22058.38
+    "vol": 143735.2,
+    "vol24h": 40556.05
    },
    "Seattle": {
     "p": 0.845,
-    "vol": 125772.68,
-    "vol24h": 10780.15
+    "vol": 209099.2,
+    "vol24h": 29588.62
    }
   },
   "polymarket": {
    "prices": {
-    "Seahawks": 0.845,
-    "Eagles": 0.155
+    "Seahawks": 0.835,
+    "Eagles": 0.165
    },
-   "volume": 2845.011276
+   "volume": 26824.000989
   },
-  "weather": "41F, wind 3 mph (gusts 6), precip 0%",
+  "weather": null,
   "state": "12/19 - 5:00 PM EST"
  },
  {
@@ -70,29 +70,29 @@
   "venue": "Highmark Stadium",
   "indoor": false,
   "records": "CHI 11-2 / BUF 11-2",
-  "home_spread": -2.5,
+  "home_spread": -3.0,
   "total": 56.5,
-  "home_win_prob_books": 0.585,
+  "home_win_prob_books": 0.597,
   "kalshi": {
    "Buffalo": {
-    "p": 0.585,
-    "vol": 517358.03,
-    "vol24h": 396037.53
+    "p": 0.595,
+    "vol": 600020.05,
+    "vol24h": 62843.33
    },
    "Chicago": {
-    "p": 0.415,
-    "vol": 310928.57,
-    "vol24h": 98229.98
+    "p": 0.405,
+    "vol": 578773.38,
+    "vol24h": 156731.43
    }
   },
   "polymarket": {
    "prices": {
-    "Bears": 0.405,
-    "Bills": 0.595
+    "Bears": 0.395,
+    "Bills": 0.605
    },
-   "volume": 16570.795328
+   "volume": 17866.267472
   },
-  "weather": "31F, wind 13 mph (gusts 24), precip 13%",
+  "weather": null,
   "state": "12/19 - 8:20 PM EST"
  },
  {
@@ -104,17 +104,17 @@
   "records": "MIA 1-12 / GB 7-6",
   "home_spread": -13.5,
   "total": 42.5,
-  "home_win_prob_books": 0.872,
+  "home_win_prob_books": 0.865,
   "kalshi": {
    "Green Bay": {
     "p": 0.885,
-    "vol": 35554.35,
-    "vol24h": 16814.24
+    "vol": 51690.39,
+    "vol24h": 9560.17
    },
    "Miami": {
-    "p": 0.125,
-    "vol": 84713.67,
-    "vol24h": 28974.77
+    "p": 0.115,
+    "vol": 132191.07,
+    "vol24h": 29390.69
    }
   },
   "polymarket": {
@@ -122,9 +122,9 @@
     "Dolphins": 0.115,
     "Packers": 0.885
    },
-   "volume": 350.328518
+   "volume": 901.292395
   },
-  "weather": "37F, wind 13 mph (gusts 30), precip 12% -> WIND 13 mph (gusts 30)",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -134,29 +134,29 @@
   "venue": "Nissan Stadium",
   "indoor": false,
   "records": "IND 4-9 / TEN 2-11",
-  "home_spread": -1.0,
+  "home_spread": 1.0,
   "total": 48.0,
-  "home_win_prob_books": 0.509,
+  "home_win_prob_books": 0.48,
   "kalshi": {
    "Tennessee": {
-    "p": 0.495,
-    "vol": 8542.24,
-    "vol24h": 4174.28
+    "p": 0.485,
+    "vol": 22822.82,
+    "vol24h": 12809.68
    },
    "Indianapolis": {
-    "p": 0.505,
-    "vol": 20519.12,
-    "vol24h": 9423.63
+    "p": 0.515,
+    "vol": 33253.12,
+    "vol24h": 8653.56
    }
   },
   "polymarket": {
    "prices": {
-    "Colts": 0.515,
-    "Titans": 0.485
+    "Colts": 0.525,
+    "Titans": 0.475
    },
-   "volume": 964.704766
+   "volume": 1358.371128
   },
-  "weather": "51F, wind 8 mph (gusts 15), precip 0%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -168,27 +168,27 @@
   "records": "CLE 8-5 / NYG 7-5-1",
   "home_spread": -3.0,
   "total": 41.5,
-  "home_win_prob_books": 0.583,
+  "home_win_prob_books": 0.591,
   "kalshi": {
    "New York G": {
     "p": 0.585,
-    "vol": 18852.72,
-    "vol24h": 4124.89
+    "vol": 35617.95,
+    "vol24h": 11423.38
    },
    "Cleveland": {
     "p": 0.415,
-    "vol": 85619.11,
-    "vol24h": 34176.2
+    "vol": 173960.44,
+    "vol24h": 59919.38
    }
   },
   "polymarket": {
    "prices": {
-    "Browns": 0.415,
-    "Giants": 0.585
+    "Browns": 0.405,
+    "Giants": 0.595
    },
-   "volume": 8902.822667
+   "volume": 11460.768767
   },
-  "weather": "44F, wind 10 mph (gusts 15), precip 1%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -199,28 +199,28 @@
   "indoor": false,
   "records": "BAL 4-9 / PIT 8-5",
   "home_spread": -2.5,
-  "total": 39.0,
+  "total": 39.5,
   "home_win_prob_books": 0.566,
   "kalshi": {
    "Pittsburgh": {
     "p": 0.575,
-    "vol": 32968.15,
-    "vol24h": 7560.93
+    "vol": 50564.29,
+    "vol24h": 12499.45
    },
    "Baltimore": {
     "p": 0.425,
-    "vol": 31979.71,
-    "vol24h": 4955.98
+    "vol": 42855.68,
+    "vol24h": 6697.01
    }
   },
   "polymarket": {
    "prices": {
-    "Ravens": 0.425,
-    "Steelers": 0.575
+    "Ravens": 0.435,
+    "Steelers": 0.565
    },
-   "volume": 1350.186234
+   "volume": 24103.44939
   },
-  "weather": "41F, wind 10 mph (gusts 24), precip 6%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -232,27 +232,27 @@
   "records": "NO 3-10 / TB 5-8",
   "home_spread": -6.5,
   "total": 42.5,
-  "home_win_prob_books": 0.718,
+  "home_win_prob_books": 0.721,
   "kalshi": {
    "Tampa Bay": {
     "p": 0.735,
-    "vol": 12058.71,
-    "vol24h": 6244.53
+    "vol": 22089.53,
+    "vol24h": 8574.72
    },
    "New Orleans": {
-    "p": 0.27,
-    "vol": 10124.33,
-    "vol24h": 6671.43
+    "p": 0.275,
+    "vol": 17787.23,
+    "vol24h": 3660.88
    }
   },
   "polymarket": {
    "prices": {
-    "Saints": 0.275,
-    "Buccaneers": 0.725
+    "Saints": 0.285,
+    "Buccaneers": 0.715
    },
-   "volume": 419.372404
+   "volume": 1991.117711
   },
-  "weather": "58F, wind 9 mph (gusts 10), precip 0%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -267,14 +267,14 @@
   "home_win_prob_books": 0.695,
   "kalshi": {
    "Washington": {
-    "p": 0.695,
-    "vol": 357489.72,
-    "vol24h": 344965.55
+    "p": 0.705,
+    "vol": 370963.9,
+    "vol24h": 5497.94
    },
    "Atlanta": {
-    "p": 0.305,
-    "vol": 384565.75,
-    "vol24h": 375387.68
+    "p": 0.295,
+    "vol": 390500.96,
+    "vol24h": 2961.84
    }
   },
   "polymarket": {
@@ -282,9 +282,9 @@
     "Falcons": 0.305,
     "Commanders": 0.695
    },
-   "volume": 6853.031976
+   "volume": 7593.075381
   },
-  "weather": "46F, wind 9 mph (gusts 16), precip 1%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -296,27 +296,27 @@
   "records": "CIN 9-4 / CAR 7-6",
   "home_spread": 3.5,
   "total": 55.5,
-  "home_win_prob_books": 0.361,
+  "home_win_prob_books": 0.37,
   "kalshi": {
    "Carolina": {
-    "p": 0.365,
-    "vol": 17765.66,
-    "vol24h": 5778.05
+    "p": 0.375,
+    "vol": 31959.15,
+    "vol24h": 11239.85
    },
    "Cincinnati": {
-    "p": 0.645,
-    "vol": 92488.72,
-    "vol24h": 20499.19
+    "p": 0.635,
+    "vol": 113702.96,
+    "vol24h": 11835.02
    }
   },
   "polymarket": {
    "prices": {
-    "Bengals": 0.645,
-    "Panthers": 0.355
+    "Bengals": 0.635,
+    "Panthers": 0.365
    },
-   "volume": 2154.901402
+   "volume": 2776.924474
   },
-  "weather": "50F, wind 6 mph (gusts 9), precip 1%",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -326,29 +326,29 @@
   "venue": "Reliant Stadium",
   "indoor": true,
   "records": "JAX 9-4 / HOU 5-8",
-  "home_spread": -3.5,
-  "total": 42.5,
-  "home_win_prob_books": 0.617,
+  "home_spread": -3.0,
+  "total": 41.5,
+  "home_win_prob_books": 0.604,
   "kalshi": {
    "Houston": {
-    "p": 0.605,
-    "vol": 504221.26,
-    "vol24h": 151376.96
+    "p": 0.61,
+    "vol": 832676.66,
+    "vol24h": 105633.28
    },
    "Jacksonville": {
-    "p": 0.395,
-    "vol": 449048.99,
-    "vol24h": 235068.12
+    "p": 0.39,
+    "vol": 940054.67,
+    "vol24h": 117110.43
    }
   },
   "polymarket": {
    "prices": {
-    "Jaguars": 0.395,
-    "Texans": 0.605
+    "Jaguars": 0.385,
+    "Texans": 0.615
    },
-   "volume": 44504.032125
+   "volume": 54574.048269
   },
-  "weather": "Indoors/roof - weather not a factor",
+  "weather": null,
   "state": "12/20 - 1:00 PM EST"
  },
  {
@@ -358,29 +358,29 @@
   "venue": "State Farm Stadium",
   "indoor": true,
   "records": "NYJ 4-9 / ARI 4-9",
-  "home_spread": 4.5,
+  "home_spread": 5.5,
   "total": 43.5,
-  "home_win_prob_books": 0.342,
+  "home_win_prob_books": 0.321,
   "kalshi": {
    "Arizona": {
-    "p": 0.335,
-    "vol": 71467.26,
-    "vol24h": 57582.54
+    "p": 0.315,
+    "vol": 83933.18,
+    "vol24h": 6946.54
    },
    "New York J": {
-    "p": 0.655,
-    "vol": 37060.88,
-    "vol24h": 32715.17
+    "p": 0.685,
+    "vol": 48010.93,
+    "vol24h": 8288.61
    }
   },
   "polymarket": {
    "prices": {
-    "Jets": 0.665,
-    "Cardinals": 0.335
+    "Jets": 0.685,
+    "Cardinals": 0.315
    },
-   "volume": 3338.473433
+   "volume": 4394.227977
   },
-  "weather": "Indoors/roof - weather not a factor",
+  "weather": null,
   "state": "12/20 - 4:05 PM EST"
  },
  {
@@ -390,29 +390,29 @@
   "venue": "Allegiant Stadium",
   "indoor": true,
   "records": "DEN 10-3 / LV 5-8",
-  "home_spread": 6.5,
+  "home_spread": 7.0,
   "total": 45.0,
-  "home_win_prob_books": 0.29,
+  "home_win_prob_books": 0.274,
   "kalshi": {
    "Las Vegas": {
-    "p": 0.275,
-    "vol": 16695.89,
-    "vol24h": 3294.36
+    "p": 0.255,
+    "vol": 35493.69,
+    "vol24h": 12365.52
    },
    "Denver": {
-    "p": 0.725,
-    "vol": 34953.1,
-    "vol24h": 6721.75
+    "p": 0.735,
+    "vol": 49689.26,
+    "vol24h": 8435.08
    }
   },
   "polymarket": {
    "prices": {
-    "Broncos": 0.725,
-    "Raiders": 0.275
+    "Broncos": 0.735,
+    "Raiders": 0.265
    },
-   "volume": 1102.773097
+   "volume": 1282.737674
   },
-  "weather": "Indoors/roof - weather not a factor",
+  "weather": null,
   "state": "12/20 - 4:25 PM EST"
  },
  {
@@ -424,27 +424,27 @@
   "records": "DAL 5-8 / LAR 7-6",
   "home_spread": -3.5,
   "total": 51.5,
-  "home_win_prob_books": 0.628,
+  "home_win_prob_books": 0.646,
   "kalshi": {
    "Los Angeles R": {
-    "p": 0.645,
-    "vol": 46814.28,
-    "vol24h": 7392.44
+    "p": 0.655,
+    "vol": 77857.58,
+    "vol24h": 27388.41
    },
    "Dallas": {
-    "p": 0.355,
-    "vol": 48367.65,
-    "vol24h": 9853.86
+    "p": 0.345,
+    "vol": 88351.21,
+    "vol24h": 33407.11
    }
   },
   "polymarket": {
    "prices": {
-    "Cowboys": 0.365,
-    "Rams": 0.635
+    "Cowboys": 0.345,
+    "Rams": 0.655
    },
-   "volume": 2423.191147
+   "volume": 9003.655648
   },
-  "weather": "Forecast unavailable (<urlopen error [Errno 104] Connection reset by peer>); check a weather app or news",
+  "weather": null,
   "state": "12/20 - 4:25 PM EST"
  },
  {
@@ -455,18 +455,18 @@
   "indoor": true,
   "records": "DET 10-3 / MIN 10-3",
   "home_spread": -4.5,
-  "total": 45.5,
-  "home_win_prob_books": 0.661,
+  "total": 45.0,
+  "home_win_prob_books": 0.651,
   "kalshi": {
    "Minnesota": {
-    "p": 0.665,
-    "vol": 220389.03,
-    "vol24h": 45868.23
+    "p": 0.655,
+    "vol": 241121.42,
+    "vol24h": 15785.91
    },
    "Detroit": {
-    "p": 0.335,
-    "vol": 90199.16,
-    "vol24h": 36105.77
+    "p": 0.345,
+    "vol": 145668.57,
+    "vol24h": 34255.32
    }
   },
   "polymarket": {
@@ -474,9 +474,9 @@
     "Lions": 0.345,
     "Vikings": 0.655
    },
-   "volume": 14973.569667
+   "volume": 15713.672608
   },
-  "weather": "Indoors/roof - weather not a factor",
+  "weather": null,
   "state": "12/20 - 8:20 PM EST"
  },
  {
@@ -487,18 +487,18 @@
   "indoor": false,
   "records": "NE 7-6 / KC 9-4",
   "home_spread": -10.5,
-  "total": 38.5,
-  "home_win_prob_books": 0.828,
+  "total": 37.5,
+  "home_win_prob_books": 0.829,
   "kalshi": {
    "Kansas City": {
-    "p": 0.835,
-    "vol": 33012.28,
-    "vol24h": 2659.11
+    "p": 0.845,
+    "vol": 47177.33,
+    "vol24h": 11036.77
    },
    "New England": {
     "p": 0.165,
-    "vol": 109541.34,
-    "vol24h": 26663.33
+    "vol": 159430.39,
+    "vol24h": 32385.66
    }
   },
   "polymarket": {
@@ -506,9 +506,9 @@
     "Patriots": 0.165,
     "Chiefs": 0.835
    },
-   "volume": 1026.666848
+   "volume": 1307.806901
   },
-  "weather": "57F, wind 21 mph (gusts 46), precip 1% -> WIND 21 mph (gusts 46)",
+  "weather": null,
   "state": "12/21 - 8:15 PM EST"
  }
 ]
