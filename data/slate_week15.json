@@ -1,0 +1,514 @@
+[
+ {
+  "game": "SF @ LAC",
+  "kick": "Thu 12/17 8:15PM ET",
+  "tnf": true,
+  "venue": "SoFi Stadium",
+  "indoor": false,
+  "records": "SF 12-1 / LAC 2-11",
+  "home_spread": 23.5,
+  "total": 38.5,
+  "home_win_prob_books": null,
+  "kalshi": {
+   "Los Angeles C": {
+    "p": 0.01,
+    "vol": 22315208.55,
+    "vol24h": 20804267.04
+   },
+   "San Francisco": {
+    "p": 0.995,
+    "vol": 12334469.37,
+    "vol24h": 10864047.43
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "49ers": 0.9995,
+    "Chargers": 0.0005
+   },
+   "volume": 2635869.768487
+  },
+  "weather": null,
+  "state": "4:53 - 4th"
+ },
+ {
+  "game": "SEA @ PHI",
+  "kick": "Sat 12/19 5:00PM ET",
+  "tnf": false,
+  "venue": "Lincoln Financial Field",
+  "indoor": false,
+  "records": "SEA 8-5 / PHI 4-9",
+  "home_spread": 11.5,
+  "total": 39.0,
+  "home_win_prob_books": 0.163,
+  "kalshi": {
+   "Philadelphia": {
+    "p": 0.155,
+    "vol": 143735.2,
+    "vol24h": 40556.05
+   },
+   "Seattle": {
+    "p": 0.845,
+    "vol": 209099.2,
+    "vol24h": 29588.62
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Seahawks": 0.835,
+    "Eagles": 0.165
+   },
+   "volume": 26824.000989
+  },
+  "weather": null,
+  "state": "12/19 - 5:00 PM EST"
+ },
+ {
+  "game": "CHI @ BUF",
+  "kick": "Sat 12/19 8:20PM ET",
+  "tnf": false,
+  "venue": "Highmark Stadium",
+  "indoor": false,
+  "records": "CHI 11-2 / BUF 11-2",
+  "home_spread": -3.0,
+  "total": 56.5,
+  "home_win_prob_books": 0.597,
+  "kalshi": {
+   "Buffalo": {
+    "p": 0.595,
+    "vol": 600020.05,
+    "vol24h": 62843.33
+   },
+   "Chicago": {
+    "p": 0.405,
+    "vol": 578773.38,
+    "vol24h": 156731.43
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Bears": 0.395,
+    "Bills": 0.605
+   },
+   "volume": 17866.267472
+  },
+  "weather": null,
+  "state": "12/19 - 8:20 PM EST"
+ },
+ {
+  "game": "MIA @ GB",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Lambeau Field",
+  "indoor": false,
+  "records": "MIA 1-12 / GB 7-6",
+  "home_spread": -13.5,
+  "total": 42.5,
+  "home_win_prob_books": 0.865,
+  "kalshi": {
+   "Green Bay": {
+    "p": 0.885,
+    "vol": 51690.39,
+    "vol24h": 9560.17
+   },
+   "Miami": {
+    "p": 0.115,
+    "vol": 132191.07,
+    "vol24h": 29390.69
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Dolphins": 0.115,
+    "Packers": 0.885
+   },
+   "volume": 901.292395
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "IND @ TEN",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Nissan Stadium",
+  "indoor": false,
+  "records": "IND 4-9 / TEN 2-11",
+  "home_spread": 1.0,
+  "total": 48.0,
+  "home_win_prob_books": 0.48,
+  "kalshi": {
+   "Tennessee": {
+    "p": 0.485,
+    "vol": 22822.82,
+    "vol24h": 12809.68
+   },
+   "Indianapolis": {
+    "p": 0.515,
+    "vol": 33253.12,
+    "vol24h": 8653.56
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Colts": 0.525,
+    "Titans": 0.475
+   },
+   "volume": 1358.371128
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "CLE @ NYG",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "MetLife Stadium",
+  "indoor": false,
+  "records": "CLE 8-5 / NYG 7-5-1",
+  "home_spread": -3.0,
+  "total": 41.5,
+  "home_win_prob_books": 0.591,
+  "kalshi": {
+   "New York G": {
+    "p": 0.585,
+    "vol": 35617.95,
+    "vol24h": 11423.38
+   },
+   "Cleveland": {
+    "p": 0.415,
+    "vol": 173960.44,
+    "vol24h": 59919.38
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Browns": 0.405,
+    "Giants": 0.595
+   },
+   "volume": 11460.768767
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "BAL @ PIT",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Acrisure Stadium",
+  "indoor": false,
+  "records": "BAL 4-9 / PIT 8-5",
+  "home_spread": -2.5,
+  "total": 39.5,
+  "home_win_prob_books": 0.566,
+  "kalshi": {
+   "Pittsburgh": {
+    "p": 0.575,
+    "vol": 50564.29,
+    "vol24h": 12499.45
+   },
+   "Baltimore": {
+    "p": 0.425,
+    "vol": 42855.68,
+    "vol24h": 6697.01
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Ravens": 0.435,
+    "Steelers": 0.565
+   },
+   "volume": 24103.44939
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "NO @ TB",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Raymond James Stadium",
+  "indoor": false,
+  "records": "NO 3-10 / TB 5-8",
+  "home_spread": -6.5,
+  "total": 42.5,
+  "home_win_prob_books": 0.721,
+  "kalshi": {
+   "Tampa Bay": {
+    "p": 0.735,
+    "vol": 22089.53,
+    "vol24h": 8574.72
+   },
+   "New Orleans": {
+    "p": 0.275,
+    "vol": 17787.23,
+    "vol24h": 3660.88
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Saints": 0.285,
+    "Buccaneers": 0.715
+   },
+   "volume": 1991.117711
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "ATL @ WSH",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Northwest Stadium",
+  "indoor": false,
+  "records": "ATL 3-10 / WSH 6-6-1",
+  "home_spread": -5.5,
+  "total": 41.5,
+  "home_win_prob_books": 0.695,
+  "kalshi": {
+   "Washington": {
+    "p": 0.705,
+    "vol": 370963.9,
+    "vol24h": 5497.94
+   },
+   "Atlanta": {
+    "p": 0.295,
+    "vol": 390500.96,
+    "vol24h": 2961.84
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Falcons": 0.305,
+    "Commanders": 0.695
+   },
+   "volume": 7593.075381
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "CIN @ CAR",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Bank of America Stadium",
+  "indoor": false,
+  "records": "CIN 9-4 / CAR 7-6",
+  "home_spread": 3.5,
+  "total": 55.5,
+  "home_win_prob_books": 0.37,
+  "kalshi": {
+   "Carolina": {
+    "p": 0.375,
+    "vol": 31959.15,
+    "vol24h": 11239.85
+   },
+   "Cincinnati": {
+    "p": 0.635,
+    "vol": 113702.96,
+    "vol24h": 11835.02
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Bengals": 0.635,
+    "Panthers": 0.365
+   },
+   "volume": 2776.924474
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "JAX @ HOU",
+  "kick": "Sun 12/20 1:00PM ET",
+  "tnf": false,
+  "venue": "Reliant Stadium",
+  "indoor": true,
+  "records": "JAX 9-4 / HOU 5-8",
+  "home_spread": -3.0,
+  "total": 41.5,
+  "home_win_prob_books": 0.604,
+  "kalshi": {
+   "Houston": {
+    "p": 0.61,
+    "vol": 832676.66,
+    "vol24h": 105633.28
+   },
+   "Jacksonville": {
+    "p": 0.39,
+    "vol": 940054.67,
+    "vol24h": 117110.43
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Jaguars": 0.385,
+    "Texans": 0.615
+   },
+   "volume": 54574.048269
+  },
+  "weather": null,
+  "state": "12/20 - 1:00 PM EST"
+ },
+ {
+  "game": "NYJ @ ARI",
+  "kick": "Sun 12/20 4:05PM ET",
+  "tnf": false,
+  "venue": "State Farm Stadium",
+  "indoor": true,
+  "records": "NYJ 4-9 / ARI 4-9",
+  "home_spread": 5.5,
+  "total": 43.5,
+  "home_win_prob_books": 0.321,
+  "kalshi": {
+   "Arizona": {
+    "p": 0.315,
+    "vol": 83933.18,
+    "vol24h": 6946.54
+   },
+   "New York J": {
+    "p": 0.685,
+    "vol": 48010.93,
+    "vol24h": 8288.61
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Jets": 0.685,
+    "Cardinals": 0.315
+   },
+   "volume": 4394.227977
+  },
+  "weather": null,
+  "state": "12/20 - 4:05 PM EST"
+ },
+ {
+  "game": "DEN @ LV",
+  "kick": "Sun 12/20 4:25PM ET",
+  "tnf": false,
+  "venue": "Allegiant Stadium",
+  "indoor": true,
+  "records": "DEN 10-3 / LV 5-8",
+  "home_spread": 7.0,
+  "total": 45.0,
+  "home_win_prob_books": 0.274,
+  "kalshi": {
+   "Las Vegas": {
+    "p": 0.255,
+    "vol": 35493.69,
+    "vol24h": 12365.52
+   },
+   "Denver": {
+    "p": 0.735,
+    "vol": 49689.26,
+    "vol24h": 8435.08
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Broncos": 0.735,
+    "Raiders": 0.265
+   },
+   "volume": 1282.737674
+  },
+  "weather": null,
+  "state": "12/20 - 4:25 PM EST"
+ },
+ {
+  "game": "DAL @ LAR",
+  "kick": "Sun 12/20 4:25PM ET",
+  "tnf": false,
+  "venue": "SoFi Stadium",
+  "indoor": false,
+  "records": "DAL 5-8 / LAR 7-6",
+  "home_spread": -3.5,
+  "total": 51.5,
+  "home_win_prob_books": 0.646,
+  "kalshi": {
+   "Los Angeles R": {
+    "p": 0.655,
+    "vol": 77857.58,
+    "vol24h": 27388.41
+   },
+   "Dallas": {
+    "p": 0.345,
+    "vol": 88351.21,
+    "vol24h": 33407.11
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Cowboys": 0.345,
+    "Rams": 0.655
+   },
+   "volume": 9003.655648
+  },
+  "weather": null,
+  "state": "12/20 - 4:25 PM EST"
+ },
+ {
+  "game": "DET @ MIN",
+  "kick": "Sun 12/20 8:20PM ET",
+  "tnf": false,
+  "venue": "U.S. Bank Stadium",
+  "indoor": true,
+  "records": "DET 10-3 / MIN 10-3",
+  "home_spread": -4.5,
+  "total": 45.0,
+  "home_win_prob_books": 0.651,
+  "kalshi": {
+   "Minnesota": {
+    "p": 0.655,
+    "vol": 241121.42,
+    "vol24h": 15785.91
+   },
+   "Detroit": {
+    "p": 0.345,
+    "vol": 145668.57,
+    "vol24h": 34255.32
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Lions": 0.345,
+    "Vikings": 0.655
+   },
+   "volume": 15713.672608
+  },
+  "weather": null,
+  "state": "12/20 - 8:20 PM EST"
+ },
+ {
+  "game": "NE @ KC",
+  "kick": "Mon 12/21 8:15PM ET",
+  "tnf": false,
+  "venue": "Arrowhead Stadium",
+  "indoor": false,
+  "records": "NE 7-6 / KC 9-4",
+  "home_spread": -10.5,
+  "total": 37.5,
+  "home_win_prob_books": 0.829,
+  "kalshi": {
+   "Kansas City": {
+    "p": 0.845,
+    "vol": 47177.33,
+    "vol24h": 11036.77
+   },
+   "New England": {
+    "p": 0.165,
+    "vol": 159430.39,
+    "vol24h": 32385.66
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Patriots": 0.165,
+    "Chiefs": 0.835
+   },
+   "volume": 1307.806901
+  },
+  "weather": null,
+  "state": "12/21 - 8:15 PM EST"
+ }
+]
