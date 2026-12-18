@@ -198,3 +198,9 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.885,3,3.5,0,,,non-divisional
 2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,WSH,WSH,,ml,,win,0.695,3,3.5,0,,,non-divisional
 2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.645,3,3.5,0,,,non-divisional
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,3.25,15.95,0,,,"user combo, to win $51.83"
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,3.25,15.95,0,,,"user combo, to win $51.83"
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,DET,DET,DET@MIN,ml,,win,0.37,3.25,15.95,0,,,"user combo, to win $51.83"
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,,,0,,,user combo; stake/multiplier not given
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,,,0,,,user combo; stake/multiplier not given
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,DET,DET,DET@MIN,ml,,win,0.37,,,0,,,user combo; stake/multiplier not given
