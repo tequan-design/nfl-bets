@@ -19,6 +19,7 @@
 | Betr | Midweek No Sweat token (Picks, opt in) + TNF discount: Justin Jefferson rec yds -10 | TNF 2-pick on Betr: Jefferson MORE discounted (~71.5) + Cousins MORE pass yds; the No Sweat refunds a loss | Thu 12/10 EOD | 12/10 |
 | Polymarket | $10 bonus/day for one $50+ trade, through Mon 12/14 | Skip: $50 min is above the usual stake | Mon 12/14 | 12/10 |
 | PrizePicks | FREE $15 Bonus Lineup (Rewards tab, opt in); winnings withdrawable | Play the TNF 2-pick (Cousins MORE 234.5 + Hollins goblin) at $15 with it instead of $5 cash | ~Thu 12/10 11pm ET (48h from email) | 12/9 |
+| PrizePicks | Flex Friday Protected Play (opt in) | $5 Flex 5: Flournoy, Brissett Less, Pitts, Bijan Less rec yds, N. Collins (Dell out of it) | Fri 12/18 11:59pm | 12/18 |
 | Polymarket | Deposit $50+ get $10 bonus | Only if reloading Polymarket anyway; $10 covers the Kalshi-style ML parlay if played there | Mon 12/21 3:00am | 12/17 |
 | PrizePicks | 30% Profit Boost (Rewards tab) | Sun Power 2 placed Wed night (Bryant goblin + Charbonnet) | Wed 12/16 11:59pm | 12/16 |
 | Betr | Midweek No Sweat token on Picks (opt in) | TNF Power 2 (K. Allen + McCaffrey) | Thu 12/17 EOD | 12/16 |
@@ -43,6 +44,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Fri 12/18 3:23pm: PrizePicks Flex Friday Protected Play -> TEXTED with the Flex 5 moved to PrizePicks (Collins in for Tank Dell, still Q). Also flagged Lawrence OUT. Skipped: Betr casino spins.
 - Thu 12/17 3:23pm: Polymarket deposit $50 get $10 (thru 12/21), logged but not texted (reload-only). Betr No Sweat reminder was already texted 12/16. Skipped: Polymarket CFP bracket newsletter.
 - Wed 12/16 3:23pm (run late, ~6:10pm): PrizePicks 30% boost (tonight) + Betr Midweek No Sweat (thru Thu) -> TEXTED. Skipped: Betr NBA discounts, Betr news.
 - Tue 12/15 3:23pm: Underdog Wild Card (100% Boost / 2x50% / BOGO pack / Free Entry), no expiry and no games until TNF -> not texted; the Wednesday report will assign it. Skipped: Polymarket weather newsletter.
