@@ -44,6 +44,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sat 12/19 10:17am: no new promo emails this morning. Since Friday: Kalshi "What's new" product newsletter and Betr casino spins (both skipped); Flex Friday Protected Play already texted. Active list unchanged.
 - Fri 12/18 3:23pm: PrizePicks Flex Friday Protected Play -> TEXTED with the Flex 5 moved to PrizePicks (Collins in for Tank Dell, still Q). Also flagged Lawrence OUT. Skipped: Betr casino spins.
 - Thu 12/17 3:23pm: Polymarket deposit $50 get $10 (thru 12/21), logged but not texted (reload-only). Betr No Sweat reminder was already texted 12/16. Skipped: Polymarket CFP bracket newsletter.
 - Wed 12/16 3:23pm (run late, ~6:10pm): PrizePicks 30% boost (tonight) + Betr Midweek No Sweat (thru Thu) -> TEXTED. Skipped: Betr NBA discounts, Betr news.
