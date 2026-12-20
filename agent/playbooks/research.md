@@ -6,6 +6,13 @@ For any player on a roster in Quan's leagues, use **Yahoo's actual weekly points
 league's scoring, return yards and bonuses included). Average the last 3–6 weeks. This is
 the source of truth.
 
+`get_roster` week=N only shows weeks a player was on Quan's roster. For a player Quan
+just added, or any free agent, use `get_players` with `stats_window: "week"` and
+`stats_week: N` (one call per week). **Every start/sit table must show each candidate's
+actual league points for the last 3–4 weeks from Yahoo.** Never take them from the script,
+a past dashboard note or a season total. (Week 15 mistake: Gipson was benched as a
+"~6 pt return man" but his EZB points were 19.3, 39.9, 17.0, 16.3.)
+
 ## 1b. Production and usage: `scripts/player_stats.py`
 ESPN game logs scored with **both** leagues' rules: points per game, last-3 average,
 targets/carries per game, weekly lines and remaining schedule (playoff weeks 15–17
