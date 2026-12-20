@@ -44,6 +44,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 12/20 10:17am: no pick boosts yet this morning. Skipped: Betr Super Spin Sunday (casino spins), Underdog terms-of-use update. The 3:23pm scan will catch any Sunday boosts.
 - Sat 12/19 3:23pm: only a PrizePicks Saturday Packs Flash Sale (card packs, skipped). Active list unchanged.
 - Sat 12/19 10:17am: no new promo emails this morning. Since Friday: Kalshi "What's new" product newsletter and Betr casino spins (both skipped); Flex Friday Protected Play already texted. Active list unchanged.
 - Fri 12/18 3:23pm: PrizePicks Flex Friday Protected Play -> TEXTED with the Flex 5 moved to PrizePicks (Collins in for Tank Dell, still Q). Also flagged Lawrence OUT. Skipped: Betr casino spins.
