@@ -44,6 +44,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Mon 12/21 3:23pm: PrizePicks 7 Days of Picksmas: Flash Sale Token (My Rewards, expires 11:59pm 12/21) -> TEXTED to hold for MNF; a new Picksmas promo daily through ~12/27 (check each scan). Skipped: Picksmas grail packs, refer-a-friend. Polymarket $10 deposit bonus expired 12/20.
 - Sun 12/20 3:23pm: Betr 100% Profit Boost (Picks, today EOD) + discounts on Amon-Ra St. Brown, Jonah Coleman, Matthew Golden -> TEXTED (Betr 2-pick Bryant + Flournoy for the 4:25 games, or Amon-Ra discount for SNF). Polymarket $10 bonus last call ($50 deposit by 11:59pm, reload-only) mentioned. Skipped: Betr Super Spin Sunday.
 - Sun 12/20 10:17am: no pick boosts yet this morning. Skipped: Betr Super Spin Sunday (casino spins), Underdog terms-of-use update. The 3:23pm scan will catch any Sunday boosts.
 - Sat 12/19 3:23pm: only a PrizePicks Saturday Packs Flash Sale (card packs, skipped). Active list unchanged.
