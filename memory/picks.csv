@@ -204,3 +204,5 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,,,0,,,user combo; stake/multiplier not given
 2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,,,0,,,user combo; stake/multiplier not given
 2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,DET,DET,DET@MIN,ml,,win,0.37,,,0,,,user combo; stake/multiplier not given
+2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Hunter Henry,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,,,"gusts 30-40, DeVito; Kalshi 30+ 45c"
+2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Romeo Doubs,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,,,"gusts 30-40, DeVito; Kalshi 30+ 46c"
