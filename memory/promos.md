@@ -16,6 +16,8 @@
 ## Active (as of Wed 12/23)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| PrizePicks | 30% Profit Boost (My Rewards, opt in, player picks) | Christmas Power 2 (Nix + B. Young goblin) placed tonight | Wed 12/23 11:59pm | 12/23 |
+| Betr | Free Pick: Caleb Williams 1+ pass yds (Christmas Day, Betr Picks) | Claim it, free | Fri 12/25 | 12/23 |
 | Underdog | Wild Card (Week 16): pick ONE of 100% Boost, 2x 75% Boosts, $5 free Rips pack, $5 No Sweat | Pick the 100% Boost; Week 16 report puts it on the Underdog Flex 5 | not stated | 12/22 |
 | PrizePicks | 7 Days of Picksmas: a new promo each day in My Rewards (12/21 was a Flash Sale Token) | Check My Rewards before each entry; attach boosts to the Christmas Power 2 | ~Sun 12/27 | 12/21 |
 | Underdog | 25% deposit match up to $50 (next deposit) | Only when reloading anyway | no date | 11/24 |
@@ -26,6 +28,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Wed 12/23 3:23pm: PrizePicks 30% Profit Boost (tonight) -> TEXTED for the Christmas Power 2; Betr Free Pick (Caleb Williams 1+ pass yds) mentioned. Skipped: Betr 40% boost (Social Sportsbook only), Polymarket 'Polydays' streak rewards, Betr news, PrizePicks packs flash sale.
 - Tue 12/22 3:23pm: Underdog Wild Card for Week 16 (choose one: 100% Boost / 2x 75% Boost / $5 free pack / $5 No Sweat), no expiry listed and no NFL games until Thursday -> not texted; the Wednesday report will assign it (recommend 100% Boost on the Sunday Power 2). No new PrizePicks Picksmas email today. Skipped: nothing else.
 - Mon 12/21 3:23pm: PrizePicks 7 Days of Picksmas: Flash Sale Token (My Rewards, expires 11:59pm 12/21) -> TEXTED to hold for MNF; a new Picksmas promo daily through ~12/27 (check each scan). Skipped: Picksmas grail packs, refer-a-friend. Polymarket $10 deposit bonus expired 12/20.
 - Sun 12/20 3:23pm: Betr 100% Profit Boost (Picks, today EOD) + discounts on Amon-Ra St. Brown, Jonah Coleman, Matthew Golden -> TEXTED (Betr 2-pick Bryant + Flournoy for the 4:25 games, or Amon-Ra discount for SNF). Polymarket $10 bonus last call ($50 deposit by 11:59pm, reload-only) mentioned. Skipped: Betr Super Spin Sunday.
