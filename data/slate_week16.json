@@ -1,0 +1,514 @@
+[
+ {
+  "game": "HOU @ PHI",
+  "kick": "Thu 12/24 8:15PM ET",
+  "tnf": true,
+  "venue": "Lincoln Financial Field",
+  "indoor": false,
+  "records": "HOU 5-9 / PHI 4-10",
+  "home_spread": 7.0,
+  "total": 36.5,
+  "home_win_prob_books": 0.249,
+  "kalshi": {
+   "Philadelphia": {
+    "p": 0.245,
+    "vol": 343996.21,
+    "vol24h": 185721.37
+   },
+   "Houston": {
+    "p": 0.755,
+    "vol": 88943.94,
+    "vol24h": 37053.01
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Texans": 0.755,
+    "Eagles": 0.245
+   },
+   "volume": 8827.641504
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/24 - 8:15 PM EST"
+ },
+ {
+  "game": "GB @ CHI",
+  "kick": "Fri 12/25 1:00PM ET",
+  "tnf": false,
+  "venue": "Soldier Field",
+  "indoor": false,
+  "records": "GB 8-6 / CHI 11-3",
+  "home_spread": -3.5,
+  "total": 48.5,
+  "home_win_prob_books": 0.62,
+  "kalshi": {
+   "Chicago": {
+    "p": 0.63,
+    "vol": 300497.22,
+    "vol24h": 113553.71
+   },
+   "Green Bay": {
+    "p": 0.375,
+    "vol": 267288.05,
+    "vol24h": 126206.43
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Packers": 0.365,
+    "Bears": 0.635
+   },
+   "volume": 7426.246213
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/25 - 1:00 PM EST"
+ },
+ {
+  "game": "BUF @ DEN",
+  "kick": "Fri 12/25 4:30PM ET",
+  "tnf": false,
+  "venue": "Empower Field at Mile High",
+  "indoor": false,
+  "records": "BUF 12-2 / DEN 11-3",
+  "home_spread": 3.0,
+  "total": 52.5,
+  "home_win_prob_books": 0.389,
+  "kalshi": {
+   "Denver": {
+    "p": 0.385,
+    "vol": 267856.53,
+    "vol24h": 81441.24
+   },
+   "Buffalo": {
+    "p": 0.625,
+    "vol": 281005.78,
+    "vol24h": 53707.77
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Bills": 0.615,
+    "Broncos": 0.385
+   },
+   "volume": 6658.065084
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/25 - 4:30 PM EST"
+ },
+ {
+  "game": "LAR @ SEA",
+  "kick": "Fri 12/25 8:15PM ET",
+  "tnf": false,
+  "venue": "Lumen Field",
+  "indoor": false,
+  "records": "LAR 8-6 / SEA 9-5",
+  "home_spread": -3.5,
+  "total": 40.5,
+  "home_win_prob_books": 0.635,
+  "kalshi": {
+   "Seattle": {
+    "p": 0.635,
+    "vol": 62772.0,
+    "vol24h": 22186.47
+   },
+   "Los Angeles R": {
+    "p": 0.365,
+    "vol": 94428.25,
+    "vol24h": 36374.48
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Rams": 0.365,
+    "Seahawks": 0.635
+   },
+   "volume": 1180.25039
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/25 - 8:15 PM EST"
+ },
+ {
+  "game": "CIN @ IND",
+  "kick": "Sat 12/26 4:30PM ET",
+  "tnf": false,
+  "venue": "Lucas Oil Stadium",
+  "indoor": true,
+  "records": "CIN 9-5 / IND 4-10",
+  "home_spread": 7.0,
+  "total": 53.5,
+  "home_win_prob_books": 0.26,
+  "kalshi": {
+   "Indianapolis": {
+    "p": 0.245,
+    "vol": 17005.09,
+    "vol24h": 4359.36
+   },
+   "Cincinnati": {
+    "p": 0.755,
+    "vol": 27112.78,
+    "vol24h": 12776.77
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Bengals": 0.755,
+    "Colts": 0.245
+   },
+   "volume": 9675.871511
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/26 - 4:30 PM EST"
+ },
+ {
+  "game": "WSH @ MIN",
+  "kick": "Sat 12/26 8:00PM ET",
+  "tnf": false,
+  "venue": "U.S. Bank Stadium",
+  "indoor": true,
+  "records": "WSH 6-7-1 / MIN 10-4",
+  "home_spread": -7.0,
+  "total": 42.5,
+  "home_win_prob_books": 0.738,
+  "kalshi": {
+   "Minnesota": {
+    "p": 0.75,
+    "vol": 41503.19,
+    "vol24h": 17232.51
+   },
+   "Washington": {
+    "p": 0.25,
+    "vol": 28585.44,
+    "vol24h": 13653.32
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Commanders": 0.255,
+    "Vikings": 0.745
+   },
+   "volume": 1795.203355
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/26 - 8:00 PM EST"
+ },
+ {
+  "game": "TB @ ATL",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "Mercedes-Benz Stadium",
+  "indoor": true,
+  "records": "TB 5-9 / ATL 4-10",
+  "home_spread": 3.0,
+  "total": 42.5,
+  "home_win_prob_books": 0.418,
+  "kalshi": {
+   "Atlanta": {
+    "p": 0.405,
+    "vol": 18657.23,
+    "vol24h": 7440.37
+   },
+   "Tampa Bay": {
+    "p": 0.595,
+    "vol": 36446.37,
+    "vol24h": 2569.14
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Buccaneers": 0.595,
+    "Falcons": 0.405
+   },
+   "volume": 10141.908322
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "LAC @ MIA",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "Hard Rock Stadium",
+  "indoor": false,
+  "records": "LAC 2-12 / MIA 1-13",
+  "home_spread": 4.0,
+  "total": 41.0,
+  "home_win_prob_books": 0.342,
+  "kalshi": {
+   "Miami": {
+    "p": 0.325,
+    "vol": 15733.06,
+    "vol24h": 7698.76
+   },
+   "Los Angeles C": {
+    "p": 0.675,
+    "vol": 25740.99,
+    "vol24h": 3413.14
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Chargers": 0.665,
+    "Dolphins": 0.335
+   },
+   "volume": 711.910586
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "ARI @ NO",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "Caesars Superdome",
+  "indoor": true,
+  "records": "ARI 4-10 / NO 4-10",
+  "home_spread": -6.5,
+  "total": 44.5,
+  "home_win_prob_books": 0.705,
+  "kalshi": {
+   "New Orleans": {
+    "p": 0.725,
+    "vol": 8232.9,
+    "vol24h": 1163.7
+   },
+   "Arizona": {
+    "p": 0.275,
+    "vol": 15025.63,
+    "vol24h": 5539.76
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Cardinals": 0.285,
+    "Saints": 0.715
+   },
+   "volume": 66.189655
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "NE @ NYJ",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "MetLife Stadium",
+  "indoor": false,
+  "records": "NE 8-6 / NYJ 5-9",
+  "home_spread": -2.0,
+  "total": 40.5,
+  "home_win_prob_books": 0.547,
+  "kalshi": {
+   "New York J": {
+    "p": 0.545,
+    "vol": 12622.01,
+    "vol24h": 5152.44
+   },
+   "New England": {
+    "p": 0.455,
+    "vol": 245296.67,
+    "vol24h": 124496.64
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Patriots": 0.465,
+    "Jets": 0.535
+   },
+   "volume": 6181.733308
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "CAR @ PIT",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "Acrisure Stadium",
+  "indoor": false,
+  "records": "CAR 8-6 / PIT 8-5-1",
+  "home_spread": 3.0,
+  "total": 43.5,
+  "home_win_prob_books": 0.404,
+  "kalshi": {
+   "Pittsburgh": {
+    "p": 0.395,
+    "vol": 48393.16,
+    "vol24h": 17879.68
+   },
+   "Carolina": {
+    "p": 0.595,
+    "vol": 111571.25,
+    "vol24h": 13589.27
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Panthers": 0.595,
+    "Steelers": 0.405
+   },
+   "volume": 44388.762451
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "CLE @ BAL",
+  "kick": "Sun 12/27 1:00PM ET",
+  "tnf": false,
+  "venue": "M&T Bank Stadium",
+  "indoor": false,
+  "records": "CLE 8-6 / BAL 4-9-1",
+  "home_spread": -2.5,
+  "total": 41.0,
+  "home_win_prob_books": 0.571,
+  "kalshi": {
+   "Baltimore": {
+    "p": 0.575,
+    "vol": 20809.58,
+    "vol24h": 1991.26
+   },
+   "Cleveland": {
+    "p": 0.425,
+    "vol": 82185.4,
+    "vol24h": 29931.28
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Browns": 0.425,
+    "Ravens": 0.575
+   },
+   "volume": 1279.608887
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/27 - 1:00 PM EST"
+ },
+ {
+  "game": "TEN @ LV",
+  "kick": "Sun 12/27 4:05PM ET",
+  "tnf": false,
+  "venue": "Allegiant Stadium",
+  "indoor": true,
+  "records": "TEN 3-11 / LV 5-9",
+  "home_spread": -2.5,
+  "total": 51.5,
+  "home_win_prob_books": 0.575,
+  "kalshi": {
+   "Las Vegas": {
+    "p": 0.585,
+    "vol": 29294.09,
+    "vol24h": 4240.8
+   },
+   "Tennessee": {
+    "p": 0.415,
+    "vol": 22351.32,
+    "vol24h": 3574.6
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Titans": 0.415,
+    "Raiders": 0.585
+   },
+   "volume": 1453.860071
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/27 - 4:05 PM EST"
+ },
+ {
+  "game": "SF @ KC",
+  "kick": "Sun 12/27 4:25PM ET",
+  "tnf": false,
+  "venue": "Arrowhead Stadium",
+  "indoor": false,
+  "records": "SF 13-1 / KC 9-5",
+  "home_spread": 3.0,
+  "total": 47.0,
+  "home_win_prob_books": 0.386,
+  "kalshi": {
+   "Kansas City": {
+    "p": 0.385,
+    "vol": 100597.53,
+    "vol24h": 41762.02
+   },
+   "San Francisco": {
+    "p": 0.625,
+    "vol": 486476.26,
+    "vol24h": 187913.12
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "49ers": 0.615,
+    "Chiefs": 0.385
+   },
+   "volume": 14346.894588
+  },
+  "weather": "Forecast unavailable (HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude); check a weather app or news",
+  "state": "12/27 - 4:25 PM EST"
+ },
+ {
+  "game": "JAX @ DAL",
+  "kick": "Sun 12/27 8:20PM ET",
+  "tnf": false,
+  "venue": "AT&T Stadium",
+  "indoor": true,
+  "records": "JAX 10-4 / DAL 5-9",
+  "home_spread": 4.0,
+  "total": 54.5,
+  "home_win_prob_books": 0.349,
+  "kalshi": {
+   "Dallas": {
+    "p": 0.345,
+    "vol": 17931.22,
+    "vol24h": 9463.94
+   },
+   "Jacksonville": {
+    "p": 0.665,
+    "vol": 13778.01,
+    "vol24h": 5124.76
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Jaguars": 0.655,
+    "Cowboys": 0.345
+   },
+   "volume": 749.641628
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/27 - 8:20 PM EST"
+ },
+ {
+  "game": "NYG @ DET",
+  "kick": "Mon 12/28 8:15PM ET",
+  "tnf": false,
+  "venue": "Ford Field",
+  "indoor": true,
+  "records": "NYG 8-5-1 / DET 11-3",
+  "home_spread": -5.5,
+  "total": 50.0,
+  "home_win_prob_books": 0.698,
+  "kalshi": {
+   "Detroit": {
+    "p": 0.71,
+    "vol": 24819.93,
+    "vol24h": 10431.57
+   },
+   "New York G": {
+    "p": 0.285,
+    "vol": 40366.27,
+    "vol24h": 13282.38
+   }
+  },
+  "polymarket": {
+   "prices": {
+    "Giants": 0.295,
+    "Lions": 0.705
+   },
+   "volume": 434.648953
+  },
+  "weather": "Indoors/roof - weather not a factor",
+  "state": "12/28 - 8:15 PM EST"
+ }
+]

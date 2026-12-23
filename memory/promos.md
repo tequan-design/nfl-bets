@@ -13,30 +13,12 @@
 ## Lost/expiring money
 - Underdog $19.09 bonus funds expired 11/23 (reminders came 11/16 and 11/22). Use bonus funds when reminded.
 
-## Active (as of Thu 12/3)
+## Active (as of Wed 12/23)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
-| Betr | Midweek No Sweat token (Picks, opt in) + TNF discount: Justin Jefferson rec yds -10 | TNF 2-pick on Betr: Jefferson MORE discounted (~71.5) + Cousins MORE pass yds; the No Sweat refunds a loss | Thu 12/10 EOD | 12/10 |
-| Polymarket | $10 bonus/day for one $50+ trade, through Mon 12/14 | Skip: $50 min is above the usual stake | Mon 12/14 | 12/10 |
-| PrizePicks | FREE $15 Bonus Lineup (Rewards tab, opt in); winnings withdrawable | Play the TNF 2-pick (Cousins MORE 234.5 + Hollins goblin) at $15 with it instead of $5 cash | ~Thu 12/10 11pm ET (48h from email) | 12/9 |
-| PrizePicks | Flex Friday Protected Play (opt in) | $5 Flex 5: Flournoy, Brissett Less, Pitts, Bijan Less rec yds, N. Collins (Dell out of it) | Fri 12/18 11:59pm | 12/18 |
-| Polymarket | Deposit $50+ get $10 bonus | Only if reloading Polymarket anyway; $10 covers the Kalshi-style ML parlay if played there | Mon 12/21 3:00am | 12/17 |
-| PrizePicks | 30% Profit Boost (Rewards tab) | Sun Power 2 placed Wed night (Bryant goblin + Charbonnet) | Wed 12/16 11:59pm | 12/16 |
-| Betr | Midweek No Sweat token on Picks (opt in) | TNF Power 2 (K. Allen + McCaffrey) | Thu 12/17 EOD | 12/16 |
-| Underdog | Wild Card (new 12/15): pick ONE of a 100% Boost, 2x 50% Boosts, BOGO Rips pack, or a Free Entry | Pick the Free Entry (risk-free) unless the Wednesday report has a strong 2-pick for the 100% Boost; the report will assign it | not stated | 12/15 |
-| PrizePicks | 30% Profit Boost (Rewards tab, opt-in) | MNF PIT @ JAX small 2-pick (Lawrence 0.5 INT More lean) | Mon 12/14 (assumed EOD) | 12/14 |
-| Betr | 100% Profit Boost on Picks (opt in); discounted lines: Christian Watson, Blake Corum | 2-pick for the late games: Herbert + Darnold 0.5 INT More if listed, or Watson discount on SNF | Sun 12/13 EOD | 12/13 |
-| PrizePicks | 25% Profit Boost (opt-in, Rewards tab), player picks only | Any SNF 2-pick | Sun 12/13 11:59pm | 12/13 |
-| Underdog | Wild Card: choose ONE of 2x 50% Profit Boosts, Rips pack discount, or $5 No Sweat (each needs a cash entry) | Pick the 2x 50% Boosts; put them on Week 14 Power entries (Wednesday report will assign them) | not stated | 12/8 |
-| Betr | 100% Profit Boost token on Picks (opt in on Promotions page) | SNF weather 2-pick (Stroud Less + Collins Less) on Betr if lines match | Sun 12/6 EOD | 12/6 |
-| PrizePicks | 30% Profit Boost (opt-in) | Alternative for the SNF weather 2-pick if played on PrizePicks | Sun 12/6 11:59pm | 12/6 |
-| PrizePicks | Flex Friday Protected Play (opt-in): lose your Flex and get the net loss back as Bonus Lineups | Use on the Week 13 Flex 5 tonight (swap Dulcich for McCord MORE 146.5) | Fri 12/4 11:59pm | 12/4 |
-| PrizePicks | 40% Profit Boost (opt-in, Rewards tab), player picks, can't combine; Week 13 Sunday picks are already open | Put it on the $10 Sun Power 2 (Henry More 2.5 rec + Allen pass goblin) placed tonight; also K. Walker has a "Taco" discount at 39.5 rush | Thu 12/3 11:59pm | 12/3 |
-| Underdog | No Sweat: next Fantasy pick'em entry refunded up to $5 in bonus funds if it misses (personal promo) | $5 on the next Underdog entry, e.g. MNF Bucky Irving Higher 81.5 rush yds in a 2-pick | not stated; use today | 11/30 |
-| Betr | 100% Double-Up Token on Picks "for all" | Put it on the strongest Sunday 2-pick | Sun 11/29 (arrives Sunday) | 11/28 |
-| Betr | Ghost Token (test promo) on Promotion page | Open Promotion page, claim before it disappears | unknown | 11/26 |
-| Underdog | 25% deposit match, up to $50 in bonus funds on next deposit | Only when reloading anyway: $50 reload = $12.50 bonus, $100 = $25 | "won't last long" (no date) | 11/24 |
-| PrizePicks | Feast Week: new promo daily, Discount Packs in Rewards tab | Check Rewards tab each day this week before entering | Week of 11/24 | 11/24 |
+| Underdog | Wild Card (Week 16): pick ONE of 100% Boost, 2x 75% Boosts, $5 free Rips pack, $5 No Sweat | Pick the 100% Boost; Week 16 report puts it on the Underdog Flex 5 | not stated | 12/22 |
+| PrizePicks | 7 Days of Picksmas: a new promo each day in My Rewards (12/21 was a Flash Sale Token) | Check My Rewards before each entry; attach boosts to the Christmas Power 2 | ~Sun 12/27 | 12/21 |
+| Underdog | 25% deposit match up to $50 (next deposit) | Only when reloading anyway | no date | 11/24 |
 
 ## Recurring (watch for these)
 - PrizePicks Flex Friday Protected Play (win or get a bonus lineup back): perfect for the weekly Flex entry.
@@ -82,5 +64,6 @@
 - Wed 11/25 3:23pm: 2 new emails, nothing usable (Polymarket Thanksgiving preview newsletter; Betr free spins on Picks/SSBK = casino-style, skipped). Active list unchanged.
 
 ## Expired
+- Cleared from Active 12/23: all Week 13-15 boosts/No Sweats/Protected Plays, Polymarket $10 deposit bonuses (12/14, 12/21), Betr Ghost Token, Underdog Wild Card 12/8 and 12/15, PrizePicks Feast Week.
 - PrizePicks Taco Tuesday flash sale / Discount Packs (11/24).
 - Betr "Play $15 today, free entry tomorrow" (11/13). Underdog Wild Card boost/discount/no-sweat (11/10).

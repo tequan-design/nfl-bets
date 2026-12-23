@@ -179,30 +179,45 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Emmett Johnson,KC,KC@CIN,rec_yds,14.5,over,0.65,0,,0,miss,0,Goblin; bonus entry
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Rome Odunze,CHI,CHI@MIA,rec_yds,44.5,over,0.7,0,,0,hit,63,Goblin; bonus entry
 2026,14,2026-12-13,prizepicks,"Flex 3 (user, bonus)",flex,Chris Olave,NO,NO@CAR,rec_yds,49.5,over,0.7,0,,0,hit,146,Goblin; bonus entry; 2/3 cashed $0.50 bonus
-2026,15,2026-12-16,prizepicks,TNF Power 2,power,Keenan Allen,SF,SF@LAC,rec_yds,20.5,over,0.72,5,2.5,1,,,Goblin
-2026,15,2026-12-16,prizepicks,TNF Power 2,power,Christian McCaffrey,SF,SF@LAC,rush_yds,61.5,over,0.6,5,2.5,1,,,Standard
-2026,15,2026-12-16,prizepicks,Sun Power 2,power,Pat Bryant,DEN,DEN@LV,rec_yds,30.5,over,0.73,10,2.5,0,,,Goblin anchor
-2026,15,2026-12-16,prizepicks,Sun Power 2,power,Zach Charbonnet,SEA,SEA@PHI,rush_yds,73.5,over,0.57,10,2.5,0,,,Standard; Saturday game
-2026,15,2026-12-16,prizepicks,Power 3,power,Chuba Hubbard,CAR,CIN@CAR,rush_yds,80.5,over,0.6,5,5,0,,,Standard
-2026,15,2026-12-16,prizepicks,Power 3,power,Nico Collins,HOU,JAX@HOU,rec_yds,61.5,over,0.57,5,5,0,,,Standard; book 66
-2026,15,2026-12-16,prizepicks,Power 3,power,T.J. Hockenson,MIN,DET@MIN,rec_yds,35.5,over,0.72,5,5,0,,,Goblin
-2026,15,2026-12-16,underdog,Flex 5,flex,Tank Dell,HOU,JAX@HOU,rec_yds,30.5,over,0.55,0,10,0,,,Free entry
-2026,15,2026-12-16,underdog,Flex 5,flex,Ryan Flournoy,DAL,DAL@LAR,rec_yds,30.5,over,0.58,0,10,0,,,Free entry
-2026,15,2026-12-16,underdog,Flex 5,flex,Jacoby Brissett,BAL,BAL@PIT,pass_yds,239.5,under,0.56,0,10,0,,,"Free entry; gusts 24, total 39"
-2026,15,2026-12-16,underdog,Flex 5,flex,Kyle Pitts Sr.,ATL,ATL@WSH,rec_yds,30.5,over,0.53,0,10,0,,,Free entry
-2026,15,2026-12-16,underdog,Flex 5,flex,Bijan Robinson,ATL,ATL@WSH,rec_yds,27.5,under,0.55,0,10,0,,,Free entry
-2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Josh Jacobs,GB,MIA@GB,anytime_td,2,over,0.28,2,4.3,0,,,23c
-2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Zach Charbonnet,SEA,SEA@PHI,anytime_td,2,over,0.23,1,5,0,,,20c; Saturday
-2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SF,SF,,ml,,win,0.845,3,3.5,1,,,non-divisional
-2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.845,3,3.5,0,,,non-divisional
-2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.885,3,3.5,0,,,non-divisional
-2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,WSH,WSH,,ml,,win,0.695,3,3.5,0,,,non-divisional
-2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.645,3,3.5,0,,,non-divisional
-2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,3.25,15.95,0,,,"user combo, to win $51.83"
-2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,3.25,15.95,0,,,"user combo, to win $51.83"
-2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,DET,DET,DET@MIN,ml,,win,0.37,3.25,15.95,0,,,"user combo, to win $51.83"
-2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,,,0,,,user combo; stake/multiplier not given
-2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,,,0,,,user combo; stake/multiplier not given
-2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,DET,DET,DET@MIN,ml,,win,0.37,,,0,,,user combo; stake/multiplier not given
-2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Hunter Henry,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,,,"gusts 30-40, DeVito; Kalshi 30+ 45c"
-2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Romeo Doubs,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,,,"gusts 30-40, DeVito; Kalshi 30+ 46c"
+2026,15,2026-12-16,prizepicks,TNF Power 2,power,Keenan Allen,SF,SF@LAC,rec_yds,20.5,over,0.72,5,2.5,1,miss,13.0,Goblin
+2026,15,2026-12-16,prizepicks,TNF Power 2,power,Christian McCaffrey,SF,SF@LAC,rush_yds,61.5,over,0.6,5,2.5,1,miss,39.0,Standard
+2026,15,2026-12-16,prizepicks,Sun Power 2,power,Pat Bryant,DEN,DEN@LV,rec_yds,30.5,over,0.73,10,2.5,0,hit,84.0,Goblin anchor
+2026,15,2026-12-16,prizepicks,Sun Power 2,power,Zach Charbonnet,SEA,SEA@PHI,rush_yds,73.5,over,0.57,10,2.5,0,miss,60.0,Standard; Saturday game
+2026,15,2026-12-16,prizepicks,Power 3,power,Chuba Hubbard,CAR,CIN@CAR,rush_yds,80.5,over,0.6,5,5,0,hit,100.0,Standard
+2026,15,2026-12-16,prizepicks,Power 3,power,Nico Collins,HOU,JAX@HOU,rec_yds,61.5,over,0.57,5,5,0,miss,37.0,Standard; book 66
+2026,15,2026-12-16,prizepicks,Power 3,power,T.J. Hockenson,MIN,DET@MIN,rec_yds,35.5,over,0.72,5,5,0,miss,32.0,Goblin
+2026,15,2026-12-16,underdog,Flex 5,flex,Tank Dell,HOU,JAX@HOU,rec_yds,30.5,over,0.55,0,10,0,hit,68.0,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Ryan Flournoy,DAL,DAL@LAR,rec_yds,30.5,over,0.58,0,10,0,hit,32.0,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Jacoby Brissett,BAL,BAL@PIT,pass_yds,239.5,under,0.56,0,10,0,hit,181.0,"Free entry; gusts 24, total 39"
+2026,15,2026-12-16,underdog,Flex 5,flex,Kyle Pitts Sr.,ATL,ATL@WSH,rec_yds,30.5,over,0.53,0,10,0,hit,57.0,Free entry
+2026,15,2026-12-16,underdog,Flex 5,flex,Bijan Robinson,ATL,ATL@WSH,rec_yds,27.5,under,0.55,0,10,0,miss,37.0,Free entry
+2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Josh Jacobs,GB,MIA@GB,anytime_td,2,over,0.28,2,4.3,0,miss,1.0,23c
+2026,15,2026-12-16,kalshi,Wk15 TD longshots,longshot,Zach Charbonnet,SEA,SEA@PHI,anytime_td,2,over,0.23,1,5,0,miss,0,20c; Saturday
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SF,SF,,ml,,win,0.845,3,3.5,1,hit,W,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,SEA,SEA,,ml,,win,0.845,3,3.5,0,hit,W,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,GB,GB,,ml,,win,0.885,3,3.5,0,hit,W,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,WSH,WSH,,ml,,win,0.695,3,3.5,0,miss,L,non-divisional
+2026,15,2026-12-16,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.645,3,3.5,0,miss,L,non-divisional
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,3.25,15.95,0,hit,W,"user combo, to win $51.83"
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,3.25,15.95,0,miss,L,"user combo, to win $51.83"
+2026,15,2026-12-18,polymarket,Upset combo (polymarket),parlay,DET,DET,DET@MIN,ml,,win,0.37,3.25,15.95,0,hit,W,"user combo, to win $51.83"
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CAR,CAR,CIN@CAR,ml,,win,0.39,,,0,hit,W,user combo; stake/multiplier not given
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,CLE,CLE,CLE@NYG,ml,,win,0.41,,,0,miss,L,user combo; stake/multiplier not given
+2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,DET,DET,DET@MIN,ml,,win,0.37,,,0,hit,W,user combo; stake/multiplier not given
+2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Hunter Henry,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,miss,40.0,"gusts 30-40, DeVito; Kalshi 30+ 45c"
+2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Romeo Doubs,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,hit,27.0,"gusts 30-40, DeVito; Kalshi 30+ 46c"
+2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bo Nix,DEN,BUF@DEN,pass_yds,227.5,over,0.6,10,2.6,0,,,"Standard; BUF #27 pass D, books 234.5"
+2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bryce Young,CAR,CAR@PIT,pass_yds,200.5,over,0.8,10,2.6,0,,,Goblin anchor; 6 straight 200+
+2026,16,2026-12-23,prizepicks,TNF Power 2,power,Tanner McKee,PHI,HOU@PHI,pass_yds,150.5,over,0.7,5,2.6,1,,,Goblin; only if McKee confirmed starter
+2026,16,2026-12-23,prizepicks,TNF Power 2,power,Pat Bryant,DEN,BUF@DEN,rec_yds,57.5,over,0.57,5,2.6,0,,,Standard
+2026,16,2026-12-23,underdog,Flex 5,flex,Chuba Hubbard,CAR,CAR@PIT,rush_yds,85.5,over,0.58,5,10,0,,,PIT #2 rush D; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Jordan Mason,MIN,WSH@MIN,rush_yds,39.5,over,0.6,5,10,0,,,"MIN -7, Jones limited; Wild Card 100% boost"
+2026,16,2026-12-23,underdog,Flex 5,flex,Nico Collins,HOU,HOU@PHI,rec_yds,51.5,over,0.55,5,10,1,,,books 54.5; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Bryce Young,CAR,CAR@PIT,pass_yds,228.5,over,0.62,5,10,0,,,5/6 recent; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Jaylen Warren,PIT,CAR@PIT,rush_yds,64.5,under,0.58,5,10,0,,,6/6 recent under 63; Wild Card 100% boost
+2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Pat Bryant,DEN,BUF@DEN,anytime_td,1,over,0.35,2,3,0,,,33c
+2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Jonathan Taylor,IND,CIN@IND,anytime_td,2,over,0.22,1,5,0,,,20c 2+ TDs
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,HOU,HOU,,ml,,win,0.755,3,3.3,1,,,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.75,3,3.3,0,,,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.71,3,3.3,0,,,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.755,3,3.3,0,,,skip parlay if Burrow out

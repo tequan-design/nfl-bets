@@ -49,6 +49,18 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Week 15 results (graded Wed 12/23)
+- Rough week for Power entries: TNF P2 (Allen goblin 13, McCaffrey 39), Sun P2 (Bryant 84 hit, Charbonnet 60), P3 (Hubbard 100 hit,
+  Collins 37, Hockenson goblin 32) all missed. Flex 5 went 4/5 (Dell 68, Flournoy 32, Brissett 181 Less, Pitts 57; Bijan Lower missed, 37).
+- **Goblin anchors on a TE/WR3 failed twice** (K. Allen 20.5 on TNF, Hockenson 35.5 after a week Questionable with chest/illness).
+  A goblin doesn't fix a player whose role or health is shaky. Anchor goblins only on healthy WR1/RB1 roles.
+- **Kalshi favorites parlay broke (3/5):** WSH (69%) and CIN (64%) lost. Legs under ~72% are the ones that break; keep the parlay
+  to 75%+ favorites only, or 3-4 legs.
+- Upset combo CAR/CLE/DET went 2/3 (CLE lost). The "dog price rose against the money" read picked 2 real upsets; 3-leg longshots still need all 3.
+- MNF wind unders: Doubs Less 29.5 hit (27), Henry Less 29.5 missed (40). In wind, a backup QB dumps to the TE: avoid TE unders, prefer WR unders.
+- Brissett Less 239.5 in 28 mph gusts hit easily (181). Weather passing unders remain the best under type (now ~4/5).
+- Calibration (175 legs): 70%+ 45/56 (80%), 62-70% 13/23 (57%), 55-62% 31/62 (50%), <55% 16/34. 55-62% legs are coin flips; keep them in Flex only.
+
 ## Week 14 results (graded Wed 12/16)
 - **Kalshi favorites parlay, non-divisional only: 5/5 HIT** (CHI, DET, SEA, JAX, MIN). Keep excluding divisional games.
 - **Both goblin anchors missed:** DeVonta Smith 0 yds on 4 targets with backup QB Joe Milton (PHI got routed); Mike Evans 18,
