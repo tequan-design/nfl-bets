@@ -16,6 +16,9 @@
 ## Active (as of Wed 12/23)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
+| PrizePicks | Flex Friday protected play (Flex 2+ picks, net loss back as Bonus Lineups; opt in) | \$5 Flex: Nix 227.5 + Bryant 57.5 + B. Young 228.5 | Fri 12/25 11:59pm | 12/25 |
+| Betr | Christmas stocking: 4+ gifts (free entry/ghost/boost/no sweat tokens) + discounted JSN, DJ Moore, Watson | Claim; use on Picks | Fri 12/25 midnight | 12/25 |
+| Kalshi | Holiday Hall Pass: first 5+ pick Christmas NBA/NFL combo, exactly 1 miss refunds up to \$25 | Optional | Fri 12/25 | 12/25 |
 | Betr | Free Pick: Caleb Williams 1+ pass yds (Christmas Day, Betr Picks) | Claim it, free | Fri 12/25 | 12/23 |
 | Underdog | Wild Card (Week 16): pick ONE of 100% Boost, 2x 75% Boosts, $5 free Rips pack, $5 No Sweat | Pick the 100% Boost; Week 16 report puts it on the Underdog Flex 5 | not stated | 12/22 |
 | PrizePicks | 7 Days of Picksmas: a new promo each day in My Rewards (12/21 was a Flash Sale Token) | Check My Rewards before each entry; attach boosts to the Christmas Power 2 | ~Sun 12/27 | 12/21 |
@@ -27,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Fri 12/25 3:23pm: TEXTED PrizePicks Flex Friday, Betr stocking and Kalshi Hall Pass (all end tonight). Skipped: Polymarket Polydays gift, Betr casino spins. Kalshi sign-in and funding notices are account emails, not promos.
 - Thu 12/24 3:23pm: nothing usable for NFL. PrizePicks Curry Christmas Flash Sale (NBA discounted line, Steph points 17.5), PrizePicks Highlight Reel (stats recap), Betr casino Blasts - all skipped. PrizePicks 30% boost (12/23) expired; Betr Caleb Williams free pick still live for Christmas.
 - Wed 12/23 3:23pm: PrizePicks 30% Profit Boost (tonight) -> TEXTED for the Christmas Power 2; Betr Free Pick (Caleb Williams 1+ pass yds) mentioned. Skipped: Betr 40% boost (Social Sportsbook only), Polymarket 'Polydays' streak rewards, Betr news, PrizePicks packs flash sale.
 - Tue 12/22 3:23pm: Underdog Wild Card for Week 16 (choose one: 100% Boost / 2x 75% Boost / $5 free pack / $5 No Sweat), no expiry listed and no NFL games until Thursday -> not texted; the Wednesday report will assign it (recommend 100% Boost on the Sunday Power 2). No new PrizePicks Picksmas email today. Skipped: nothing else.
