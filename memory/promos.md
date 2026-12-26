@@ -30,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sat 12/26 10:19am: no new promos. Kalshi Holiday Hall Pass paid out: you played a Christmas combo, missed exactly one leg, and got a $9.52 credit (now in the Kalshi balance). Nothing texted.
 - Fri 12/25 3:23pm: TEXTED PrizePicks Flex Friday, Betr stocking and Kalshi Hall Pass (all end tonight). Skipped: Polymarket Polydays gift, Betr casino spins. Kalshi sign-in and funding notices are account emails, not promos.
 - Thu 12/24 3:23pm: nothing usable for NFL. PrizePicks Curry Christmas Flash Sale (NBA discounted line, Steph points 17.5), PrizePicks Highlight Reel (stats recap), Betr casino Blasts - all skipped. PrizePicks 30% boost (12/23) expired; Betr Caleb Williams free pick still live for Christmas.
 - Wed 12/23 3:23pm: PrizePicks 30% Profit Boost (tonight) -> TEXTED for the Christmas Power 2; Betr Free Pick (Caleb Williams 1+ pass yds) mentioned. Skipped: Betr 40% boost (Social Sportsbook only), Polymarket 'Polydays' streak rewards, Betr news, PrizePicks packs flash sale.
