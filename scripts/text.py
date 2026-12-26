@@ -23,7 +23,7 @@ import urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-MAX_LEN = 450
+MAX_LEN = 450  # includes the "[Sat 1:26p] " send-time prefix
 UA = "Mozilla/5.0 (fantasy-agent)"
 
 
@@ -51,8 +51,15 @@ def via_brevo(to_addr, from_addr, body):
         return json.loads(r.read().decode() or "{}")
 
 
+def stamp():
+    """Send time, e.g. '[Sat 1:26p]', so a text the carrier delivers late is obvious."""
+    now = datetime.now(ZoneInfo("America/New_York"))
+    hour = now.hour % 12 or 12
+    return f"[{now:%a} {hour}:{now:%M}{'a' if now.hour < 12 else 'p'}]"
+
+
 def send(body, urgent=False):
-    body = " ".join(body.split())
+    body = f"{stamp()} " + " ".join(body.split())
     if len(body) > MAX_LEN:
         body = body[:MAX_LEN - 3] + "..."
     rec = {"body": body, "urgent": urgent}
