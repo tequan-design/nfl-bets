@@ -30,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Sun 12/27 10:19am: no new promo emails this morning. Underdog Wild Card boost (Flex 5) still applies.
 - Sat 12/26 3:23pm: PrizePicks 30% Profit Boost (expires tonight) -> TEXTED for a $5 Power 2: Mason More 39.5 + B. Young More 228.5. Packs 20% off skipped.
 - Sat 12/26 10:19am: no new promos. Kalshi Holiday Hall Pass paid out: you played a Christmas combo, missed exactly one leg, and got a $9.52 credit (now in the Kalshi balance). Nothing texted.
 - Fri 12/25 3:23pm: TEXTED PrizePicks Flex Friday, Betr stocking and Kalshi Hall Pass (all end tonight). Skipped: Polymarket Polydays gift, Betr casino spins. Kalshi sign-in and funding notices are account emails, not promos.
