@@ -6,6 +6,10 @@ Trades are ratified by league vote: Dirty South allows 1 day to reject, End Zone
 days, so a trade must be accepted by ~11/27 (Dirty South) or ~11/26 (End Zone Bound).
 Lineup: QB, RB, RB, WR, WR, TE, W/R/T (flex), K, DEF + 6 bench.
 
+**Both leagues pay a 3rd-place prize.** A semifinal loss does not end Quan's season: keep
+running full previews, waivers and start/sit for the 3rd-place game in Week 17 exactly as
+for a title game. Only a team with no game left is done.
+
 | | Dirty South League 1 | End Zone Bound |
 |---|---|---|
 | Flaim `league_id` | `470.l.11840` | `470.l.63194` |
