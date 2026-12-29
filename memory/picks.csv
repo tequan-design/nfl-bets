@@ -221,3 +221,6 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.75,3,3.3,0,,,skip parlay if Burrow out
 2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.71,3,3.3,0,,,skip parlay if Burrow out
 2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.755,3,3.3,0,,,skip parlay if Burrow out
+2026,16,2026-12-28,kalshi,MNF live,live,Amon-Ra St. Brown,DET,NYG@DET,rec_yds,60,over,0.85,5,1.2,0,,,"live Q2 9:31, had 40; 83c"
+2026,16,2026-12-28,kalshi,MNF live,live,Game total,,NYG@DET,total_pts,43.5,under,0.66,3,1.6,0,,,"7-0 at 9:31 Q2, 2 missed FGs; NO 62c"
+2026,16,2026-12-28,kalshi,MNF live,live,J.J. McCarthy,NYG,NYG@DET,pass_yds,175,under,0.55,2,2.1,0,,,29 yds 3.2 ypa at 9:31 Q2; NO 47c
