@@ -224,3 +224,8 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,16,2026-12-28,kalshi,MNF live,live,Amon-Ra St. Brown,DET,NYG@DET,rec_yds,60,over,0.85,5,1.2,0,,,"live Q2 9:31, had 40; 83c"
 2026,16,2026-12-28,kalshi,MNF live,live,Game total,,NYG@DET,total_pts,43.5,under,0.66,3,1.6,0,,,"7-0 at 9:31 Q2, 2 missed FGs; NO 62c"
 2026,16,2026-12-28,kalshi,MNF live,live,J.J. McCarthy,NYG,NYG@DET,pass_yds,175,under,0.55,2,2.1,0,,,29 yds 3.2 ypa at 9:31 Q2; NO 47c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Malachi Fields,NYG,NYG@DET,rec_yds,20,under,0.6,2,2.27,0,,,0 yds 7:31 2Q; last3 24/0/5; NO 44c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Tyrone Tracy Jr.,NYG,NYG@DET,rush_yds,30,under,0.65,2,1.69,0,,,8 yds; DET #5 rush D; last3 15/5/52; NO 59c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Sam LaPorta,DET,NYG@DET,rec_yds,40,under,0.62,2,1.79,0,,,15 yds; last3 23/28/13; NO 56c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Jahmyr Gibbs,DET,NYG@DET,rush_yds,90,over,0.58,2,1.89,0,,,27 on 8; NYG #23 rush D; last3 205/34/133; YES 53c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Jameson Williams,DET,NYG@DET,rec_yds,80,over,0.68,2,1.54,0,,,54 on 3; last3 28/132/78; YES 65c
