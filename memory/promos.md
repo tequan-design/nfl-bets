@@ -30,6 +30,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Tue 12/29 3:23pm: only a Betr 40% Profit Boost on Social Sportsbook (not Picks). Skipped.
 - Mon 12/28 3:23pm: only a Polymarket 'Polydays ends soon' streak reminder. Skipped. Nothing for MNF.
 - Sun 12/27 3:23pm: TEXTED PrizePicks Guarantee Pick (one projection to 0.5) and Betr 100% Profit Boost on Picks, both expiring tonight; for the 4pm and SNF games. Skipped: PrizePicks Packs.
 - Sun 12/27 10:19am: no new promo emails this morning. Underdog Wild Card boost (Flex 5) still applies.
