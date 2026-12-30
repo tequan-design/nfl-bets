@@ -206,26 +206,41 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,15,2026-12-18,kalshi,Upset combo (kalshi),parlay,DET,DET,DET@MIN,ml,,win,0.37,,,0,hit,W,user combo; stake/multiplier not given
 2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Hunter Henry,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,miss,40.0,"gusts 30-40, DeVito; Kalshi 30+ 45c"
 2026,15,2026-12-21,prizepicks,MNF wind Power 2,power,Romeo Doubs,NE,NE@KC,rec_yds,29.5,under,0.6,5,3,0,hit,27.0,"gusts 30-40, DeVito; Kalshi 30+ 46c"
-2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bo Nix,DEN,BUF@DEN,pass_yds,227.5,over,0.6,10,2.6,0,,,"Standard; BUF #27 pass D, books 234.5"
-2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bryce Young,CAR,CAR@PIT,pass_yds,200.5,over,0.8,10,2.6,0,,,Goblin anchor; 6 straight 200+
-2026,16,2026-12-23,prizepicks,TNF Power 2,power,Tanner McKee,PHI,HOU@PHI,pass_yds,150.5,over,0.7,5,2.6,1,,,Goblin; only if McKee confirmed starter
-2026,16,2026-12-23,prizepicks,TNF Power 2,power,Pat Bryant,DEN,BUF@DEN,rec_yds,57.5,over,0.57,5,2.6,0,,,Standard
-2026,16,2026-12-23,underdog,Flex 5,flex,Chuba Hubbard,CAR,CAR@PIT,rush_yds,85.5,over,0.58,5,10,0,,,PIT #2 rush D; Wild Card 100% boost
-2026,16,2026-12-23,underdog,Flex 5,flex,Jordan Mason,MIN,WSH@MIN,rush_yds,39.5,over,0.6,5,10,0,,,"MIN -7, Jones limited; Wild Card 100% boost"
-2026,16,2026-12-23,underdog,Flex 5,flex,Nico Collins,HOU,HOU@PHI,rec_yds,51.5,over,0.55,5,10,1,,,books 54.5; Wild Card 100% boost
-2026,16,2026-12-23,underdog,Flex 5,flex,Bryce Young,CAR,CAR@PIT,pass_yds,228.5,over,0.62,5,10,0,,,5/6 recent; Wild Card 100% boost
-2026,16,2026-12-23,underdog,Flex 5,flex,Jaylen Warren,PIT,CAR@PIT,rush_yds,64.5,under,0.58,5,10,0,,,6/6 recent under 63; Wild Card 100% boost
-2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Pat Bryant,DEN,BUF@DEN,anytime_td,1,over,0.35,2,3,0,,,33c
-2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Jonathan Taylor,IND,CIN@IND,anytime_td,2,over,0.22,1,5,0,,,20c 2+ TDs
-2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,HOU,HOU,,ml,,win,0.755,3,3.3,1,,,skip parlay if Burrow out
-2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.75,3,3.3,0,,,skip parlay if Burrow out
-2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.71,3,3.3,0,,,skip parlay if Burrow out
-2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.755,3,3.3,0,,,skip parlay if Burrow out
-2026,16,2026-12-28,kalshi,MNF live,live,Amon-Ra St. Brown,DET,NYG@DET,rec_yds,60,over,0.85,5,1.2,0,,,"live Q2 9:31, had 40; 83c"
-2026,16,2026-12-28,kalshi,MNF live,live,Game total,,NYG@DET,total_pts,43.5,under,0.66,3,1.6,0,,,"7-0 at 9:31 Q2, 2 missed FGs; NO 62c"
-2026,16,2026-12-28,kalshi,MNF live,live,J.J. McCarthy,NYG,NYG@DET,pass_yds,175,under,0.55,2,2.1,0,,,29 yds 3.2 ypa at 9:31 Q2; NO 47c
-2026,16,2026-12-28,kalshi,MNF live 2,live,Malachi Fields,NYG,NYG@DET,rec_yds,20,under,0.6,2,2.27,0,,,0 yds 7:31 2Q; last3 24/0/5; NO 44c
-2026,16,2026-12-28,kalshi,MNF live 2,live,Tyrone Tracy Jr.,NYG,NYG@DET,rush_yds,30,under,0.65,2,1.69,0,,,8 yds; DET #5 rush D; last3 15/5/52; NO 59c
-2026,16,2026-12-28,kalshi,MNF live 2,live,Sam LaPorta,DET,NYG@DET,rec_yds,40,under,0.62,2,1.79,0,,,15 yds; last3 23/28/13; NO 56c
-2026,16,2026-12-28,kalshi,MNF live 2,live,Jahmyr Gibbs,DET,NYG@DET,rush_yds,90,over,0.58,2,1.89,0,,,27 on 8; NYG #23 rush D; last3 205/34/133; YES 53c
-2026,16,2026-12-28,kalshi,MNF live 2,live,Jameson Williams,DET,NYG@DET,rec_yds,80,over,0.68,2,1.54,0,,,54 on 3; last3 28/132/78; YES 65c
+2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bo Nix,DEN,BUF@DEN,pass_yds,227.5,over,0.6,10,2.6,0,hit,311.0,"Standard; BUF #27 pass D, books 234.5"
+2026,16,2026-12-23,prizepicks,Xmas Power 2,power,Bryce Young,CAR,CAR@PIT,pass_yds,200.5,over,0.8,10,2.6,0,miss,172.0,Goblin anchor; 6 straight 200+
+2026,16,2026-12-23,prizepicks,TNF Power 2,power,Tanner McKee,PHI,HOU@PHI,pass_yds,150.5,over,0.7,5,2.6,1,miss,119.0,Goblin; only if McKee confirmed starter
+2026,16,2026-12-23,prizepicks,TNF Power 2,power,Pat Bryant,DEN,BUF@DEN,rec_yds,57.5,over,0.57,5,2.6,0,hit,131.0,Standard
+2026,16,2026-12-23,underdog,Flex 5,flex,Chuba Hubbard,CAR,CAR@PIT,rush_yds,85.5,over,0.58,5,10,0,hit,124.0,PIT #2 rush D; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Jordan Mason,MIN,WSH@MIN,rush_yds,39.5,over,0.6,5,10,0,hit,52.0,"MIN -7, Jones limited; Wild Card 100% boost"
+2026,16,2026-12-23,underdog,Flex 5,flex,Nico Collins,HOU,HOU@PHI,rec_yds,51.5,over,0.55,5,10,1,miss,8.0,books 54.5; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Bryce Young,CAR,CAR@PIT,pass_yds,228.5,over,0.62,5,10,0,miss,172.0,5/6 recent; Wild Card 100% boost
+2026,16,2026-12-23,underdog,Flex 5,flex,Jaylen Warren,PIT,CAR@PIT,rush_yds,64.5,under,0.58,5,10,0,hit,23.0,6/6 recent under 63; Wild Card 100% boost
+2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Pat Bryant,DEN,BUF@DEN,anytime_td,1,over,0.35,2,3,0,hit,1.0,33c
+2026,16,2026-12-23,kalshi,Wk16 TD longshots,longshot,Jonathan Taylor,IND,CIN@IND,anytime_td,2,over,0.22,1,5,0,miss,1.0,20c 2+ TDs
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,HOU,HOU,,ml,,win,0.755,3,3.3,1,hit,W,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,MIN,MIN,,ml,,win,0.75,3,3.3,0,miss,L,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,DET,DET,,ml,,win,0.71,3,3.3,0,hit,W,skip parlay if Burrow out
+2026,16,2026-12-23,kalshi,Kalshi ML parlay,kalshi,CIN,CIN,,ml,,win,0.755,3,3.3,0,hit,W,skip parlay if Burrow out
+2026,16,2026-12-28,kalshi,MNF live,live,Amon-Ra St. Brown,DET,NYG@DET,rec_yds,60,over,0.85,5,1.2,0,hit,104.0,"live Q2 9:31, had 40; 83c"
+2026,16,2026-12-28,kalshi,MNF live,live,Game total,,NYG@DET,total_pts,43.5,under,0.66,3,1.6,0,hit,27,"7-0 at 9:31 Q2, 2 missed FGs; NO 62c"
+2026,16,2026-12-28,kalshi,MNF live,live,J.J. McCarthy,NYG,NYG@DET,pass_yds,175,under,0.55,2,2.1,0,miss,182.0,29 yds 3.2 ypa at 9:31 Q2; NO 47c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Malachi Fields,NYG,NYG@DET,rec_yds,20,under,0.6,2,2.27,0,hit,9.0,0 yds 7:31 2Q; last3 24/0/5; NO 44c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Tyrone Tracy Jr.,NYG,NYG@DET,rush_yds,30,under,0.65,2,1.69,0,miss,34.0,8 yds; DET #5 rush D; last3 15/5/52; NO 59c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Sam LaPorta,DET,NYG@DET,rec_yds,40,under,0.62,2,1.79,0,hit,25.0,15 yds; last3 23/28/13; NO 56c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Jahmyr Gibbs,DET,NYG@DET,rush_yds,90,over,0.58,2,1.89,0,hit,94.0,27 on 8; NYG #23 rush D; last3 205/34/133; YES 53c
+2026,16,2026-12-28,kalshi,MNF live 2,live,Jameson Williams,DET,NYG@DET,rec_yds,80,over,0.68,2,1.54,0,hit,94.0,54 on 3; last3 28/132/78; YES 65c
+2026,17,2026-12-30,prizepicks,Power 2,power,Javonte Williams,DAL,NYG@DAL,rush_yds,45.5,over,0.72,10,2.7,0,,,"goblin ~45, confirm in-app"
+2026,17,2026-12-30,prizepicks,Power 2,power,Rome Odunze,CHI,DET@CHI,rec_yds,55.5,over,0.6,10,2.7,0,,,
+2026,17,2026-12-30,prizepicks,Power 3,power,Breece Hall,NYJ,MIN@NYJ,rush_yds,26.5,over,0.72,5,4.7,0,,,goblin ~25-28
+2026,17,2026-12-30,prizepicks,Power 3,power,Justin Herbert,LAC,KC@LAC,pass_yds,216.5,under,0.58,5,4.7,0,,,Saturday
+2026,17,2026-12-30,prizepicks,Power 3,power,Kyren Williams,LAR,LAR@TB,rush_yds,20.5,over,0.62,5,4.7,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,Javonte Williams,DAL,NYG@DAL,rush_yds,58.5,over,0.6,5,9,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,Rome Odunze,CHI,DET@CHI,rec_yds,55.5,over,0.6,5,9,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,Justin Herbert,LAC,KC@LAC,pass_yds,223.5,under,0.61,5,9,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,George Kittle,SF,PHI@SF,rec_yds,55.5,under,0.62,5,9,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,Kyren Williams,LAR,LAR@TB,rush_yds,19.5,over,0.62,5,9,0,,,
+2026,17,2026-12-30,prizepicks,TNF Power 2,power,Zay Flowers,BAL,BAL@CIN,rec_yds,57.5,over,0.7,5,2.5,1,,,goblin ~55-60
+2026,17,2026-12-30,prizepicks,TNF Power 2,power,George Kittle,SF,PHI@SF,rec_yds,54.5,under,0.62,5,2.5,0,,,
+2026,17,2026-12-30,kalshi,Kalshi Kittle u70,kalshi,George Kittle,SF,PHI@SF,rec_yds,70,under,0.78,5,1.41,0,,,NO 71c
+2026,17,2026-12-30,kalshi,Kalshi Mendoza u250,kalshi,Fernando Mendoza,LV,LV@ARI,pass_yds,250,under,0.66,3,1.72,0,,,NO 58c
+2026,17,2026-12-30,kalshi,Longshot Odunze 80+,longshot,Rome Odunze,CHI,DET@CHI,rec_yds,80,over,0.36,2,3.1,0,,,YES 32c

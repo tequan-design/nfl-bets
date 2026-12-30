@@ -87,7 +87,11 @@ def grade(season: int, week: int) -> dict:
         if val is None or line is None:
             continue
         r["actual"] = val
-        if val == line:
+        is_over = r["side"].lower() in ("over", "more", "yes")
+        if val == line and float(line).is_integer():
+            # whole-number lines are Kalshi-style "N+" rungs: reaching N wins the over
+            r["result"] = "hit" if is_over else "miss"
+        elif val == line:
             r["result"] = "push"
         elif (val > line) == (r["side"].lower() in ("over", "more", "yes")):
             r["result"] = "hit"

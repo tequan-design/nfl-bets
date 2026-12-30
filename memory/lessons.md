@@ -49,6 +49,19 @@ Update every Wednesday after grading. Newest lessons first under each heading. K
   even better on game day, keep the goblin; don't chase the upgrade on TNF.
 - Trailing-team RB receiving overs are not automatic: Taylor had 6 rec yds as IND lost 26-3 (blowouts can kill the whole offense).
 
+## Week 16 results (graded Wed 12/30)
+- **Both Power 2s missed on the "safe" leg.** Bryce Young goblin 200.5 got 172 at PIT. His six-game 200+ streak didn't hold against a top PIT defense in a 16-6 game. McKee goblin 150.5 (backup QB, TNF) got 119.
+  New rule: no QB pass-yd goblin anchors against a top-8 defense or when the total is under ~40. Backup-QB yardage goblins are out entirely (third straight week they've burned us).
+- Overs on the other side of the same entries hit easily: Nix 311 against BUF (#27 pass D), Bryant 131 (+ anytime TD at 33c).
+  A soft defense plus a high total keeps working. Lean harder on those spots.
+- Underdog Flex 5 went 3/5, which doesn't cash. Hubbard 124, Mason 52 and Warren Lower 23 hit. Collins (TNF) 8 missed, with HOU winning 17-13 on defense. Young missed.
+  TNF legs remain weak in Flex entries.
+- Kalshi ML parlay (4 x 71-76%) lost on MIN (75%, lost 17-10 to WSH). The other three won.
+  Four-leg favorite parlays sit near 30%. Keep stakes at $3 or less, or cut to 3 legs.
+- MNF live Kalshi plays went 6/8. Unders on a stalled offense (total, Fields, LaPorta) and overs on the leading team's RB and WR1 (Gibbs, St. Brown, J. Williams) all hit.
+  Misses were small: McCarthy 182 vs 175 from garbage-time yards, and Tracy 34 vs 30. Live game-state reads are our best-calibrated category (now 16/19 lifetime with Week 10).
+- Grading note: anytime_td "1+" with actual 1 should be a hit. The grader marked Pat Bryant a push; fixed by hand.
+
 ## Week 15 results (graded Wed 12/23)
 - Rough week for Power entries: TNF P2 (Allen goblin 13, McCaffrey 39), Sun P2 (Bryant 84 hit, Charbonnet 60), P3 (Hubbard 100 hit,
   Collins 37, Hockenson goblin 32) all missed. Flex 5 went 4/5 (Dell 68, Flournoy 32, Brissett 181 Less, Pitts 57; Bijan Lower missed, 37).

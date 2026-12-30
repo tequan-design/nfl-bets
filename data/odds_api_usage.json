@@ -1,96 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-11-14T22:49:21Z",
-   "what": "props 4c5b1c0843a260278e95eb93e7787576 player_rush_yds,player_reception_yds,player_pass_yds",
-   "cost": "0"
-  },
-  {
-   "at": "2026-11-14T22:49:21Z",
-   "what": "props cbe45bafcc2615fc1d96cbc12840377a player_rush_yds,player_reception_yds,player_pass_yds",
-   "cost": "0"
-  },
-  {
-   "at": "2026-11-14T22:49:21Z",
-   "what": "props 1940706a79cbcbafacdcbf231069716b player_rush_yds,player_reception_yds,player_pass_yds",
-   "cost": "0"
-  },
-  {
-   "at": "2026-11-14T22:49:22Z",
-   "what": "props 60e1d27b083a335b722c2c852ea85612 player_rush_yds,player_reception_yds,player_pass_yds",
-   "cost": "0"
-  },
-  {
-   "at": "2026-11-15T16:48:18Z",
-   "what": "game_lines",
-   "cost": "3"
-  },
-  {
-   "at": "2026-11-18T13:42:39Z",
-   "what": "game_lines",
-   "cost": "3"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "events",
-   "cost": "0"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "props 66f9e83cf025d58acee12bce18661fb3 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "props 403a88701352da05b0710a9e883b803e player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "props 4527f57f5bc32742d8194af1ccf7da7e player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "props 4c5b1c0843a260278e95eb93e7787576 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:23Z",
-   "what": "props 3ea90704fb576633bd1e2fa5aafd9ea3 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props 5e63079b678f8c13419adc169fff02d3 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props 41e2dd69bddd65d7e823d9ed61cc2afc player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props cbe45bafcc2615fc1d96cbc12840377a player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props 4b20b742b6168aaca4f25d87f11b1526 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props 1940706a79cbcbafacdcbf231069716b player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
-   "at": "2026-11-18T13:45:24Z",
-   "what": "props 8ba112fabf4e87639338a5f437c5abfe player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
-   "cost": "4"
-  },
-  {
    "at": "2026-11-18T13:45:24Z",
    "what": "props 60e1d27b083a335b722c2c852ea85612 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
    "cost": "4"
@@ -999,8 +909,98 @@
    "at": "2026-12-24T22:48:53Z",
    "what": "game_lines",
    "cost": "3"
+  },
+  {
+   "at": "2026-12-30T13:42:46Z",
+   "what": "game_lines",
+   "cost": "3"
+  },
+  {
+   "at": "2026-12-30T13:44:46Z",
+   "what": "events",
+   "cost": "0"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props be268ce293cf4fad1c0c867a3ca4c257 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props c96a3e9e40569b4ed5a546dff131c61d player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props 67d842cb73300ef923959105698b63bb player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props e5dd9cc3fd5452d55c250949e946743d player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props d9a186d988a3ede2a33e504f4890fe52 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props b009f04b4f61b264a5163157c3439dc1 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props f2e03f9b857485bb13211ee0f5eb5935 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:47Z",
+   "what": "props c8945d476449633912cf51a346ac98ca player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props 419106b9bcc9f7ef39cfc2d1ee9a3f87 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props bfe51fa0034c9d22a69ffd80e2d717f5 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props d0ffa5ed13cbd7610f9176041464404a player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props 08abdb683fcb6d77f66baed136f47283 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props 12089441cea51add4694cdde98b4a5b7 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props e7820b1226edbb1ef1fddce6b20f963d player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:48Z",
+   "what": "props f62dba1e231083f489c391271a1f171c player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
+  },
+  {
+   "at": "2026-12-30T13:44:49Z",
+   "what": "props 37bc346543da471e067b695b862ccfe9 player_receptions,player_reception_yds,player_rush_yds,player_pass_yds",
+   "cost": "4"
   }
  ],
- "remaining": 151,
- "used": 349
+ "remaining": 66,
+ "used": 434
 }
