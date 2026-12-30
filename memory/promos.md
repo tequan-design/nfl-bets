@@ -13,15 +13,10 @@
 ## Lost/expiring money
 - Underdog $19.09 bonus funds expired 11/23 (reminders came 11/16 and 11/22). Use bonus funds when reminded.
 
-## Active (as of Wed 12/23)
+## Active (as of Wed 12/30)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
-| PrizePicks | Flex Friday protected play (Flex 2+ picks, net loss back as Bonus Lineups; opt in) | $5 Flex: Nix 227.5 + Bryant 57.5 + B. Young 228.5 | Fri 12/25 11:59pm | 12/25 |
-| Betr | Christmas stocking: 4+ gifts (free entry/ghost/boost/no sweat tokens) + discounted JSN, DJ Moore, Watson | Claim; use on Picks | Fri 12/25 midnight | 12/25 |
-| Kalshi | Holiday Hall Pass: first 5+ pick Christmas NBA/NFL combo, exactly 1 miss refunds up to $25 | Optional | Fri 12/25 | 12/25 |
-| Betr | Free Pick: Caleb Williams 1+ pass yds (Christmas Day, Betr Picks) | Claim it, free | Fri 12/25 | 12/23 |
-| Underdog | Wild Card (Week 16): pick ONE of 100% Boost, 2x 75% Boosts, $5 free Rips pack, $5 No Sweat | Pick the 100% Boost; Week 16 report puts it on the Underdog Flex 5 | not stated | 12/22 |
-| PrizePicks | 7 Days of Picksmas: a new promo each day in My Rewards (12/21 was a Flash Sale Token) | Check My Rewards before each entry; attach boosts to the Christmas Power 2 | ~Sun 12/27 | 12/21 |
+| PrizePicks | Flash Sale Token (pick your own discounted line from a list; this one is aimed at the college football playoff) | Only if an NFL Week 17 leg shows up on the list (unlikely) | Wed 12/30 11:59pm | 12/29 |
 | Underdog | 25% deposit match up to $50 (next deposit) | Only when reloading anyway | no date | 11/24 |
 
 ## Recurring (watch for these)
@@ -30,6 +25,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Wed 12/30 3:23pm: PrizePicks Flash Sale Token (CFP-focused, expires tonight). Polymarket CFP bracket combo and a Betr newsletter are not NFL. Removed the expired Christmas promos. Nothing to text.
 - Tue 12/29 3:23pm: only a Betr 40% Profit Boost on Social Sportsbook (not Picks). Skipped.
 - Mon 12/28 3:23pm: only a Polymarket 'Polydays ends soon' streak reminder. Skipped. Nothing for MNF.
 - Sun 12/27 3:23pm: TEXTED PrizePicks Guarantee Pick (one projection to 0.5) and Betr 100% Profit Boost on Picks, both expiring tonight; for the 4pm and SNF games. Skipped: PrizePicks Packs.
