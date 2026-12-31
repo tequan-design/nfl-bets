@@ -16,7 +16,9 @@
 ## Active (as of Wed 12/30)
 | Platform | Offer | How to use | Expires | Seen |
 |---|---|---|---|---|
-| PrizePicks | Flash Sale Token (pick your own discounted line from a list; this one is aimed at the college football playoff) | Only if an NFL Week 17 leg shows up on the list (unlikely) | Wed 12/30 11:59pm | 12/29 |
+| Betr | No Sweat token on Betr Picks (losing entry refunded in Betr Bucks; opt in on Promotions page) + NYE Profit Boosts/Discounts in Picks | $5 Betr 2-pick: Zay Flowers More rec yds (TNF) + Odunze More rec yds, No Sweat applied | Thu 12/31 11:59pm ET | 12/31 |
+| Polymarket | Deposit $100+, get $25 bonus | Only if reloading Polymarket anyway | Mon 1/4 11:59pm ET | 12/31 |
+| PrizePicks | Flash Sale Token (pick your own discounted line from a list; this one is aimed at the college football playoff) | Only if an NFL Week 17 leg shows up on the list (unlikely) | expired 12/30 | 12/29 |
 | Underdog | 25% deposit match up to $50 (next deposit) | Only when reloading anyway | no date | 11/24 |
 
 ## Recurring (watch for these)
@@ -25,6 +27,7 @@
 - Betr Sunday 100% Profit Boost: attach to the strongest Sunday 2-pick.
 
 ## Scan log
+- Thu 12/31 3:23pm: Betr No Sweat token + NYE boosts/discounts on Picks (expire midnight), so I texted to use it on a TNF + Sunday 2-pick. Polymarket $25 on a $100 deposit (to 1/4). Kalshi CFP bracket, Betr race and PrizePicks packs skipped.
 - Wed 12/30 3:23pm: PrizePicks Flash Sale Token (CFP-focused, expires tonight). Polymarket CFP bracket combo and a Betr newsletter are not NFL. Removed the expired Christmas promos. Nothing to text.
 - Tue 12/29 3:23pm: only a Betr 40% Profit Boost on Social Sportsbook (not Picks). Skipped.
 - Mon 12/28 3:23pm: only a Polymarket 'Polydays ends soon' streak reminder. Skipped. Nothing for MNF.
