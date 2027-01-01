@@ -237,10 +237,11 @@ season,week,made_at,platform,entry,entry_type,player,team,game,stat,line,side,es
 2026,17,2026-12-30,underdog,Flex 5,flex,Javonte Williams,DAL,NYG@DAL,rush_yds,58.5,over,0.6,5,9,0,,,
 2026,17,2026-12-30,underdog,Flex 5,flex,Rome Odunze,CHI,DET@CHI,rec_yds,55.5,over,0.6,5,9,0,,,
 2026,17,2026-12-30,underdog,Flex 5,flex,Justin Herbert,LAC,KC@LAC,pass_yds,223.5,under,0.61,5,9,0,,,
-2026,17,2026-12-30,underdog,Flex 5,flex,George Kittle,SF,PHI@SF,rec_yds,55.5,under,0.62,5,9,0,,,
+2026,17,2026-12-30,underdog,Flex 5,flex,George Kittle,SF,PHI@SF,rec_yds,55.5,under,0.62,5,9,0,,,"Fri: CMC out, advised swap/skip"
 2026,17,2026-12-30,underdog,Flex 5,flex,Kyren Williams,LAR,LAR@TB,rush_yds,19.5,over,0.62,5,9,0,,,
 2026,17,2026-12-30,prizepicks,TNF Power 2,power,Zay Flowers,BAL,BAL@CIN,rec_yds,57.5,over,0.7,5,2.5,1,,,goblin ~55-60
-2026,17,2026-12-30,prizepicks,TNF Power 2,power,George Kittle,SF,PHI@SF,rec_yds,54.5,under,0.62,5,2.5,0,,,
-2026,17,2026-12-30,kalshi,Kalshi Kittle u70,kalshi,George Kittle,SF,PHI@SF,rec_yds,70,under,0.78,5,1.41,0,,,NO 71c
+2026,17,2026-12-30,prizepicks,TNF Power 2,power,George Kittle,SF,PHI@SF,rec_yds,54.5,under,0.62,5,2.5,0,,,"Fri: CMC out, advised swap/skip"
+2026,17,2026-12-30,kalshi,Kalshi Kittle u70,kalshi,George Kittle,SF,PHI@SF,rec_yds,70,under,0.78,5,1.41,0,,,"NO 71c; Fri: CMC out, advised swap/skip"
 2026,17,2026-12-30,kalshi,Kalshi Mendoza u250,kalshi,Fernando Mendoza,LV,LV@ARI,pass_yds,250,under,0.66,3,1.72,0,,,NO 58c
 2026,17,2026-12-30,kalshi,Longshot Odunze 80+,longshot,Rome Odunze,CHI,DET@CHI,rec_yds,80,over,0.36,2,3.1,0,,,YES 32c
+2026,17,2027-01-01,underdog,Flex 5,flex,James Cook,BUF,BUF@MIA,rush_yds,90.5,over,0.58,5,9,0,,,Fri swap for Kittle
